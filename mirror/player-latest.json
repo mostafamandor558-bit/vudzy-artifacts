@@ -1,19 +1,19 @@
 {
  "app": "player",
- "vc": 203,
- "name": "Vudzy Player 1.26.42",
- "tag": "player-vc203",
- "apk": "VudzyPlayer-1.26.42-vc203.apk",
- "size": 16098847,
- "sha256": "f696af16f5ce91655e59eb7e285aef69712e3bc8beb160f54b86510531dcd212",
- "versionName": "1.26.42",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-vc203.apk",
- "md5": "cd6801c3dacd0fb1bcc9cebb4486861c",
- "patch": "VudzyPlayer-1.26.42-from-vc202.vdp",
- "patchFrom": 202,
- "patchSize": 3493176,
- "patchSha256": "2759c2dcb4b08fbc5c6a11a46b50cdc2d37fef00de22012984c0cb3b300aea5c",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc202.vdp",
+ "vc": 204,
+ "name": "Vudzy Player 1.26.43",
+ "tag": "player-vc204",
+ "apk": "VudzyPlayer-1.26.43-vc204.apk",
+ "size": 16098851,
+ "sha256": "fe1ea2ca01e15867660fd7f5a7558ba56e9b95996ea90ef24899075e42b57ad9",
+ "versionName": "1.26.43",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc204/VudzyPlayer-1.26.43-vc204.apk",
+ "md5": "f896a2cb15e076f15940bfaf63dbd16d",
+ "patch": "VudzyPlayer-1.26.43-from-vc203.vdp",
+ "patchFrom": 203,
+ "patchSize": 3496259,
+ "patchSha256": "199983f5f75c26409201661e2676f056b46b7fb063cf626797bbdd5813f4bde9",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc204/VudzyPlayer-1.26.43-from-vc203.vdp",
  "patches": {
   "201": {
    "name": "VudzyPlayer-1.26.42-from-vc201.vdp",
@@ -26,6 +26,12 @@
    "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc202.vdp",
    "size": 3493176,
    "sha256": "2759c2dcb4b08fbc5c6a11a46b50cdc2d37fef00de22012984c0cb3b300aea5c"
+  },
+  "203": {
+   "name": "VudzyPlayer-1.26.43-from-vc203.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc204/VudzyPlayer-1.26.43-from-vc203.vdp",
+   "size": 3496259,
+   "sha256": "199983f5f75c26409201661e2676f056b46b7fb063cf626797bbdd5813f4bde9"
   }
  }
 }
