@@ -9,17 +9,23 @@
  "versionName": "1.26.42",
  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-vc203.apk",
  "md5": "cd6801c3dacd0fb1bcc9cebb4486861c",
- "patch": "VudzyPlayer-1.26.42-from-vc201.vdp",
- "patchFrom": 201,
- "patchSize": 3502910,
- "patchSha256": "b5139aaf8039859c6577fdaf388038a04f9c4d5ae2c5157c44e78b21e08c09d8",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc201.vdp",
+ "patch": "VudzyPlayer-1.26.42-from-vc202.vdp",
+ "patchFrom": 202,
+ "patchSize": 3493176,
+ "patchSha256": "2759c2dcb4b08fbc5c6a11a46b50cdc2d37fef00de22012984c0cb3b300aea5c",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc202.vdp",
  "patches": {
   "201": {
    "name": "VudzyPlayer-1.26.42-from-vc201.vdp",
    "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc201.vdp",
    "size": 3502910,
    "sha256": "b5139aaf8039859c6577fdaf388038a04f9c4d5ae2c5157c44e78b21e08c09d8"
+  },
+  "202": {
+   "name": "VudzyPlayer-1.26.42-from-vc202.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc202.vdp",
+   "size": 3493176,
+   "sha256": "2759c2dcb4b08fbc5c6a11a46b50cdc2d37fef00de22012984c0cb3b300aea5c"
   }
  }
 }
