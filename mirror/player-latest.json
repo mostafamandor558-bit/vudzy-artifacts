@@ -1,25 +1,25 @@
 {
  "app": "player",
- "vc": 202,
- "name": "Vudzy Player 1.26.41",
- "tag": "player-vc202",
- "apk": "VudzyPlayer-1.26.41-vc202.apk",
+ "vc": 203,
+ "name": "Vudzy Player 1.26.42",
+ "tag": "player-vc203",
+ "apk": "VudzyPlayer-1.26.42-vc203.apk",
  "size": 16098847,
- "sha256": "35ec3a960b65acbaf4f7a01ed78e30737ca24523cf877c21c3ab58e523548541",
- "versionName": "1.26.41",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc202/VudzyPlayer-1.26.41-vc202.apk",
- "md5": "9d6043aa4c99a51701e9c5bfa6476abd",
- "patch": "VudzyPlayer-1.26.41-from-vc201.vdp",
+ "sha256": "f696af16f5ce91655e59eb7e285aef69712e3bc8beb160f54b86510531dcd212",
+ "versionName": "1.26.42",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-vc203.apk",
+ "md5": "cd6801c3dacd0fb1bcc9cebb4486861c",
+ "patch": "VudzyPlayer-1.26.42-from-vc201.vdp",
  "patchFrom": 201,
- "patchSize": 3489488,
- "patchSha256": "2dfc074a60d76c0f38668fc997a7625bcfbc08a8c799822dca300e47aa0d1116",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc202/VudzyPlayer-1.26.41-from-vc201.vdp",
+ "patchSize": 3502910,
+ "patchSha256": "b5139aaf8039859c6577fdaf388038a04f9c4d5ae2c5157c44e78b21e08c09d8",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc201.vdp",
  "patches": {
   "201": {
-   "name": "VudzyPlayer-1.26.41-from-vc201.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc202/VudzyPlayer-1.26.41-from-vc201.vdp",
-   "size": 3489488,
-   "sha256": "2dfc074a60d76c0f38668fc997a7625bcfbc08a8c799822dca300e47aa0d1116"
+   "name": "VudzyPlayer-1.26.42-from-vc201.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc203/VudzyPlayer-1.26.42-from-vc201.vdp",
+   "size": 3502910,
+   "sha256": "b5139aaf8039859c6577fdaf388038a04f9c4d5ae2c5157c44e78b21e08c09d8"
   }
  }
 }
