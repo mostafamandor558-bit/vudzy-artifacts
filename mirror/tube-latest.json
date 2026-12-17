@@ -1,0 +1,12 @@
+{
+ "app": "tube",
+ "vc": 90,
+ "name": "Vudzy Tube 5.11.64",
+ "tag": "tube-vc90",
+ "apk": "VudzyTube-5.11.64-vc90.apk",
+ "size": 59442248,
+ "sha256": "72b34a2461888e903fcef8c559fb4056fb6c8cddbf7f74e09cd2230dd74bb750",
+ "versionName": "5.11.64",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc90/VudzyTube-5.11.64-vc90.apk",
+ "md5": "396c472393879b472409e6d43c99dffb"
+}
