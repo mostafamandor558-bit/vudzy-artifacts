@@ -1,12 +1,13 @@
 {
  "app": "browser",
- "vc": 3,
- "name": "Vudzy Browser 1.0.2",
- "tag": "browser-vc3",
- "apk": "VudzyBrowser-1.0.2-vc3.apk",
- "size": 70620263,
- "sha256": "abf8fbc5e456fdc872d7ce625566d837025ae75e0da10852f6a44bdf619033d9",
- "versionName": "1.0.2",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc3/VudzyBrowser-1.0.2-vc3.apk",
- "md5": "a143ea3eeaaf90218c42a76fc79d6c34"
+ "vc": 4,
+ "name": "Vudzy Browser 1.0.3",
+ "tag": "browser-vc4",
+ "apk": "VudzyBrowser-1.0.3-vc4.apk",
+ "size": 70620299,
+ "sha256": "0c4d2fa5f7d6669c94fc68c3a25da56ad6a6773c62bb8d6bbc5d50a1788f4d02",
+ "versionName": "1.0.3",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc4/VudzyBrowser-1.0.3-vc4.apk",
+ "md5": "5a8f19b4d967389633b5f296cd789232",
+ "notes": "Blocks ad networks used by movie sites, rejects ad requests before navigation, allows popups only for real download pages on the same site, follows page history with Back, keeps page content above the bottom bar, lets blocking be disabled or bypassed per site, and uses a black-and-gold theme."
 }
