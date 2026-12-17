@@ -1,12 +1,12 @@
 {
  "app": "browser",
- "vc": 1,
- "name": "Vudzy Browser 1.0.0",
- "tag": "browser-vc1",
- "apk": "VudzyBrowser-1.0.0-vc1.apk",
- "size": 70585963,
- "sha256": "3e7000c8fabb4d0d215ffc1d859226f7bdd026e4bd6b7726eb42448e25441dee",
- "versionName": "1.0.0",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc1/VudzyBrowser-1.0.0-vc1.apk",
- "md5": "2f14b1ffce6558657c3cc9725250d56d"
+ "vc": 2,
+ "name": "Vudzy Browser 1.0.1",
+ "tag": "browser-vc2",
+ "apk": "VudzyBrowser-1.0.1-vc2.apk",
+ "size": 70620259,
+ "sha256": "e885122e0e8668c694bb2255388bc2e7e621a6d556ca4593544e19e01215454c",
+ "versionName": "1.0.1",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc2/VudzyBrowser-1.0.1-vc2.apk",
+ "md5": "6df3b52c3e7f16d45205f772db3e6ccc"
 }
