@@ -1,31 +1,25 @@
 {
  "app": "browser",
- "vc": 7,
- "name": "Vudzy Browser 1.0.6",
- "tag": "browser-vc7",
- "apk": "VudzyBrowser-1.0.6-vc7.apk",
+ "vc": 8,
+ "name": "Vudzy Browser 1.0.7",
+ "tag": "browser-vc8",
+ "apk": "VudzyBrowser-1.0.7-vc8.apk",
  "size": 70620299,
- "sha256": "9cc3337f83231908b78e9f9708aa4a8b31372b7862a43eca133a87d3f3310551",
- "versionName": "1.0.6",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc7/VudzyBrowser-1.0.6-vc7.apk",
- "md5": "52fc806070eaf4ab36f4ec8f775bfe49",
- "patch": "VudzyBrowser-vc6-to-vc7.vdp",
- "patchFrom": 6,
- "patchSize": 2628876,
- "patchSha256": "6678f58d9df624163e807ec84a6c01431c73f86b0ace1d29f5f610cfd1c0ef00",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc7/VudzyBrowser-vc6-to-vc7.vdp",
+ "sha256": "41a6323ab14f92dc90799ceec90469e5a0fb753d9d73c5126da7e4eef825bf3c",
+ "versionName": "1.0.7",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc8/VudzyBrowser-1.0.7-vc8.apk",
+ "md5": "c37ede1b25a72ac822728256e2119940",
+ "patch": "VudzyBrowser-vc7-to-vc8.vdp",
+ "patchFrom": 7,
+ "patchSize": 2634423,
+ "patchSha256": "1f6cd8154b6a30d39000fc65221525b3a26356ac14b07ef3b54c7c7fdd53296e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc8/VudzyBrowser-vc7-to-vc8.vdp",
  "patches": {
-  "5": {
-   "name": "VudzyBrowser-vc5-to-vc7.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc7/VudzyBrowser-vc5-to-vc7.vdp",
-   "size": 2644762,
-   "sha256": "e811d50e6b7fb05b1f4d4432fe452362c45a09a0181484f50897fd40259f14f1"
-  },
-  "6": {
-   "name": "VudzyBrowser-vc6-to-vc7.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc7/VudzyBrowser-vc6-to-vc7.vdp",
-   "size": 2628876,
-   "sha256": "6678f58d9df624163e807ec84a6c01431c73f86b0ace1d29f5f610cfd1c0ef00"
+  "7": {
+   "name": "VudzyBrowser-vc7-to-vc8.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc8/VudzyBrowser-vc7-to-vc8.vdp",
+   "size": 2634423,
+   "sha256": "1f6cd8154b6a30d39000fc65221525b3a26356ac14b07ef3b54c7c7fdd53296e"
   }
  }
 }
