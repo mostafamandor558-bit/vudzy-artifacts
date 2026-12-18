@@ -1,13 +1,12 @@
 {
  "app": "clicker",
- "vc": 43,
- "name": "Vudzy Clicker 1.1.31",
- "tag": "clicker-vc43",
- "apk": "VudzyClicker-1.1.31-vc43.apk",
- "size": 222279,
- "sha256": "aa48e6ecfed7e7b6e9d96a3d159b001ee51d62720dcb5e7fe2cd7fbfa50926b8",
- "versionName": "1.1.31",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc43/VudzyClicker-1.1.31-vc43.apk",
- "md5": "c4365bbcb415221e172b2a19e3c1f113",
- "notes": "Arabic is now the default language, and the ad row has been removed."
+ "vc": 44,
+ "name": "Vudzy Clicker 1.1.32",
+ "tag": "clicker-vc44",
+ "apk": "VudzyClicker-1.1.32-vc44.apk",
+ "size": 222091,
+ "sha256": "299e9f407332b5eaad96951d983e1b58a56291869253d4ad1b36a2887d217438",
+ "versionName": "1.1.32",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc44/VudzyClicker-1.1.32-vc44.apk",
+ "md5": "6b3402c02f101c318e0c868ec5892a68"
 }
