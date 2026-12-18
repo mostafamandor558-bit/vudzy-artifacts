@@ -1,31 +1,26 @@
 {
  "app": "player",
- "vc": 206,
- "name": "Vudzy Player 1.26.45",
- "tag": "player-vc206",
- "apk": "VudzyPlayer-1.26.45-vc206.apk",
- "size": 16098851,
- "sha256": "0ee428613cfce526fc80b0fee6fa9d4ad593f2e94fffa1e31e94fedb3e2bb8ff",
- "versionName": "1.26.45",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc206/VudzyPlayer-1.26.45-vc206.apk",
- "md5": "c80fa3456332ba7753b62d6d71fef37a",
- "patch": "VudzyPlayer-1.26.45-from-vc205.vdp",
- "patchFrom": 205,
- "patchSize": 3507318,
- "patchSha256": "45c9082ad7a0e86e926688ea1f14c0f44dccd211a5500b68277982d3bec5470f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc206/VudzyPlayer-1.26.45-from-vc205.vdp",
+ "vc": 211,
+ "name": "Vudzy Player 1.26.50",
+ "tag": "player-vc211",
+ "apk": "VudzyPlayer-1.26.50-vc211.apk",
+ "size": 16115235,
+ "sha256": "4ea358dba9cbc75b8ca207d7907b8eed6a5fbcaa64fa1074366bd31fbd2a9268",
+ "versionName": "1.26.50",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc211/VudzyPlayer-1.26.50-vc211.apk",
+ "md5": "2c3554938b6441a55f9cdda8967fd6e9",
+ "patch": "VudzyPlayer-1.26.50-from-vc210.vdp",
+ "patchFrom": 210,
+ "patchSize": 3494175,
+ "patchSha256": "6762f5387c82cfeedf6fc9041106610df44b613d5af0c58ff059e0b6981c993c",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc211/VudzyPlayer-1.26.50-from-vc210.vdp",
  "patches": {
-  "204": {
-   "name": "VudzyPlayer-1.26.45-from-vc204.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc206/VudzyPlayer-1.26.45-from-vc204.vdp",
-   "size": 3511156,
-   "sha256": "93a7ad5f8348ae9310951a62b5a348046e01014cbae74f6b31fbe2ee3d73113d"
-  },
-  "205": {
-   "name": "VudzyPlayer-1.26.45-from-vc205.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc206/VudzyPlayer-1.26.45-from-vc205.vdp",
-   "size": 3507318,
-   "sha256": "45c9082ad7a0e86e926688ea1f14c0f44dccd211a5500b68277982d3bec5470f"
+  "210": {
+   "name": "VudzyPlayer-1.26.50-from-vc210.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc211/VudzyPlayer-1.26.50-from-vc210.vdp",
+   "size": 3494175,
+   "sha256": "6762f5387c82cfeedf6fc9041106610df44b613d5af0c58ff059e0b6981c993c"
   }
- }
+ },
+ "notes": "Reads saved subtitle lines to show how many remain and offers continuing the Arabic translation without starting over."
 }
