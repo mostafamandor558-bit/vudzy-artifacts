@@ -1,26 +1,32 @@
 {
  "app": "browser",
- "vc": 5,
- "name": "Vudzy Browser 1.0.4",
- "tag": "browser-vc5",
- "apk": "VudzyBrowser-1.0.4-vc5.apk",
+ "vc": 6,
+ "name": "Vudzy Browser 1.0.5",
+ "tag": "browser-vc6",
+ "apk": "VudzyBrowser-1.0.5-vc6.apk",
  "size": 70620299,
- "sha256": "979587339787d93026f6c894aa696467d6cd6e601633acf15ceaf7b85e1a083b",
- "versionName": "1.0.4",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc5/VudzyBrowser-1.0.4-vc5.apk",
- "md5": "c2cd91d479e89f4be0df3af4a6178574",
- "patch": "VudzyBrowser-vc4-to-vc5.vdp",
- "patchFrom": 4,
- "patchSize": 2644756,
- "patchSha256": "d588f00b3dacdccaf4342c562952a2fe96bf693287fd84f8faf749f38c3f102d",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc5/VudzyBrowser-vc4-to-vc5.vdp",
+ "sha256": "31a4ce5914dc179b88af85a313a4ca2ef176d8a97eac42b5562aea8b138c11c5",
+ "versionName": "1.0.5",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc6/VudzyBrowser-1.0.5-vc6.apk",
+ "md5": "423be2f3e42080c21f4e24f30897318b",
+ "patch": "VudzyBrowser-vc5-to-vc6.vdp",
+ "patchFrom": 5,
+ "patchSize": 2632841,
+ "patchSha256": "bf418f1d734844b3e4ef2ced3380a69b54eaf774b5f6df3b20e06a7f37fcfb1f",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc6/VudzyBrowser-vc5-to-vc6.vdp",
  "patches": {
   "4": {
-   "name": "VudzyBrowser-vc4-to-vc5.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc5/VudzyBrowser-vc4-to-vc5.vdp",
-   "size": 2644756,
-   "sha256": "d588f00b3dacdccaf4342c562952a2fe96bf693287fd84f8faf749f38c3f102d"
+   "name": "VudzyBrowser-vc4-to-vc6.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc6/VudzyBrowser-vc4-to-vc6.vdp",
+   "size": 2647117,
+   "sha256": "1736aed2cfc052498d041c886db177be154c502fe00a871c1ad5778565e7afbe"
+  },
+  "5": {
+   "name": "VudzyBrowser-vc5-to-vc6.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc6/VudzyBrowser-vc5-to-vc6.vdp",
+   "size": 2632841,
+   "sha256": "bf418f1d734844b3e4ef2ced3380a69b54eaf774b5f6df3b20e06a7f37fcfb1f"
   }
  },
- "notes": "A popup you opened yourself now opens; popups the page opens on its own are still blocked and counted."
+ "notes": "Improves download speed on capable connections and shows the version name in the update dialog."
 }
