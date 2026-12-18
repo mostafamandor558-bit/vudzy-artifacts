@@ -1,25 +1,25 @@
 {
  "app": "browser",
- "vc": 8,
- "name": "Vudzy Browser 1.0.7",
- "tag": "browser-vc8",
- "apk": "VudzyBrowser-1.0.7-vc8.apk",
+ "vc": 9,
+ "name": "Vudzy Browser 1.0.8",
+ "tag": "browser-vc9",
+ "apk": "VudzyBrowser-1.0.8-vc9.apk",
  "size": 70620299,
- "sha256": "41a6323ab14f92dc90799ceec90469e5a0fb753d9d73c5126da7e4eef825bf3c",
- "versionName": "1.0.7",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc8/VudzyBrowser-1.0.7-vc8.apk",
- "md5": "c37ede1b25a72ac822728256e2119940",
- "patch": "VudzyBrowser-vc7-to-vc8.vdp",
- "patchFrom": 7,
- "patchSize": 2634423,
- "patchSha256": "1f6cd8154b6a30d39000fc65221525b3a26356ac14b07ef3b54c7c7fdd53296e",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc8/VudzyBrowser-vc7-to-vc8.vdp",
+ "sha256": "1137817f5f4ebb379890cf0e568299d86bf9f4807a77e5eb4cba3e7704745f86",
+ "versionName": "1.0.8",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc9/VudzyBrowser-1.0.8-vc9.apk",
+ "md5": "dea03853f43e8130a8557eac2e29a0d3",
+ "patch": "VudzyBrowser-vc8-to-vc9.vdp",
+ "patchFrom": 8,
+ "patchSize": 2625531,
+ "patchSha256": "036f25b5debc6b381421bf0b41b02b2453dd43ec8dd678a0cef97f847550385e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc9/VudzyBrowser-vc8-to-vc9.vdp",
  "patches": {
-  "7": {
-   "name": "VudzyBrowser-vc7-to-vc8.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc8/VudzyBrowser-vc7-to-vc8.vdp",
-   "size": 2634423,
-   "sha256": "1f6cd8154b6a30d39000fc65221525b3a26356ac14b07ef3b54c7c7fdd53296e"
+  "8": {
+   "name": "VudzyBrowser-vc8-to-vc9.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc9/VudzyBrowser-vc8-to-vc9.vdp",
+   "size": 2625531,
+   "sha256": "036f25b5debc6b381421bf0b41b02b2453dd43ec8dd678a0cef97f847550385e"
   }
  }
 }
