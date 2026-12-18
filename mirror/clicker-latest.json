@@ -1,12 +1,13 @@
 {
  "app": "clicker",
- "vc": 41,
- "name": "Vudzy Clicker 1.1.29",
- "tag": "clicker-vc41",
- "apk": "VudzyClicker-1.1.29-vc41.apk",
+ "vc": 43,
+ "name": "Vudzy Clicker 1.1.31",
+ "tag": "clicker-vc43",
+ "apk": "VudzyClicker-1.1.31-vc43.apk",
  "size": 222279,
- "sha256": "90e33f6de010455f6c46e31da65816e12c0ace8d0037036ed1a111b948456b3e",
- "versionName": "1.1.29",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc41/VudzyClicker-1.1.29-vc41.apk",
- "md5": "ec732e41e63476c10e974f3b59bcb7cb"
+ "sha256": "aa48e6ecfed7e7b6e9d96a3d159b001ee51d62720dcb5e7fe2cd7fbfa50926b8",
+ "versionName": "1.1.31",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc43/VudzyClicker-1.1.31-vc43.apk",
+ "md5": "c4365bbcb415221e172b2a19e3c1f113",
+ "notes": "Arabic is now the default language, and the ad row has been removed."
 }
