@@ -1,25 +1,31 @@
 {
  "app": "tube",
- "vc": 96,
- "name": "Vudzy Tube 5.11.70",
- "tag": "tube-vc96",
- "apk": "VudzyTube-5.11.70-vc96.apk",
- "size": 59391649,
- "sha256": "e161644fac4b6191d843b6170a2d09c53a0ce1d974239096a7b966f167ce0454",
- "versionName": "5.11.70",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc96/VudzyTube-5.11.70-vc96.apk",
- "md5": "ab8cf679531af983d42cb48c7b20abb1",
- "patch": "VudzyTube-5.11.70-from-vc95.vdp",
- "patchFrom": 95,
- "patchSize": 3382661,
- "patchSha256": "86a660e3ad080ac41944f3668588d62121b3424754c25afe009e84f2abb350c3",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc96/VudzyTube-5.11.70-from-vc95.vdp",
+ "vc": 97,
+ "name": "Vudzy Tube 5.11.71",
+ "tag": "tube-vc97",
+ "apk": "VudzyTube-5.11.71-vc97.apk",
+ "size": 59391869,
+ "sha256": "1ed1674547f5d829e15191c22319aba7a9cc01c2909eff4b45ad7033b6ead629",
+ "versionName": "5.11.71",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc97/VudzyTube-5.11.71-vc97.apk",
+ "md5": "c5ce459dce43ba253c5442a055b6f38f",
+ "patch": "VudzyTube-5.11.71-from-vc96.vdp",
+ "patchFrom": 96,
+ "patchSize": 3381273,
+ "patchSha256": "b4eed23de05e2d89c790421048c9d2da4c09a14ad70063668c85e12d6cdd8a5e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc97/VudzyTube-5.11.71-from-vc96.vdp",
  "patches": {
   "95": {
-   "name": "VudzyTube-5.11.70-from-vc95.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc96/VudzyTube-5.11.70-from-vc95.vdp",
-   "size": 3382661,
-   "sha256": "86a660e3ad080ac41944f3668588d62121b3424754c25afe009e84f2abb350c3"
+   "name": "VudzyTube-5.11.71-from-vc95.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc97/VudzyTube-5.11.71-from-vc95.vdp",
+   "size": 3378067,
+   "sha256": "9184c9f7fda77a4dce4be1049b81eaff9d25db7a8aedc012046f82aa2a18ed77"
+  },
+  "96": {
+   "name": "VudzyTube-5.11.71-from-vc96.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc97/VudzyTube-5.11.71-from-vc96.vdp",
+   "size": 3381273,
+   "sha256": "b4eed23de05e2d89c790421048c9d2da4c09a14ad70063668c85e12d6cdd8a5e"
   }
  }
 }
