@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 213,
- "name": "Vudzy Player 1.26.52",
- "tag": "player-vc213",
- "apk": "VudzyPlayer-1.26.52-vc213.apk",
- "size": 16115231,
- "sha256": "21dd04304637cdcb5525c9408129f2b11a1a5a08fe70b6e71270d57f7a0190ed",
- "versionName": "1.26.52",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc213/VudzyPlayer-1.26.52-vc213.apk",
- "md5": "3c850732bfe02a0d9a5cfdbee35a0c94",
- "patch": "VudzyPlayer-1.26.52-from-vc212.vdp",
- "patchFrom": 212,
- "patchSize": 3507718,
- "patchSha256": "36e2fe0b83bde91fa8d14bda880dfb293bb0c4c0b853379a3150f9e9a10d23fc",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc213/VudzyPlayer-1.26.52-from-vc212.vdp",
+ "vc": 214,
+ "name": "Vudzy Player 1.26.53",
+ "tag": "player-vc214",
+ "apk": "VudzyPlayer-1.26.53-vc214.apk",
+ "size": 16115263,
+ "sha256": "d432847f017a24cfe44efb9d5fb8050c1f8c0fdee8fa38a8fe4fea3df14f536f",
+ "versionName": "1.26.53",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc214/VudzyPlayer-1.26.53-vc214.apk",
+ "md5": "1098b74f3ba4917637de710c75d67759",
+ "patch": "VudzyPlayer-1.26.53-from-vc213.vdp",
+ "patchFrom": 213,
+ "patchSize": 3522972,
+ "patchSha256": "1ddbe4d023260ccefb4ff43cda7727f0cb0c99de02d8e724806e1eb85742fc0c",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc214/VudzyPlayer-1.26.53-from-vc213.vdp",
  "patches": {
-  "212": {
-   "name": "VudzyPlayer-1.26.52-from-vc212.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc213/VudzyPlayer-1.26.52-from-vc212.vdp",
-   "size": 3507718,
-   "sha256": "36e2fe0b83bde91fa8d14bda880dfb293bb0c4c0b853379a3150f9e9a10d23fc"
+  "213": {
+   "name": "VudzyPlayer-1.26.53-from-vc213.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc214/VudzyPlayer-1.26.53-from-vc213.vdp",
+   "size": 3522972,
+   "sha256": "1ddbe4d023260ccefb4ff43cda7727f0cb0c99de02d8e724806e1eb85742fc0c"
   }
  },
- "notes": "Keeps translation status out of the subtitle overlay, clears the last live cue when translation stops, and keeps the translation button state accurate."
+ "notes": "Automatically continues translating the rest of the video in the background after the selected trial segment, without repeating completed windows."
 }
