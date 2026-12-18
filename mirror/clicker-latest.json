@@ -1,12 +1,12 @@
 {
  "app": "clicker",
- "vc": 45,
- "name": "Vudzy Clicker 1.1.33",
- "tag": "clicker-vc45",
- "apk": "VudzyClicker-1.1.33-vc45.apk",
- "size": 222091,
- "sha256": "08254635a774499135c82cb45c1191adc0f20e5279e9e776f929beee149f7a88",
- "versionName": "1.1.33",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc45/VudzyClicker-1.1.33-vc45.apk",
- "md5": "13951a09cd9292f9a38dffb2e36cf93f"
+ "vc": 49,
+ "name": "Vudzy Clicker 1.1.37",
+ "tag": "clicker-vc49",
+ "apk": "VudzyClicker-1.1.37-vc49.apk",
+ "size": 226375,
+ "sha256": "fe23bdfae23b51f5eba2eb9cc2f7ee9600c88461eca3b0f264652292851a6178",
+ "versionName": "1.1.37",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc49/VudzyClicker-1.1.37-vc49.apk",
+ "md5": "c40a2c7d690e3e14db778eb70ae42c55"
 }
