@@ -1,25 +1,25 @@
 {
  "app": "player",
- "vc": 216,
- "name": "Vudzy Player 1.26.55",
- "tag": "player-vc216",
- "apk": "VudzyPlayer-1.26.55-vc216.apk",
+ "vc": 217,
+ "name": "Vudzy Player 1.26.56",
+ "tag": "player-vc217",
+ "apk": "VudzyPlayer-1.26.56-vc217.apk",
  "size": 16115263,
- "sha256": "c9b24f2ec6ffe60fd959fb75577f127c50616ee3fd033cc60e732201d0be616f",
- "versionName": "1.26.55",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc216/VudzyPlayer-1.26.55-vc216.apk",
- "md5": "420bddd4e04d5a5ac108c15d0bc3cc8c",
- "patch": "VudzyPlayer-1.26.55-from-vc214.vdp",
- "patchFrom": 214,
- "patchSize": 3501017,
- "patchSha256": "49a08a7c55443a579d9c27dc81d1e33db50c9f958c938e460fd7db96e983102b",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc216/VudzyPlayer-1.26.55-from-vc214.vdp",
+ "sha256": "fc720b3c82f4f60f005117d96a54f190ebe92bc91ccbcd94c362b0d56bd601ff",
+ "versionName": "1.26.56",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc217/VudzyPlayer-1.26.56-vc217.apk",
+ "md5": "e2600460d2f9283bed3e498f48b739ae",
+ "patch": "VudzyPlayer-1.26.56-from-vc216.vdp",
+ "patchFrom": 216,
+ "patchSize": 3493258,
+ "patchSha256": "8efe32b8458f46dcecd18558bf96de0dbac631b3190cfbc71d3fb7975a14400c",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc217/VudzyPlayer-1.26.56-from-vc216.vdp",
  "patches": {
-  "214": {
-   "name": "VudzyPlayer-1.26.55-from-vc214.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc216/VudzyPlayer-1.26.55-from-vc214.vdp",
-   "size": 3501017,
-   "sha256": "49a08a7c55443a579d9c27dc81d1e33db50c9f958c938e460fd7db96e983102b"
+  "216": {
+   "name": "VudzyPlayer-1.26.56-from-vc216.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc217/VudzyPlayer-1.26.56-from-vc216.vdp",
+   "size": 3493258,
+   "sha256": "8efe32b8458f46dcecd18558bf96de0dbac631b3190cfbc71d3fb7975a14400c"
   }
  }
 }
