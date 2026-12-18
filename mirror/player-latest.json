@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 212,
- "name": "Vudzy Player 1.26.51",
- "tag": "player-vc212",
- "apk": "VudzyPlayer-1.26.51-vc212.apk",
- "size": 16115235,
- "sha256": "fd2d2cf6b03a0527bb28badbc179a3ad9179f4f2860b790caa7c40a2bce0a343",
- "versionName": "1.26.51",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc212/VudzyPlayer-1.26.51-vc212.apk",
- "md5": "a618421c9cec6c975df0b463d829b713",
- "patch": "VudzyPlayer-1.26.51-from-vc211.vdp",
- "patchFrom": 211,
- "patchSize": 3515835,
- "patchSha256": "7fead2ee21956b74434ea885af5d994f6e0f885ac3db694c5f5b3f7bb4aa0a82",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc212/VudzyPlayer-1.26.51-from-vc211.vdp",
+ "vc": 213,
+ "name": "Vudzy Player 1.26.52",
+ "tag": "player-vc213",
+ "apk": "VudzyPlayer-1.26.52-vc213.apk",
+ "size": 16115231,
+ "sha256": "21dd04304637cdcb5525c9408129f2b11a1a5a08fe70b6e71270d57f7a0190ed",
+ "versionName": "1.26.52",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc213/VudzyPlayer-1.26.52-vc213.apk",
+ "md5": "3c850732bfe02a0d9a5cfdbee35a0c94",
+ "patch": "VudzyPlayer-1.26.52-from-vc212.vdp",
+ "patchFrom": 212,
+ "patchSize": 3507718,
+ "patchSha256": "36e2fe0b83bde91fa8d14bda880dfb293bb0c4c0b853379a3150f9e9a10d23fc",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc213/VudzyPlayer-1.26.52-from-vc212.vdp",
  "patches": {
-  "211": {
-   "name": "VudzyPlayer-1.26.51-from-vc211.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc212/VudzyPlayer-1.26.51-from-vc211.vdp",
-   "size": 3515835,
-   "sha256": "7fead2ee21956b74434ea885af5d994f6e0f885ac3db694c5f5b3f7bb4aa0a82"
+  "212": {
+   "name": "VudzyPlayer-1.26.52-from-vc212.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc213/VudzyPlayer-1.26.52-from-vc212.vdp",
+   "size": 3507718,
+   "sha256": "36e2fe0b83bde91fa8d14bda880dfb293bb0c4c0b853379a3150f9e9a10d23fc"
   }
  },
- "notes": "Removes the incorrect restart prompt while generated subtitles are active; moving a video to Download now falls back to copying it when Android rejects a move."
+ "notes": "Keeps translation status out of the subtitle overlay, clears the last live cue when translation stops, and keeps the translation button state accurate."
 }
