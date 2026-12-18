@@ -1,13 +1,26 @@
 {
  "app": "browser",
- "vc": 4,
- "name": "Vudzy Browser 1.0.3",
- "tag": "browser-vc4",
- "apk": "VudzyBrowser-1.0.3-vc4.apk",
+ "vc": 5,
+ "name": "Vudzy Browser 1.0.4",
+ "tag": "browser-vc5",
+ "apk": "VudzyBrowser-1.0.4-vc5.apk",
  "size": 70620299,
- "sha256": "0c4d2fa5f7d6669c94fc68c3a25da56ad6a6773c62bb8d6bbc5d50a1788f4d02",
- "versionName": "1.0.3",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc4/VudzyBrowser-1.0.3-vc4.apk",
- "md5": "5a8f19b4d967389633b5f296cd789232",
- "notes": "Blocks ad networks used by movie sites, rejects ad requests before navigation, allows popups only for real download pages on the same site, follows page history with Back, keeps page content above the bottom bar, lets blocking be disabled or bypassed per site, and uses a black-and-gold theme."
+ "sha256": "979587339787d93026f6c894aa696467d6cd6e601633acf15ceaf7b85e1a083b",
+ "versionName": "1.0.4",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc5/VudzyBrowser-1.0.4-vc5.apk",
+ "md5": "c2cd91d479e89f4be0df3af4a6178574",
+ "patch": "VudzyBrowser-vc4-to-vc5.vdp",
+ "patchFrom": 4,
+ "patchSize": 2644756,
+ "patchSha256": "d588f00b3dacdccaf4342c562952a2fe96bf693287fd84f8faf749f38c3f102d",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc5/VudzyBrowser-vc4-to-vc5.vdp",
+ "patches": {
+  "4": {
+   "name": "VudzyBrowser-vc4-to-vc5.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc5/VudzyBrowser-vc4-to-vc5.vdp",
+   "size": 2644756,
+   "sha256": "d588f00b3dacdccaf4342c562952a2fe96bf693287fd84f8faf749f38c3f102d"
+  }
+ },
+ "notes": "A popup you opened yourself now opens; popups the page opens on its own are still blocked and counted."
 }
