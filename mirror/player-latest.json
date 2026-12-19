@@ -1,25 +1,31 @@
 {
  "app": "player",
- "vc": 227,
- "name": "Vudzy Player 1.26.66",
- "tag": "player-vc227",
- "apk": "VudzyPlayer-1.26.66-vc227.apk",
+ "vc": 228,
+ "name": "Vudzy Player 1.26.67",
+ "tag": "player-vc228",
+ "apk": "VudzyPlayer-1.26.67-vc228-signed.apk",
  "size": 12327008,
- "sha256": "5fed5c54aa426d0a0903afacf29f77491c2100f32b8c650be0c7e32f49495b25",
- "versionName": "1.26.66",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc227/VudzyPlayer-1.26.66-vc227.apk",
- "md5": "dc45016105a98e4f4c5e18f8d75a5734",
- "patch": "VudzyPlayer-1.26.66-from-vc225.vdp",
- "patchFrom": 225,
- "patchSize": 1324722,
- "patchSha256": "4e5ced2311a857a5e6f42803da4bc47c5d9bd4a021e753cfedc43bc13e8d20cb",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc227/VudzyPlayer-1.26.66-from-vc225.vdp",
+ "sha256": "98162f5fc6a0f8e61f9521fce82f7d7c2879bf92aa72039bbe4d467342e64555",
+ "versionName": "1.26.67",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-vc228-signed.apk",
+ "md5": "6d02f61c223b8bf1197765a86364d15f",
+ "patch": "VudzyPlayer-1.26.67-from-vc227.vdp",
+ "patchFrom": 227,
+ "patchSize": 1275265,
+ "patchSha256": "47642e793494338292270a8bb12dea1ed55d322ed3aa5aa7da826a7728327d4f",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-from-vc227.vdp",
  "patches": {
   "225": {
-   "name": "VudzyPlayer-1.26.66-from-vc225.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc227/VudzyPlayer-1.26.66-from-vc225.vdp",
-   "size": 1324722,
-   "sha256": "4e5ced2311a857a5e6f42803da4bc47c5d9bd4a021e753cfedc43bc13e8d20cb"
+   "name": "VudzyPlayer-1.26.67-from-vc225.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-from-vc225.vdp",
+   "size": 1323210,
+   "sha256": "dd9b94f07cf84a06587daa969889c4ce74a1ea3a3f038bf458aaaeea8e045dff"
+  },
+  "227": {
+   "name": "VudzyPlayer-1.26.67-from-vc227.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-from-vc227.vdp",
+   "size": 1275265,
+   "sha256": "47642e793494338292270a8bb12dea1ed55d322ed3aa5aa7da826a7728327d4f"
   }
  }
 }
