@@ -1,26 +1,26 @@
 {
  "app": "clicker",
- "vc": 60,
- "name": "Vudzy Clicker 1.1.48",
- "tag": "clicker-vc60",
- "apk": "VudzyClicker-1.1.48-vc60-signed.apk",
+ "vc": 61,
+ "name": "Vudzy Clicker 1.1.49",
+ "tag": "clicker-vc61",
+ "apk": "VudzyClicker-1.1.49-vc61-signed.apk",
  "size": 209991,
- "sha256": "9b53f25569070e27e60962f68bd637d77de2dc0c3a3c360623e29ff3c792beb2",
- "versionName": "1.1.48",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc60/VudzyClicker-1.1.48-vc60-signed.apk",
- "md5": "5c6f9526053695e863cf9425e492f9e5",
- "patch": "VudzyClicker-1.1.48-from-vc59.vdp",
- "patchFrom": 59,
- "patchSize": 81109,
- "patchSha256": "5b662911fe8ca2c3718c1ad8758a3d810ca0b862b2b1b8029931227da79ebfc7",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc60/VudzyClicker-1.1.48-from-vc59.vdp",
+ "sha256": "0c27687ac9fb981faefc8cd3b36bc1f2c5d32e83473e89924fa9c1682d05922f",
+ "versionName": "1.1.49",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc61/VudzyClicker-1.1.49-vc61-signed.apk",
+ "md5": "d30d8413474c61481b69c6e22434fa0b",
+ "patch": "VudzyClicker-1.1.49-from-vc60.vdp",
+ "patchFrom": 60,
+ "patchSize": 82985,
+ "patchSha256": "bc449d5fa186b9096e13a6a23b8629be08ce7a145a6209f1bae69ca4cc2147f9",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc61/VudzyClicker-1.1.49-from-vc60.vdp",
  "patches": {
-  "59": {
-   "name": "VudzyClicker-1.1.48-from-vc59.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc60/VudzyClicker-1.1.48-from-vc59.vdp",
-   "size": 81109,
-   "sha256": "5b662911fe8ca2c3718c1ad8758a3d810ca0b862b2b1b8029931227da79ebfc7"
+  "60": {
+   "name": "VudzyClicker-1.1.49-from-vc60.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc61/VudzyClicker-1.1.49-from-vc60.vdp",
+   "size": 82985,
+   "sha256": "bc449d5fa186b9096e13a6a23b8629be08ce7a145a6209f1bae69ca4cc2147f9"
   }
  },
- "notes": "زرار التحديث بقى فوق في أول قسم «أخرى» في الشاشة الرئيسية\nولما تنزل نسخة جديدة بيظهر عليه شريط أحمر «جديد»\nوشاشة التحديث بتوريك الجديد في النسخة قبل ما تنزّل"
+ "notes": "أول ما تفعّل التشغيل المجدول هيسألك مرة واحدة تسمح بالتنبيهات الدقيقة، عشان يبدأ في وقته مش متأخر\nالتنبيه بيفضل متسجل بعد ريستارت الموبايل أو تغيير الساعة أو تحديث التطبيق\nالنقر نفسه زي ما هو، مفيش أي تغيير في طريقة الدوس"
 }
