@@ -1,26 +1,26 @@
 {
  "app": "scores",
- "vc": 63,
- "name": "Vudzy Scores 1.7.39",
- "tag": "scores-vc63",
- "apk": "VudzyScores-1.7.39-vc63-signed.apk",
+ "vc": 65,
+ "name": "Vudzy Scores 1.7.41",
+ "tag": "scores-vc65",
+ "apk": "VudzyScores-1.7.41-vc65-signed.apk",
  "size": 1691336,
- "sha256": "c33ea7fd628a46caffdec1c9a90d649626bfe78bfd1ef13422fdc260a8ad165b",
- "versionName": "1.7.39",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc63/VudzyScores-1.7.39-vc63-signed.apk",
- "md5": "4892e252351badfd2c88b4b415b9bcf5",
- "patch": "VudzyScores-1.7.39-from-vc62.vdp",
- "patchFrom": 62,
- "patchSize": 1100258,
- "patchSha256": "1418e6d1c4478563b6f40af881034b8ecbd28d33db7357cbe9abc522e8f209a1",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc63/VudzyScores-1.7.39-from-vc62.vdp",
+ "sha256": "6b399f6a204b43d099408a9091f23fc37cc474f90ca463e2e991e5a2ccd6a10b",
+ "versionName": "1.7.41",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc65/VudzyScores-1.7.41-vc65-signed.apk",
+ "md5": "b88fa6a36f956c8dfd543a26484dd702",
+ "patch": "VudzyScores-1.7.41-from-vc63.vdp",
+ "patchFrom": 63,
+ "patchSize": 1098876,
+ "patchSha256": "ad38ddad3c9223ea1bcfd919e401c09bb1a81446252ebfa8535d1728463748e1",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc65/VudzyScores-1.7.41-from-vc63.vdp",
  "patches": {
-  "62": {
-   "name": "VudzyScores-1.7.39-from-vc62.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc63/VudzyScores-1.7.39-from-vc62.vdp",
-   "size": 1100258,
-   "sha256": "1418e6d1c4478563b6f40af881034b8ecbd28d33db7357cbe9abc522e8f209a1"
+  "63": {
+   "name": "VudzyScores-1.7.41-from-vc63.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc65/VudzyScores-1.7.41-from-vc63.vdp",
+   "size": 1098876,
+   "sha256": "ad38ddad3c9223ea1bcfd919e401c09bb1a81446252ebfa8535d1728463748e1"
   }
  },
- "notes": "زرار التحديث بقى فوق في أول شاشة، وبيظهر عليه شريط أحمر «تحديث جديد» أول ما تنزل نسخة\nشاشة التحديث بقت تقولك الجديد في النسخة قبل ما تنزّل\nمفيش تغيير في المباريات ولا في اللايف — نفس المصادر ونفس التحديث كل دقيقة"
+ "notes": "مباراة الدوري المصري بقت بتفتح وتوريك الفريقين والنتيجة بدل «مش متاح»\nالأرقام جوه الجمل العربي بقت بالعربي في كل الشاشات، ومنها عدد الغيابات\nأسماء الفرق واللاعبين مابتتغيرش — الأرقام بس هي اللي بتتحول"
 }
