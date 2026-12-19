@@ -1,25 +1,25 @@
 {
  "app": "browser",
- "vc": 10,
- "name": "Vudzy Browser 1.0.9",
- "tag": "browser-vc10",
- "apk": "VudzyBrowser-1.0.9-vc10.apk",
- "size": 70620299,
- "sha256": "23acdfd9807f73339bbb1179bd168f665de9d1ceb9dbfd255273a8a427c4ec97",
- "versionName": "1.0.9",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc10/VudzyBrowser-1.0.9-vc10.apk",
- "md5": "f392fc4695237600c49455542d0be735",
- "patch": "VudzyBrowser-vc9-to-vc10.vdp",
- "patchFrom": 9,
- "patchSize": 2616980,
- "patchSha256": "1914f776d570d46590b6ed28eab1647156f15f7ac806e6c188329664f587777f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc10/VudzyBrowser-vc9-to-vc10.vdp",
+ "vc": 12,
+ "name": "Vudzy Browser 1.0.11",
+ "tag": "browser-vc12",
+ "apk": "vudzy-browser-1.0.11-vc12-signed.apk",
+ "size": 71456131,
+ "sha256": "a984b5007e4aae33577e63a365258bed9605a0889a4dd4009cd10043e62d6cc8",
+ "versionName": "1.0.11",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc12/vudzy-browser-1.0.11-vc12-signed.apk",
+ "md5": "61304278dab64993680291ee3bc9075d",
+ "patch": "VudzyBrowser-vc10-to-vc12.vdp",
+ "patchFrom": 10,
+ "patchSize": 3465404,
+ "patchSha256": "fd4cc9190bacb4d7b3add79e7f977c7c2f43b63d344dac8daf291263d27315fe",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc12/VudzyBrowser-vc10-to-vc12.vdp",
  "patches": {
-  "9": {
-   "name": "VudzyBrowser-vc9-to-vc10.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc10/VudzyBrowser-vc9-to-vc10.vdp",
-   "size": 2616980,
-   "sha256": "1914f776d570d46590b6ed28eab1647156f15f7ac806e6c188329664f587777f"
+  "10": {
+   "name": "VudzyBrowser-vc10-to-vc12.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc12/VudzyBrowser-vc10-to-vc12.vdp",
+   "size": 3465404,
+   "sha256": "fd4cc9190bacb4d7b3add79e7f977c7c2f43b63d344dac8daf291263d27315fe"
   }
  }
 }
