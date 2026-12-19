@@ -1,32 +1,26 @@
 {
  "app": "browser",
- "vc": 21,
- "name": "Vudzy Browser 1.0.20",
- "tag": "browser-vc21",
- "apk": "vudzy-browser-1.0.20-vc21-signed.apk",
+ "vc": 22,
+ "name": "Vudzy Browser 1.0.21",
+ "tag": "browser-vc22",
+ "apk": "vudzy-browser-1.0.21-vc22-signed.apk",
  "size": 74896899,
- "sha256": "a656137ed073b400fc6a6741b939870ef4303b41fefa08794f330cb78175558f",
- "versionName": "1.0.20",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc21/vudzy-browser-1.0.20-vc21-signed.apk",
- "md5": "d63a64998ae6a7f444749a340bacbd5b",
- "patch": "vudzy-browser-vc20-to-vc21.vdp",
- "patchFrom": 20,
- "patchSize": 2661650,
- "patchSha256": "7479d41ff2b36eea3ac5cce50a2e05d627af09b886ed7c92c39a3f60612a573c",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc21/vudzy-browser-vc20-to-vc21.vdp",
+ "sha256": "5c4d8e3880ac157e15de5e9113bfa26d5d46e70dde84bf29fccd947be01be1a4",
+ "versionName": "1.0.21",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc22/vudzy-browser-1.0.21-vc22-signed.apk",
+ "md5": "085477cbba3ca9bbab8cef6bd95a4487",
+ "patch": "vudzy-browser-vc21-to-vc22.vdp",
+ "patchFrom": 21,
+ "patchSize": 2604818,
+ "patchSha256": "a444144bcf4ab3fb114fa90049d2a6ccd67fbff506dfbb6fa66ee7573c769e93",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc22/vudzy-browser-vc21-to-vc22.vdp",
  "patches": {
-  "14": {
-   "name": "vudzy-browser-vc14-to-vc21.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc21/vudzy-browser-vc14-to-vc21.vdp",
-   "size": 6896503,
-   "sha256": "1fed1de5f5179b1d695a11d57e24ae84a01fbf100a2aca238cd42f10e7025637"
-  },
-  "20": {
-   "name": "vudzy-browser-vc20-to-vc21.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc21/vudzy-browser-vc20-to-vc21.vdp",
-   "size": 2661650,
-   "sha256": "7479d41ff2b36eea3ac5cce50a2e05d627af09b886ed7c92c39a3f60612a573c"
+  "21": {
+   "name": "vudzy-browser-vc21-to-vc22.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc22/vudzy-browser-vc21-to-vc22.vdp",
+   "size": 2604818,
+   "sha256": "a444144bcf4ab3fb114fa90049d2a6ccd67fbff506dfbb6fa66ee7573c769e93"
   }
  },
- "notes": "نافذة التحميل بتفتح لما يدوس بنفسه: زرار التحميل بيشتغل تاني، والحجب بيمشى جواها\nنافذة من غير لمسة بتترفض من غير أي رسالة\nأيقونة السيرش في شريط العنوان بقت بتفتح الكتابة، وزرار إعادة التحميل بقى بيعمل حاجة دايماً\nأيقونة الموقع: مسارات ووسوم وصورة الموقع، والفشل مش بيتحفظ"
+ "notes": "زرار اعادة التحميل فوق بقى زرار حقيقى بنفس شكل زرار الاعدادات، وبيقرا من نفس المسار بتاع القائمة\nلو الصفحة مالهاش عنوان حى بيرجع يحمّل العنوان الظاهر بدل ما يعمل ولا حاجة\nالتحميل والسيرش وايقونة الموقع زى vc21"
 }
