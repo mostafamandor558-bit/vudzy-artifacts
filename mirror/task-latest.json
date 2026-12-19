@@ -1,25 +1,26 @@
 {
  "app": "task",
- "vc": 22,
- "name": "Vudzy Task 1.1.20",
- "tag": "task-vc22",
- "apk": "VudzyTask-1.1.20-vc22-signed.apk",
+ "vc": 23,
+ "name": "Vudzy Task 1.1.21",
+ "tag": "task-vc23",
+ "apk": "VudzyTask-1.1.21-vc23-signed.apk",
  "size": 125488,
- "sha256": "372bd8fed47f1ee8d899c95a1827d0738086127774163b1628da9a99f108d6ea",
- "versionName": "1.1.20",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc22/VudzyTask-1.1.20-vc22-signed.apk",
- "md5": "0d8edf8bd6a61b08cfbd5a10ba19ea1f",
- "patch": "VudzyTask-1.1.20-from-vc20.vdp",
- "patchFrom": 20,
- "patchSize": 51637,
- "patchSha256": "5b182be28c463c7e04c4fed5e4b31bbac40d0a4c494c629b855a402ec463663f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc22/VudzyTask-1.1.20-from-vc20.vdp",
+ "sha256": "6e0eec347d6b94e655ec10e513c826f618bb88b7396b05707e1b2986ab309505",
+ "versionName": "1.1.21",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc23/VudzyTask-1.1.21-vc23-signed.apk",
+ "md5": "db07c6c1ca3b8dae477bac273092c50f",
+ "patch": "VudzyTask-1.1.21-from-vc22.vdp",
+ "patchFrom": 22,
+ "patchSize": 56662,
+ "patchSha256": "783c7ffc07d5d18a0d732289f12a145a73454a115fad6e8682d3d806734ae339",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc23/VudzyTask-1.1.21-from-vc22.vdp",
  "patches": {
-  "20": {
-   "name": "VudzyTask-1.1.20-from-vc20.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc22/VudzyTask-1.1.20-from-vc20.vdp",
-   "size": 51637,
-   "sha256": "5b182be28c463c7e04c4fed5e4b31bbac40d0a4c494c629b855a402ec463663f"
+  "22": {
+   "name": "VudzyTask-1.1.21-from-vc22.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc23/VudzyTask-1.1.21-from-vc22.vdp",
+   "size": 56662,
+   "sha256": "783c7ffc07d5d18a0d732289f12a145a73454a115fad6e8682d3d806734ae339"
   }
- }
+ },
+ "notes": "زرار التحديث بقى فوق في أول شاشة بدل آخرها · ولما تنزل نسخة جديدة بيظهر عليه «تحديث جديد» بالأحمر · وشاشة التحديث بتوريك الجديد في النسخة قبل ما تنزّل"
 }
