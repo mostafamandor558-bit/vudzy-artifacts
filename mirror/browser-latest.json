@@ -1,43 +1,38 @@
 {
  "app": "browser",
- "vc": 19,
- "name": "Vudzy Browser 1.0.18",
- "tag": "browser-vc19",
- "apk": "vudzy-browser-1.0.18-vc19-signed.apk",
+ "vc": 20,
+ "name": "Vudzy Browser 1.0.19",
+ "tag": "browser-vc20",
+ "apk": "vudzy-browser-1.0.19-vc20-signed.apk",
  "size": 74896899,
- "sha256": "ab529a9706dcbef5743c160e3b9982d7d08d06ff22d1599abe312f05dd6e7d58",
- "versionName": "1.0.18",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc19/vudzy-browser-1.0.18-vc19-signed.apk",
- "md5": "5229060031b87ea5ebd8e98d492fe760",
- "patch": "vudzy-browser-vc17-to-vc19.vdp",
- "patchFrom": 17,
- "patchSize": 6886917,
- "patchSha256": "b61d56bb016032b9c9051ff44eb6934bcec04f6836294211383cad67d23faa5f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc19/vudzy-browser-vc17-to-vc19.vdp",
+ "sha256": "1b16bb0a712f21b4180750dc9bdbf980140625b6a839b83c9c73a363406d725c",
+ "versionName": "1.0.19",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc20/vudzy-browser-1.0.19-vc20-signed.apk",
+ "md5": "f183a373c7104bb50abc7a9c3eaef834",
+ "patch": "vudzy-browser-vc19-to-vc20.vdp",
+ "patchFrom": 19,
+ "patchSize": 2646277,
+ "patchSha256": "b7d09937b50be24569728c8bab59130f3cb3caf24d3db320b177540a79aeda32",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc20/vudzy-browser-vc19-to-vc20.vdp",
  "patches": {
   "14": {
-   "name": "vudzy-browser-vc14-to-vc19.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc19/vudzy-browser-vc14-to-vc19.vdp",
-   "size": 6885513,
-   "sha256": "8849d0fb9264f61d7b7e386f63c341b553d48cb8fcc11b9b919f60792e038204"
-  },
-  "15": {
-   "name": "vudzy-browser-vc15-to-vc19.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc19/vudzy-browser-vc15-to-vc19.vdp",
-   "size": 6882094,
-   "sha256": "54f064174c89c1133cf106e4e6fd2222733720777d2498245dd8c355b8eaca87"
-  },
-  "16": {
-   "name": "vudzy-browser-vc16-to-vc19.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc19/vudzy-browser-vc16-to-vc19.vdp",
-   "size": 6889816,
-   "sha256": "90324a21ddc34df54898fa5c0bbf5a07a1d50b178e811bd24980dfcd17c9c043"
+   "name": "vudzy-browser-vc14-to-vc20.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc20/vudzy-browser-vc14-to-vc20.vdp",
+   "size": 6890474,
+   "sha256": "16300285729b4d4d5a768c23c7fc723540a11a21e68ece86641c15830c178cd1"
   },
   "17": {
-   "name": "vudzy-browser-vc17-to-vc19.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc19/vudzy-browser-vc17-to-vc19.vdp",
-   "size": 6886917,
-   "sha256": "b61d56bb016032b9c9051ff44eb6934bcec04f6836294211383cad67d23faa5f"
+   "name": "vudzy-browser-vc17-to-vc20.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc20/vudzy-browser-vc17-to-vc20.vdp",
+   "size": 6893444,
+   "sha256": "41f543595a808f4dd5564bdd0c27a8373f5ac5096be028aab6f3df5ae7b64eac"
+  },
+  "19": {
+   "name": "vudzy-browser-vc19-to-vc20.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc20/vudzy-browser-vc19-to-vc20.vdp",
+   "size": 2646277,
+   "sha256": "b7d09937b50be24569728c8bab59130f3cb3caf24d3db320b177540a79aeda32"
   }
- }
+ },
+ "notes": "التحديث بقى في القائمة الرئيسية مع شارة «جديد» ظاهرة لما تنزل نسخة جديدة\nمحرك البحث بقى على بعد ضغطة واحدة من القائمة\nالإعدادات النادرة اتلمّت في الإعدادات، والقائمة فضلت للحاجات اليومية\nشاشة التحديث بقت بتعرض اللي اتغير في النسخة، من السيرفر مباشرة"
 }
