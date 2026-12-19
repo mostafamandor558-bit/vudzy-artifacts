@@ -1,25 +1,25 @@
 {
  "app": "tube",
- "vc": 101,
- "name": "Vudzy Tube 5.12.2",
- "tag": "tube-vc101",
- "apk": "VudzyTube-5.12.2-vc101.apk",
+ "vc": 103,
+ "name": "Vudzy Tube 5.12.4",
+ "tag": "tube-vc103",
+ "apk": "VudzyTube-5.12.4-vc103-signed.apk",
  "size": 56030222,
- "sha256": "c2075a1585d7a7627d13d2563c68c5d9f6b3f8b01ff4e1a926938da8ba98bdaa",
- "versionName": "5.12.2",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc101/VudzyTube-5.12.2-vc101.apk",
- "md5": "650084df16a08fa6ce01ce5d1a521b50",
- "patch": "VudzyTube-5.12.2-from-vc100.vdp",
- "patchFrom": 100,
- "patchSize": 1831303,
- "patchSha256": "74843dd3f09990a73ada6e471ebbf69d68f92edc9590b8bdc886ab9b0b409a69",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc101/VudzyTube-5.12.2-from-vc100.vdp",
+ "sha256": "67d4edbb0d9aa4d97f6e25017d10f97cba3b00f46e24c505acfc4da3bc2938d7",
+ "versionName": "5.12.4",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc103/VudzyTube-5.12.4-vc103-signed.apk",
+ "md5": "26a9b481b20cd8193aa156ad0b40538c",
+ "patch": "VudzyTube-5.12.4-from-vc102.vdp",
+ "patchFrom": 102,
+ "patchSize": 1818103,
+ "patchSha256": "dc4d2d78da39ededf56006bdfae033de2d603eb659c3e8abf41065b756cdccb9",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc103/VudzyTube-5.12.4-from-vc102.vdp",
  "patches": {
-  "100": {
-   "name": "VudzyTube-5.12.2-from-vc100.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc101/VudzyTube-5.12.2-from-vc100.vdp",
-   "size": 1831303,
-   "sha256": "74843dd3f09990a73ada6e471ebbf69d68f92edc9590b8bdc886ab9b0b409a69"
+  "102": {
+   "name": "VudzyTube-5.12.4-from-vc102.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc103/VudzyTube-5.12.4-from-vc102.vdp",
+   "size": 1818103,
+   "sha256": "dc4d2d78da39ededf56006bdfae033de2d603eb659c3e8abf41065b756cdccb9"
   }
  }
 }
