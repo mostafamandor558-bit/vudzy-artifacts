@@ -1,1 +1,13 @@
-{"app":"ai","vc":18,"name":"Vudzy AI 1.18","tag":"ai-vc18","apk":"VudzyAI-1.18-vc18.apk","size":371501,"sha256":"d867f8046212164d43c0d1fc65d8eb925dbd226b19977d75b83edeb4510929a4","versionName":"1.18","md5":"ae7193dcec43b01ab49b76ef264fa6ca","apkUrl":"https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc18/VudzyAI-1.18-vc18.apk"}
+{
+ "app": "ai",
+ "vc": 19,
+ "name": "Vudzy AI 1.19",
+ "tag": "ai-vc19",
+ "apk": "VudzyAI-1.19-vc19.apk",
+ "size": 375597,
+ "sha256": "80b345636434dd711bec81c041d69d4353c04a8e91c45614b24f715a096bdc0a",
+ "versionName": "1.19",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc19/VudzyAI-1.19-vc19.apk",
+ "md5": "f3144bd518cc021e05d4e5d1fd167d86",
+ "notes": "شاشة تحديثات جديدة فيها النسخة اللي عندك وآخر نسخة على السيرفر\nقائمة «اللي جديد» بتتقرأ من المانيفست مش من الكود\nمدخل التحديثات ظاهر في القائمة الرئيسية مع علامة «جديد» لما تبقى فيه نسخة أحدث\nالأبديتر بقى بيقرأ الميرور من raw CDN بس وبيحمّل من GitHub مباشرة — أسرع ومفيش نداء لـapi.github.com"
+}
