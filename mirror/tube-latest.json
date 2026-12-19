@@ -1,26 +1,26 @@
 {
  "app": "tube",
- "vc": 104,
- "name": "Vudzy Tube 5.12.5",
- "tag": "tube-vc104",
- "apk": "VudzyTube-5.12.5-vc104-signed.apk",
+ "vc": 106,
+ "name": "Vudzy Tube 5.12.7",
+ "tag": "tube-vc106",
+ "apk": "VudzyTube-5.12.7-vc106-signed.apk",
  "size": 56030222,
- "sha256": "fcc2f9f24a193f102ffa0865d642f1cadce0b470d7fc8d370184ce329b23cfd9",
- "versionName": "5.12.5",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc104/VudzyTube-5.12.5-vc104-signed.apk",
- "md5": "12ee73d7cf4e8da19f1d299284fa5ab7",
- "patch": "VudzyTube-5.12.5-from-vc103.vdp",
- "patchFrom": 103,
- "patchSize": 1810183,
- "patchSha256": "a06079e061b8f9d7bd1a050f3e5cac327f3e2236cce6e9282ee006fb7da2a292",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc104/VudzyTube-5.12.5-from-vc103.vdp",
+ "sha256": "f1e7d7666bb344284ae3d727b613de57d7595df145b0be25878ee6b21f038823",
+ "versionName": "5.12.7",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc106/VudzyTube-5.12.7-vc106-signed.apk",
+ "md5": "e23feb88a06098d3c9be22b393e20a69",
+ "patch": "VudzyTube-5.12.7-from-vc104.vdp",
+ "patchFrom": 104,
+ "patchSize": 1807841,
+ "patchSha256": "9847e6de486d2b7b8d26f80fc38fe04f1bf5e103216c207611aacfcca319cb34",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc106/VudzyTube-5.12.7-from-vc104.vdp",
  "patches": {
-  "103": {
-   "name": "VudzyTube-5.12.5-from-vc103.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc104/VudzyTube-5.12.5-from-vc103.vdp",
-   "size": 1810183,
-   "sha256": "a06079e061b8f9d7bd1a050f3e5cac327f3e2236cce6e9282ee006fb7da2a292"
+  "104": {
+   "name": "VudzyTube-5.12.7-from-vc104.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc106/VudzyTube-5.12.7-from-vc104.vdp",
+   "size": 1807841,
+   "sha256": "9847e6de486d2b7b8d26f80fc38fe04f1bf5e103216c207611aacfcca319cb34"
   }
  },
- "notes": "زرار التحديث بقى فوق في أول شاشة، وبيظهر عليه شريط أحمر «تحديث جديد» أول ما تنزل نسخة\nشاشة التحديث بقت تقولك الجديد في النسخة قبل ما تنزّل\nمفيش تغيير في التحميل نفسه — نفس المحرك ونفس الإعدادات"
+ "notes": "زرار المشغل العائم بيقولك ليه مش شغال لو دوسه انت، وبيسكت لو خرجت من التطبيق بنفسك\nأرقام الصوت والسطوع والسرعة والجودة بقت بالعربي في الشاشة العربي، وبالإنجليزي في الشاشة الإنجليزي\n«نزّل الكل» موجود زي ما هو"
 }
