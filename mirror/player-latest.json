@@ -1,31 +1,31 @@
 {
  "app": "player",
- "vc": 228,
- "name": "Vudzy Player 1.26.67",
- "tag": "player-vc228",
- "apk": "VudzyPlayer-1.26.67-vc228-signed.apk",
+ "vc": 229,
+ "name": "Vudzy Player 1.26.68",
+ "tag": "player-vc229",
+ "apk": "VudzyPlayer-1.26.68-vc229-signed.apk",
  "size": 12327008,
- "sha256": "98162f5fc6a0f8e61f9521fce82f7d7c2879bf92aa72039bbe4d467342e64555",
- "versionName": "1.26.67",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-vc228-signed.apk",
- "md5": "6d02f61c223b8bf1197765a86364d15f",
- "patch": "VudzyPlayer-1.26.67-from-vc227.vdp",
- "patchFrom": 227,
- "patchSize": 1275265,
- "patchSha256": "47642e793494338292270a8bb12dea1ed55d322ed3aa5aa7da826a7728327d4f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-from-vc227.vdp",
+ "sha256": "26cfbc6c35d3244f141aca4f0defb8569fa29fc4a812b1fcb983fe9975322751",
+ "versionName": "1.26.68",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc229/VudzyPlayer-1.26.68-vc229-signed.apk",
+ "md5": "c4627eedcd10f840943dff8280a5d5c9",
+ "patch": "VudzyPlayer-1.26.68-from-vc228.vdp",
+ "patchFrom": 228,
+ "patchSize": 1311520,
+ "patchSha256": "bdfa904227b1678efb6c95d47130e0199f9f5ac78c8db20410fb5744f83bd41b",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc229/VudzyPlayer-1.26.68-from-vc228.vdp",
  "patches": {
-  "225": {
-   "name": "VudzyPlayer-1.26.67-from-vc225.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-from-vc225.vdp",
-   "size": 1323210,
-   "sha256": "dd9b94f07cf84a06587daa969889c4ce74a1ea3a3f038bf458aaaeea8e045dff"
-  },
   "227": {
-   "name": "VudzyPlayer-1.26.67-from-vc227.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc228/VudzyPlayer-1.26.67-from-vc227.vdp",
-   "size": 1275265,
-   "sha256": "47642e793494338292270a8bb12dea1ed55d322ed3aa5aa7da826a7728327d4f"
+   "name": "VudzyPlayer-1.26.68-from-vc227.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc229/VudzyPlayer-1.26.68-from-vc227.vdp",
+   "size": 1306122,
+   "sha256": "2c6c731db138ab284ed20c4ed279ae835d006f097d6c07f533f9084b6bac6232"
+  },
+  "228": {
+   "name": "VudzyPlayer-1.26.68-from-vc228.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc229/VudzyPlayer-1.26.68-from-vc228.vdp",
+   "size": 1311520,
+   "sha256": "bdfa904227b1678efb6c95d47130e0199f9f5ac78c8db20410fb5744f83bd41b"
   }
  }
 }
