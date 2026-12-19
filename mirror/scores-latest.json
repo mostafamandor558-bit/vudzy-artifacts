@@ -1,12 +1,25 @@
 {
  "app": "scores",
- "vc": 59,
- "name": "Vudzy Scores 1.7.35",
- "tag": "scores-vc59",
- "apk": "VudzyScores-1.7.35-vc59.apk",
+ "vc": 61,
+ "name": "Vudzy Scores 1.7.37",
+ "tag": "scores-vc61",
+ "apk": "VudzyScores-1.7.37-vc61.apk",
  "size": 1691336,
- "sha256": "7e673be1206b7655b79b1fe0142b21841456bfcdafa4bb1dfded2a23afe0943b",
- "versionName": "1.7.35",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc59/VudzyScores-1.7.35-vc59.apk",
- "md5": "942c94089a4832029935ea676376f608"
+ "sha256": "1715f0ed6076edc0ec0ebf5b2495b942baf178c14372595407d379a53bd1daef",
+ "versionName": "1.7.37",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc61/VudzyScores-1.7.37-vc61.apk",
+ "md5": "9d1d760a770d1a2425a29125eecef200",
+ "patch": "VudzyScores-1.7.37-from-vc60.vdp",
+ "patchFrom": 60,
+ "patchSize": 1098562,
+ "patchSha256": "29e79c47c316fdc046916f794da85380bc3033dfe3a64bfcab7bbdaa76624a1c",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc61/VudzyScores-1.7.37-from-vc60.vdp",
+ "patches": {
+  "60": {
+   "name": "VudzyScores-1.7.37-from-vc60.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc61/VudzyScores-1.7.37-from-vc60.vdp",
+   "size": 1098562,
+   "sha256": "29e79c47c316fdc046916f794da85380bc3033dfe3a64bfcab7bbdaa76624a1c"
+  }
+ }
 }
