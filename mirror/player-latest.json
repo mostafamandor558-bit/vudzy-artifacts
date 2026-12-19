@@ -1,25 +1,25 @@
 {
  "app": "player",
- "vc": 217,
- "name": "Vudzy Player 1.26.56",
- "tag": "player-vc217",
- "apk": "VudzyPlayer-1.26.56-vc217.apk",
- "size": 16115263,
- "sha256": "fc720b3c82f4f60f005117d96a54f190ebe92bc91ccbcd94c362b0d56bd601ff",
- "versionName": "1.26.56",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc217/VudzyPlayer-1.26.56-vc217.apk",
- "md5": "e2600460d2f9283bed3e498f48b739ae",
- "patch": "VudzyPlayer-1.26.56-from-vc216.vdp",
- "patchFrom": 216,
- "patchSize": 3493258,
- "patchSha256": "8efe32b8458f46dcecd18558bf96de0dbac631b3190cfbc71d3fb7975a14400c",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc217/VudzyPlayer-1.26.56-from-vc216.vdp",
+ "vc": 227,
+ "name": "Vudzy Player 1.26.66",
+ "tag": "player-vc227",
+ "apk": "VudzyPlayer-1.26.66-vc227.apk",
+ "size": 12327008,
+ "sha256": "5fed5c54aa426d0a0903afacf29f77491c2100f32b8c650be0c7e32f49495b25",
+ "versionName": "1.26.66",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc227/VudzyPlayer-1.26.66-vc227.apk",
+ "md5": "dc45016105a98e4f4c5e18f8d75a5734",
+ "patch": "VudzyPlayer-1.26.66-from-vc225.vdp",
+ "patchFrom": 225,
+ "patchSize": 1324722,
+ "patchSha256": "4e5ced2311a857a5e6f42803da4bc47c5d9bd4a021e753cfedc43bc13e8d20cb",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc227/VudzyPlayer-1.26.66-from-vc225.vdp",
  "patches": {
-  "216": {
-   "name": "VudzyPlayer-1.26.56-from-vc216.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc217/VudzyPlayer-1.26.56-from-vc216.vdp",
-   "size": 3493258,
-   "sha256": "8efe32b8458f46dcecd18558bf96de0dbac631b3190cfbc71d3fb7975a14400c"
+  "225": {
+   "name": "VudzyPlayer-1.26.66-from-vc225.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc227/VudzyPlayer-1.26.66-from-vc225.vdp",
+   "size": 1324722,
+   "sha256": "4e5ced2311a857a5e6f42803da4bc47c5d9bd4a021e753cfedc43bc13e8d20cb"
   }
  }
 }
