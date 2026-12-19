@@ -1,25 +1,25 @@
 {
  "app": "tube",
- "vc": 100,
- "name": "Vudzy Tube 5.12.1",
- "tag": "tube-vc100",
- "apk": "VudzyTube-5.12.1-vc100.apk",
- "size": 59450440,
- "sha256": "597f4e03d4308ec56c959b56b4a5ea7a3368e306683439a9cf12f19f6f361758",
- "versionName": "5.12.1",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc100/VudzyTube-5.12.1-vc100.apk",
- "md5": "4bb465f5a30accd1526759e5e5033926",
- "patch": "VudzyTube-5.12.1-from-vc97.vdp",
- "patchFrom": 97,
- "patchSize": 3470089,
- "patchSha256": "af353157e2dc4a484f4c7fbbba7abb6f72e7a4b7c8ff9617272e863a8d310e65",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc100/VudzyTube-5.12.1-from-vc97.vdp",
+ "vc": 101,
+ "name": "Vudzy Tube 5.12.2",
+ "tag": "tube-vc101",
+ "apk": "VudzyTube-5.12.2-vc101.apk",
+ "size": 56030222,
+ "sha256": "c2075a1585d7a7627d13d2563c68c5d9f6b3f8b01ff4e1a926938da8ba98bdaa",
+ "versionName": "5.12.2",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc101/VudzyTube-5.12.2-vc101.apk",
+ "md5": "650084df16a08fa6ce01ce5d1a521b50",
+ "patch": "VudzyTube-5.12.2-from-vc100.vdp",
+ "patchFrom": 100,
+ "patchSize": 1831303,
+ "patchSha256": "74843dd3f09990a73ada6e471ebbf69d68f92edc9590b8bdc886ab9b0b409a69",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc101/VudzyTube-5.12.2-from-vc100.vdp",
  "patches": {
-  "97": {
-   "name": "VudzyTube-5.12.1-from-vc97.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc100/VudzyTube-5.12.1-from-vc97.vdp",
-   "size": 3470089,
-   "sha256": "af353157e2dc4a484f4c7fbbba7abb6f72e7a4b7c8ff9617272e863a8d310e65"
+  "100": {
+   "name": "VudzyTube-5.12.2-from-vc100.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc101/VudzyTube-5.12.2-from-vc100.vdp",
+   "size": 1831303,
+   "sha256": "74843dd3f09990a73ada6e471ebbf69d68f92edc9590b8bdc886ab9b0b409a69"
   }
  }
 }
