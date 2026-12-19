@@ -1,31 +1,31 @@
 {
  "app": "browser",
- "vc": 13,
- "name": "Vudzy Browser 1.0.12",
- "tag": "browser-vc13",
- "apk": "vudzy-browser-1.0.12-vc13-signed.apk",
- "size": 71456131,
- "sha256": "0211d250ebd1eaebcf1ea2b3b51fc2918b9a9c86eda8ecd386ece22a8a517fcd",
- "versionName": "1.0.12",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc13/vudzy-browser-1.0.12-vc13-signed.apk",
- "md5": "de72ce633ace65aa449669e741052d61",
- "patch": "VudzyBrowser-vc12-to-vc13.vdp",
- "patchFrom": 12,
- "patchSize": 2627972,
- "patchSha256": "8cf7434d247b9c7ef65496ebf639a9730db2be61f93474f374fdf249031eb360",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc13/VudzyBrowser-vc12-to-vc13.vdp",
+ "vc": 14,
+ "name": "Vudzy Browser 1.0.13",
+ "tag": "browser-vc14",
+ "apk": "vudzy-browser-1.0.13-vc14-signed.apk",
+ "size": 74572759,
+ "sha256": "da002b8fd12e6f7ead0101731f86b6a7f4a4ef1051c7dee3c48820b576d93e9e",
+ "versionName": "1.0.13",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc14/vudzy-browser-1.0.13-vc14-signed.apk",
+ "md5": "687c01546f54ea723b711c78b14c24dc",
+ "patch": "VudzyBrowser-vc13-to-vc14.vdp",
+ "patchFrom": 13,
+ "patchSize": 6581929,
+ "patchSha256": "3b2b56e81a5c662e8762251628b3219931eb07b677c60d4c442d37216ee41090",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc14/VudzyBrowser-vc13-to-vc14.vdp",
  "patches": {
-  "10": {
-   "name": "VudzyBrowser-vc10-to-vc13.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc13/VudzyBrowser-vc10-to-vc13.vdp",
-   "size": 3471018,
-   "sha256": "f71470ad6dafaeabd32bf8efda05b41b3c2cec06f65a27d574319a96d7114a46"
-  },
   "12": {
-   "name": "VudzyBrowser-vc12-to-vc13.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc13/VudzyBrowser-vc12-to-vc13.vdp",
-   "size": 2627972,
-   "sha256": "8cf7434d247b9c7ef65496ebf639a9730db2be61f93474f374fdf249031eb360"
+   "name": "VudzyBrowser-vc12-to-vc14.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc14/VudzyBrowser-vc12-to-vc14.vdp",
+   "size": 6584298,
+   "sha256": "59ff74d3a11f14524a2970d6e9691270c2b70aea7fc81263662b2d7b168a1b92"
+  },
+  "13": {
+   "name": "VudzyBrowser-vc13-to-vc14.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc14/VudzyBrowser-vc13-to-vc14.vdp",
+   "size": 6581929,
+   "sha256": "3b2b56e81a5c662e8762251628b3219931eb07b677c60d4c442d37216ee41090"
   }
  }
 }
