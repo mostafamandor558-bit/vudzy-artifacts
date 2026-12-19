@@ -1,12 +1,12 @@
 {
  "app": "task",
- "vc": 18,
- "name": "Vudzy Task 1.1.16",
- "tag": "task-vc18",
- "apk": "VudzyTask-1.1.16-vc18.apk",
+ "vc": 20,
+ "name": "Vudzy Task 1.1.18",
+ "tag": "task-vc20",
+ "apk": "VudzyTask-1.1.18-vc20.apk",
  "size": 125488,
- "sha256": "298ef841bdb0fbc6161e1745d441c7256ad928ed91caf4eb772f3c3dc1a221c5",
- "versionName": "1.1.16",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc18/VudzyTask-1.1.16-vc18.apk",
- "md5": "6bd541eb835cab36280589d6f3be1af3"
+ "sha256": "0ef84b840608993b8b11d9e7306b2505e63ca6eadbb8810faa5f0b864d7f4621",
+ "versionName": "1.1.18",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/task-vc20/VudzyTask-1.1.18-vc20.apk",
+ "md5": "799e967a7290f44d6e53bcae6c3b7e1a"
 }
