@@ -1,26 +1,26 @@
 {
  "app": "scores",
- "vc": 65,
- "name": "Vudzy Scores 1.7.41",
- "tag": "scores-vc65",
- "apk": "VudzyScores-1.7.41-vc65-signed.apk",
- "size": 1691336,
- "sha256": "6b399f6a204b43d099408a9091f23fc37cc474f90ca463e2e991e5a2ccd6a10b",
- "versionName": "1.7.41",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc65/VudzyScores-1.7.41-vc65-signed.apk",
- "md5": "b88fa6a36f956c8dfd543a26484dd702",
- "patch": "VudzyScores-1.7.41-from-vc63.vdp",
- "patchFrom": 63,
- "patchSize": 1098876,
- "patchSha256": "ad38ddad3c9223ea1bcfd919e401c09bb1a81446252ebfa8535d1728463748e1",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc65/VudzyScores-1.7.41-from-vc63.vdp",
+ "vc": 67,
+ "name": "Vudzy Scores 1.7.43",
+ "tag": "scores-vc67",
+ "apk": "VudzyScores-1.7.43-vc67-signed.apk",
+ "size": 1695432,
+ "sha256": "70bc1050d8c52e8a23cc82fd335ec9ef9e0146a1fadd617c808d124c2eac14a2",
+ "versionName": "1.7.43",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc67/VudzyScores-1.7.43-vc67-signed.apk",
+ "md5": "05c1589bce0138fdb04e7eb26c97de3a",
+ "patch": "VudzyScores-1.7.43-from-vc65.vdp",
+ "patchFrom": 65,
+ "patchSize": 1107268,
+ "patchSha256": "6ddd8d52f692d74895d46bc0d7982e52f860875ea740ddc870109b06954ed21f",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc67/VudzyScores-1.7.43-from-vc65.vdp",
  "patches": {
-  "63": {
-   "name": "VudzyScores-1.7.41-from-vc63.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc65/VudzyScores-1.7.41-from-vc63.vdp",
-   "size": 1098876,
-   "sha256": "ad38ddad3c9223ea1bcfd919e401c09bb1a81446252ebfa8535d1728463748e1"
+  "65": {
+   "name": "VudzyScores-1.7.43-from-vc65.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc67/VudzyScores-1.7.43-from-vc65.vdp",
+   "size": 1107268,
+   "sha256": "6ddd8d52f692d74895d46bc0d7982e52f860875ea740ddc870109b06954ed21f"
   }
  },
- "notes": "مباراة الدوري المصري بقت بتفتح وتوريك الفريقين والنتيجة بدل «مش متاح»\nالأرقام جوه الجمل العربي بقت بالعربي في كل الشاشات، ومنها عدد الغيابات\nأسماء الفرق واللاعبين مابتتغيرش — الأرقام بس هي اللي بتتحول"
+ "notes": "فتح التطبيق مابقاش يستنى الدور على الدوري المصري: اللي متخزن بيظهر على طول والباقي بينزل في الخلفية\nأي طلب بيتأخر عن وقته بيتخطى والجولة بتتحسب مؤجلة وترجع لها بعدين، مش بيمسك الشاشة\nطلبات الدوري المصري بقت ٣ في نفس الوقت على الأكثر، وبين كل طلب ٢.١ ثانية زي ما كان\nشاشة الدوري المصري: الجدول والمباريات بيظهروا فورًا من اللي متخزن، والتحميل بيكمل تحت من غير ما يقف قدامك"
 }
