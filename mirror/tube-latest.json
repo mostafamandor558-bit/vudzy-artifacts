@@ -1,25 +1,26 @@
 {
  "app": "tube",
- "vc": 103,
- "name": "Vudzy Tube 5.12.4",
- "tag": "tube-vc103",
- "apk": "VudzyTube-5.12.4-vc103-signed.apk",
+ "vc": 104,
+ "name": "Vudzy Tube 5.12.5",
+ "tag": "tube-vc104",
+ "apk": "VudzyTube-5.12.5-vc104-signed.apk",
  "size": 56030222,
- "sha256": "67d4edbb0d9aa4d97f6e25017d10f97cba3b00f46e24c505acfc4da3bc2938d7",
- "versionName": "5.12.4",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc103/VudzyTube-5.12.4-vc103-signed.apk",
- "md5": "26a9b481b20cd8193aa156ad0b40538c",
- "patch": "VudzyTube-5.12.4-from-vc102.vdp",
- "patchFrom": 102,
- "patchSize": 1818103,
- "patchSha256": "dc4d2d78da39ededf56006bdfae033de2d603eb659c3e8abf41065b756cdccb9",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc103/VudzyTube-5.12.4-from-vc102.vdp",
+ "sha256": "fcc2f9f24a193f102ffa0865d642f1cadce0b470d7fc8d370184ce329b23cfd9",
+ "versionName": "5.12.5",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc104/VudzyTube-5.12.5-vc104-signed.apk",
+ "md5": "12ee73d7cf4e8da19f1d299284fa5ab7",
+ "patch": "VudzyTube-5.12.5-from-vc103.vdp",
+ "patchFrom": 103,
+ "patchSize": 1810183,
+ "patchSha256": "a06079e061b8f9d7bd1a050f3e5cac327f3e2236cce6e9282ee006fb7da2a292",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc104/VudzyTube-5.12.5-from-vc103.vdp",
  "patches": {
-  "102": {
-   "name": "VudzyTube-5.12.4-from-vc102.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc103/VudzyTube-5.12.4-from-vc102.vdp",
-   "size": 1818103,
-   "sha256": "dc4d2d78da39ededf56006bdfae033de2d603eb659c3e8abf41065b756cdccb9"
+  "103": {
+   "name": "VudzyTube-5.12.5-from-vc103.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc104/VudzyTube-5.12.5-from-vc103.vdp",
+   "size": 1810183,
+   "sha256": "a06079e061b8f9d7bd1a050f3e5cac327f3e2236cce6e9282ee006fb7da2a292"
   }
- }
+ },
+ "notes": "زرار التحديث بقى فوق في أول شاشة، وبيظهر عليه شريط أحمر «تحديث جديد» أول ما تنزل نسخة\nشاشة التحديث بقت تقولك الجديد في النسخة قبل ما تنزّل\nمفيش تغيير في التحميل نفسه — نفس المحرك ونفس الإعدادات"
 }
