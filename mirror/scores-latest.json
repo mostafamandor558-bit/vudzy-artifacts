@@ -1,25 +1,25 @@
 {
  "app": "scores",
- "vc": 61,
- "name": "Vudzy Scores 1.7.37",
- "tag": "scores-vc61",
- "apk": "VudzyScores-1.7.37-vc61.apk",
+ "vc": 62,
+ "name": "Vudzy Scores 1.7.38",
+ "tag": "scores-vc62",
+ "apk": "VudzyScores-1.7.38-vc62-signed.apk",
  "size": 1691336,
- "sha256": "1715f0ed6076edc0ec0ebf5b2495b942baf178c14372595407d379a53bd1daef",
- "versionName": "1.7.37",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc61/VudzyScores-1.7.37-vc61.apk",
- "md5": "9d1d760a770d1a2425a29125eecef200",
- "patch": "VudzyScores-1.7.37-from-vc60.vdp",
- "patchFrom": 60,
- "patchSize": 1098562,
- "patchSha256": "29e79c47c316fdc046916f794da85380bc3033dfe3a64bfcab7bbdaa76624a1c",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc61/VudzyScores-1.7.37-from-vc60.vdp",
+ "sha256": "22cf8470552df332ce25c9d4eeb15fd634378a0f5cb904045ed0275ae58d2244",
+ "versionName": "1.7.38",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc62/VudzyScores-1.7.38-vc62-signed.apk",
+ "md5": "a19f9ed9b65ce0e7981f1270662a7ab0",
+ "patch": "VudzyScores-1.7.38-from-vc61.vdp",
+ "patchFrom": 61,
+ "patchSize": 1100394,
+ "patchSha256": "a0709fac28d222f2425d03950ac103f18228ac31292c67649de0eefab80db592",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc62/VudzyScores-1.7.38-from-vc61.vdp",
  "patches": {
-  "60": {
-   "name": "VudzyScores-1.7.37-from-vc60.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc61/VudzyScores-1.7.37-from-vc60.vdp",
-   "size": 1098562,
-   "sha256": "29e79c47c316fdc046916f794da85380bc3033dfe3a64bfcab7bbdaa76624a1c"
+  "61": {
+   "name": "VudzyScores-1.7.38-from-vc61.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc62/VudzyScores-1.7.38-from-vc61.vdp",
+   "size": 1100394,
+   "sha256": "a0709fac28d222f2425d03950ac103f18228ac31292c67649de0eefab80db592"
   }
  }
 }
