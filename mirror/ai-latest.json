@@ -1,12 +1,12 @@
 {
  "app": "ai",
- "vc": 14,
- "name": "Vudzy AI 1.14",
- "tag": "ai-vc14",
- "apk": "VudzyAI-1.14-vc14.apk",
- "size": 363309,
- "sha256": "a9e486b2d827d97701c54c9db62080c815abda630cc5abb2a4b53c4b43bc71a6",
- "versionName": "1.14",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc14/VudzyAI-1.14-vc14.apk",
- "md5": "7d841f659f9f0522dfe3ec364a740cf8"
+ "vc": 16,
+ "name": "Vudzy AI 1.16",
+ "tag": "ai-vc16",
+ "apk": "VudzyAI-1.16-vc16.apk",
+ "size": 371501,
+ "sha256": "c78f86313b01990014370c762e8af42537587bd02603c527564d232f601c1e23",
+ "versionName": "1.16",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc16/VudzyAI-1.16-vc16.apk",
+ "md5": "037cc6ce83e33eaecd88096e5f37aeb4"
 }
