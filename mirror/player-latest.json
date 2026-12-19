@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 230,
- "name": "Vudzy Player 1.26.69",
- "tag": "player-vc230",
- "apk": "VudzyPlayer-1.26.69-vc230-signed.apk",
+ "vc": 234,
+ "name": "Vudzy Player 1.26.73",
+ "tag": "player-vc234",
+ "apk": "VudzyPlayer-1.26.73-vc234-signed.apk",
  "size": 12327008,
- "sha256": "9b4edd758da70c78fc10575635ba20040e2773598eb5a8351b495c003affc4c4",
- "versionName": "1.26.69",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc230/VudzyPlayer-1.26.69-vc230-signed.apk",
- "md5": "50ecde8b979f68fc87713756bb65517b",
- "patch": "VudzyPlayer-1.26.69-from-vc229.vdp",
- "patchFrom": 229,
- "patchSize": 1302816,
- "patchSha256": "faa3c357554982f83c78627c23ca3f7bd2d4eb05044f9b86889f532077969d05",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc230/VudzyPlayer-1.26.69-from-vc229.vdp",
+ "sha256": "1b26e1c6e0e83971f83af51a2016f2931cb70987d0e19ab46f08f415f97543f9",
+ "versionName": "1.26.73",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc234/VudzyPlayer-1.26.73-vc234-signed.apk",
+ "md5": "84c1401a81bb595178595eacb7b09794",
+ "patch": "VudzyPlayer-1.26.73-from-vc230.vdp",
+ "patchFrom": 230,
+ "patchSize": 1294089,
+ "patchSha256": "187d9cb988743d6887f8a13ea398e34d929be6551fd349e6b85a088aa2ddab53",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc234/VudzyPlayer-1.26.73-from-vc230.vdp",
  "patches": {
-  "229": {
-   "name": "VudzyPlayer-1.26.69-from-vc229.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc230/VudzyPlayer-1.26.69-from-vc229.vdp",
-   "size": 1302816,
-   "sha256": "faa3c357554982f83c78627c23ca3f7bd2d4eb05044f9b86889f532077969d05"
+  "230": {
+   "name": "VudzyPlayer-1.26.73-from-vc230.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc234/VudzyPlayer-1.26.73-from-vc230.vdp",
+   "size": 1294089,
+   "sha256": "187d9cb988743d6887f8a13ea398e34d929be6551fd349e6b85a088aa2ddab53"
   }
  },
- "notes": "مفتاح OpenSubtitles بقى في الإعدادات: هاته من opensubtitles.com ← API Consumers والصقه في «حساب OpenSubtitles» (مطلوب للبحث عن تراجم)\nزرار التحديث بقى فوق في أول شاشة، وبيظهر عليه «تحديث جديد» أول ما تنزل نسخة\nشاشة التحديث بقت تقولك الجديد في النسخة قبل ما تنزّل\nإصلاح: ملفات الترجمة كانت بتفضل مفتوحة بعد أي غلط، وبعد فترة الحفظ كان بيقف"
+ "notes": "لوحة السرعة مش بتختفي وترجع تظهر لوحدها تاني وانت لسه ضاغط (الوميض اتصلح)\nالوحة بتختفي أول ما تسيب الشاشة، والسرعة بتفضل شغالة طول ما انت ضاغط\nسرعة ٢.٠ بقيت بتاخد المسار السريع زي باقي السرعات، من غير تأخير\nالدبل تات ١٠ ثواني وانت شغال مش بيرجع لورا بعد ما الصورة توصل"
 }
