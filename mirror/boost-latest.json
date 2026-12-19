@@ -1,25 +1,31 @@
 {
  "app": "boost",
- "vc": 77,
- "name": "Vudzy Boost 1.10.32",
- "tag": "boost-vc77",
- "apk": "VudzyBoost-1.10.32-vc77.apk",
+ "vc": 79,
+ "name": "Vudzy Boost 1.10.34",
+ "tag": "boost-vc79",
+ "apk": "VudzyBoost-1.10.34-vc79-signed.apk",
  "size": 909559,
- "sha256": "7eeef7050dd7e2de8456f028dafe2b3f49038a992049cfbe3a030fb154f288c7",
- "versionName": "1.10.32",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc77/VudzyBoost-1.10.32-vc77.apk",
- "md5": "5dda619fe17610aafe6d087074de69a1",
- "patch": "VudzyBoost-1.10.32-from-vc76.vdp",
- "patchFrom": 76,
- "patchSize": 324879,
- "patchSha256": "8e9a9a5e10eab841d5d222444b736ce6e5ccb54ded05f48dc46cef3b4467c8f0",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc77/VudzyBoost-1.10.32-from-vc76.vdp",
+ "sha256": "f3fa8ac249b46f525e1d33de8644003383a8211917bc4c1ad04404d4408d7081",
+ "versionName": "1.10.34",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc79/VudzyBoost-1.10.34-vc79-signed.apk",
+ "md5": "a95f0426bb74eb441f84c83d2e0e1b38",
+ "patch": "VudzyBoost-1.10.34-from-vc77.vdp",
+ "patchFrom": 77,
+ "patchSize": 327886,
+ "patchSha256": "835da1850c4eee662d0ac9c741b0cdc152aa78d01a81b1bb727d68f3f25f73cb",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc79/VudzyBoost-1.10.34-from-vc77.vdp",
  "patches": {
   "76": {
-   "name": "VudzyBoost-1.10.32-from-vc76.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc77/VudzyBoost-1.10.32-from-vc76.vdp",
-   "size": 324879,
-   "sha256": "8e9a9a5e10eab841d5d222444b736ce6e5ccb54ded05f48dc46cef3b4467c8f0"
+   "name": "VudzyBoost-1.10.34-from-vc76.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc79/VudzyBoost-1.10.34-from-vc76.vdp",
+   "size": 326468,
+   "sha256": "4e74893e1bf6da33e82cd749d312a191a916a042b35d1b688820c69b29c3dd81"
+  },
+  "77": {
+   "name": "VudzyBoost-1.10.34-from-vc77.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc79/VudzyBoost-1.10.34-from-vc77.vdp",
+   "size": 327886,
+   "sha256": "835da1850c4eee662d0ac9c741b0cdc152aa78d01a81b1bb727d68f3f25f73cb"
   }
  }
 }
