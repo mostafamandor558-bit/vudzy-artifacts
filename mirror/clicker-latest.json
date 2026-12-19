@@ -1,12 +1,25 @@
 {
  "app": "clicker",
- "vc": 58,
- "name": "Vudzy Clicker 1.1.46",
- "tag": "clicker-vc58",
- "apk": "VudzyClicker-1.1.46-vc58.apk",
+ "vc": 59,
+ "name": "Vudzy Clicker 1.1.47",
+ "tag": "clicker-vc59",
+ "apk": "VudzyClicker-1.1.47-vc59-signed.apk",
  "size": 209991,
- "sha256": "a79f903edb2ee75ca1831517e5901994a6d496f1cbeb63026730486fa344d546",
- "versionName": "1.1.46",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc58/VudzyClicker-1.1.46-vc58.apk",
- "md5": "11b1463210624d77a171ca56b7310135"
+ "sha256": "3db4f3edde071101841d1fade3b3073c1ffed2f70ee5305fa931200cbdecfacf",
+ "versionName": "1.1.47",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc59/VudzyClicker-1.1.47-vc59-signed.apk",
+ "md5": "3f5928495de6e04e440947a17a64f5b6",
+ "patch": "VudzyClicker-1.1.47-from-vc58.vdp",
+ "patchFrom": 58,
+ "patchSize": 78852,
+ "patchSha256": "fce15a6d14c83475b28f610dae287c909987d03b5bcac1b01a4bbb674a5e9198",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc59/VudzyClicker-1.1.47-from-vc58.vdp",
+ "patches": {
+  "58": {
+   "name": "VudzyClicker-1.1.47-from-vc58.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc59/VudzyClicker-1.1.47-from-vc58.vdp",
+   "size": 78852,
+   "sha256": "fce15a6d14c83475b28f610dae287c909987d03b5bcac1b01a4bbb674a5e9198"
+  }
+ }
 }
