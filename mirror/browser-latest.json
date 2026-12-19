@@ -1,26 +1,26 @@
 {
  "app": "browser",
- "vc": 24,
- "name": "Vudzy Browser 1.0.23",
- "tag": "browser-vc24",
- "apk": "vudzy-browser-1.0.23-vc24-signed.apk",
- "size": 74896895,
- "sha256": "386f016c122117955dc4c2043ed048aa6a4a890b2754392e4fe0904964d6a3be",
- "versionName": "1.0.23",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc24/vudzy-browser-1.0.23-vc24-signed.apk",
- "md5": "0a7aca608e0cdaaa0d3edf79efbdf2bd",
- "patch": "vudzy-browser-vc23-to-vc24.vdp",
- "patchFrom": 23,
- "patchSize": 2658620,
- "patchSha256": "7c798eb3cbfe70192fb61e13fc6628d3284a4e00455d1046dcb3980a2da59284",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc24/vudzy-browser-vc23-to-vc24.vdp",
+ "vc": 25,
+ "name": "Vudzy Browser 1.0.24",
+ "tag": "browser-vc25",
+ "apk": "vudzy-browser-1.0.24-vc25-signed.apk",
+ "size": 76974131,
+ "sha256": "022de3c19705ea30344b914aeb6ea1b75bbbd738a847c09faef543bc7b669baa",
+ "versionName": "1.0.24",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc25/vudzy-browser-1.0.24-vc25-signed.apk",
+ "md5": "5214ce822c10a60eaf3af09f30bdea11",
+ "patch": "vudzy-browser-vc24-to-vc25.vdp",
+ "patchFrom": 24,
+ "patchSize": 8971599,
+ "patchSha256": "3dd49e352c12849a23b6669c0d4c01a3d11c28b397f7abea60a9e8e14b42a491",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc25/vudzy-browser-vc24-to-vc25.vdp",
  "patches": {
-  "23": {
-   "name": "vudzy-browser-vc23-to-vc24.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc24/vudzy-browser-vc23-to-vc24.vdp",
-   "size": 2658620,
-   "sha256": "7c798eb3cbfe70192fb61e13fc6628d3284a4e00455d1046dcb3980a2da59284"
+  "24": {
+   "name": "vudzy-browser-vc24-to-vc25.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc25/vudzy-browser-vc24-to-vc25.vdp",
+   "size": 8971599,
+   "sha256": "3dd49e352c12849a23b6669c0d4c01a3d11c28b397f7abea60a9e8e14b42a491"
   }
  },
- "notes": "الرجوع بيرجع للصفحة وبعدها للتاب، والخروج بضغطتين\nايقونة كل موقع مثبت فى الصفحة الرئيسية: من الموقع نفسه، وبعدها من خدمة ايقونات للهوست المثبت بس\nمفيش جوجل ولا ارسال لأى صفحة بيتصفحها\nروابط blob بقت بتنزل ملف فى التحميلات، والطبقات اللى بتغطى المشغل بتتشال"
+ "notes": "محرك الحجب بقى زي بريڤ: نفس القوائم اللي بريڤ بتشيلها (٤١ قائمة) + القائمة العربية، والقواعد كلها بتتقري: ١٬١٣٣٬٥٦٠ من ١٬١٣٩٬١٩١ قاعدة (٩٩٫٥٪). أخفي عناصر إجرائي، سكربتات مضادة لمنع الإعلانات، إزالة بارامترات التتبع، ورد بديل بدل رفض الطلب. وضع قياسي ووضع قوي، والعدّاد لكل موقع، وقرار كل موقع محفوظ."
 }
