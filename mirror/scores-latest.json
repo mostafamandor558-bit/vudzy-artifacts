@@ -1,25 +1,26 @@
 {
  "app": "scores",
- "vc": 62,
- "name": "Vudzy Scores 1.7.38",
- "tag": "scores-vc62",
- "apk": "VudzyScores-1.7.38-vc62-signed.apk",
+ "vc": 63,
+ "name": "Vudzy Scores 1.7.39",
+ "tag": "scores-vc63",
+ "apk": "VudzyScores-1.7.39-vc63-signed.apk",
  "size": 1691336,
- "sha256": "22cf8470552df332ce25c9d4eeb15fd634378a0f5cb904045ed0275ae58d2244",
- "versionName": "1.7.38",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc62/VudzyScores-1.7.38-vc62-signed.apk",
- "md5": "a19f9ed9b65ce0e7981f1270662a7ab0",
- "patch": "VudzyScores-1.7.38-from-vc61.vdp",
- "patchFrom": 61,
- "patchSize": 1100394,
- "patchSha256": "a0709fac28d222f2425d03950ac103f18228ac31292c67649de0eefab80db592",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc62/VudzyScores-1.7.38-from-vc61.vdp",
+ "sha256": "c33ea7fd628a46caffdec1c9a90d649626bfe78bfd1ef13422fdc260a8ad165b",
+ "versionName": "1.7.39",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc63/VudzyScores-1.7.39-vc63-signed.apk",
+ "md5": "4892e252351badfd2c88b4b415b9bcf5",
+ "patch": "VudzyScores-1.7.39-from-vc62.vdp",
+ "patchFrom": 62,
+ "patchSize": 1100258,
+ "patchSha256": "1418e6d1c4478563b6f40af881034b8ecbd28d33db7357cbe9abc522e8f209a1",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc63/VudzyScores-1.7.39-from-vc62.vdp",
  "patches": {
-  "61": {
-   "name": "VudzyScores-1.7.38-from-vc61.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc62/VudzyScores-1.7.38-from-vc61.vdp",
-   "size": 1100394,
-   "sha256": "a0709fac28d222f2425d03950ac103f18228ac31292c67649de0eefab80db592"
+  "62": {
+   "name": "VudzyScores-1.7.39-from-vc62.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc63/VudzyScores-1.7.39-from-vc62.vdp",
+   "size": 1100258,
+   "sha256": "1418e6d1c4478563b6f40af881034b8ecbd28d33db7357cbe9abc522e8f209a1"
   }
- }
+ },
+ "notes": "زرار التحديث بقى فوق في أول شاشة، وبيظهر عليه شريط أحمر «تحديث جديد» أول ما تنزل نسخة\nشاشة التحديث بقت تقولك الجديد في النسخة قبل ما تنزّل\nمفيش تغيير في المباريات ولا في اللايف — نفس المصادر ونفس التحديث كل دقيقة"
 }
