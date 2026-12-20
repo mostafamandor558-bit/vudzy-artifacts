@@ -1,25 +1,26 @@
 {
  "app": "player",
- "vc": 241,
- "name": "Vudzy Player 1.26.80",
- "tag": "player-vc241",
- "apk": "VudzyPlayer-1.26.80-vc241-815906ac.apk",
- "size": 12327008,
- "sha256": "f93ebd52b2bde1abb5376d68993be4fb5fb42875afacf3ad2ac14bc0422dd955",
- "versionName": "1.26.80",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc241/VudzyPlayer-1.26.80-vc241-815906ac.apk",
- "md5": "9e07507de6a752f0fdafceb84b11c07e",
- "patch": "VudzyPlayer-1.26.80-from-vc239.vdp",
- "patchFrom": 239,
- "patchSize": 1327751,
- "patchSha256": "ec94ba1abf8e773ef13831f514bb22fbb4c3912b713397e6aa924dbab41af042",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc241/VudzyPlayer-1.26.80-from-vc239.vdp",
+ "vc": 242,
+ "name": "Vudzy Player 1.26.81",
+ "tag": "player-vc242",
+ "apk": "VudzyPlayer-1.26.81-vc242-edce8317.apk",
+ "size": 12327176,
+ "sha256": "331ad4f591ed1d7b44636bff1fc6313a8a2c38be872fb7692f4f7a66aecbbb89",
+ "versionName": "1.26.81",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc242/VudzyPlayer-1.26.81-vc242-edce8317.apk",
+ "md5": "689f0c64f99cd5ac276979cc3120043b",
+ "patch": "VudzyPlayer-1.26.81-from-vc241-9f4b7262.vdp",
+ "patchFrom": 241,
+ "patchSize": 1329521,
+ "patchSha256": "4d8952e47f33255dc00e1da61f91e641a5747d64dc9736c0d2e47410dc280222",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc242/VudzyPlayer-1.26.81-from-vc241-9f4b7262.vdp",
  "patches": {
-  "239": {
-   "name": "VudzyPlayer-1.26.80-from-vc239.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc241/VudzyPlayer-1.26.80-from-vc239.vdp",
-   "size": 1327751,
-   "sha256": "ec94ba1abf8e773ef13831f514bb22fbb4c3912b713397e6aa924dbab41af042"
+  "241": {
+   "name": "VudzyPlayer-1.26.81-from-vc241-9f4b7262.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc242/VudzyPlayer-1.26.81-from-vc241-9f4b7262.vdp",
+   "size": 1329521,
+   "sha256": "4d8952e47f33255dc00e1da61f91e641a5747d64dc9736c0d2e47410dc280222"
   }
- }
+ },
+ "notes": "الأيقونات + قايمة السرعات بتقفل بعد ثانيتين + الإضاءة على الآخر."
 }
