@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 235,
- "name": "Vudzy Player 1.26.74",
- "tag": "player-vc235",
- "apk": "VudzyPlayer-1.26.74-vc235-r2-signed-e45f1445.apk",
+ "vc": 236,
+ "name": "Vudzy Player 1.26.75",
+ "tag": "player-vc236",
+ "apk": "VudzyPlayer-1.26.75-vc236-r2-signed-1f21546d.apk",
  "size": 12327008,
- "sha256": "2154b3f259a4c290bff04c504358342ba03ec7c79fafc4e07475937977b42dff",
- "versionName": "1.26.74",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc235/VudzyPlayer-1.26.74-vc235-r2-signed-e45f1445.apk",
- "md5": "d3d1b13e1dfa54a5c4f5b9c6e79b3f96",
- "patch": "VudzyPlayer-1.26.74-r2-from-vc234-6998bcd4.vdp",
- "patchFrom": 234,
- "patchSize": 1315715,
- "patchSha256": "96340f1326302b33c530176d57d467e260a14ea32e0e6ed5f3dd62cdf1bd9ad8",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc235/VudzyPlayer-1.26.74-r2-from-vc234-6998bcd4.vdp",
+ "sha256": "e1902c71a3a989e299b1488ca894e155693233cdf8afab2f55846afd2fde785e",
+ "versionName": "1.26.75",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc236/VudzyPlayer-1.26.75-vc236-r2-signed-1f21546d.apk",
+ "md5": "13196c7911bf9ab65b5a48b0a171afea",
+ "patch": "VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
+ "patchFrom": 235,
+ "patchSize": 1317764,
+ "patchSha256": "28df8f2a915668a055313522c3e8a35390278ae438520edcaf1392bc4c083e92",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc236/VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
  "patches": {
-  "234": {
-   "name": "VudzyPlayer-1.26.74-r2-from-vc234-6998bcd4.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc235/VudzyPlayer-1.26.74-r2-from-vc234-6998bcd4.vdp",
-   "size": 1315715,
-   "sha256": "96340f1326302b33c530176d57d467e260a14ea32e0e6ed5f3dd62cdf1bd9ad8"
+  "235": {
+   "name": "VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc236/VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
+   "size": 1317764,
+   "sha256": "28df8f2a915668a055313522c3e8a35390278ae438520edcaf1392bc4c083e92"
   }
  },
- "notes": "بلاير اتحدّث:\n• الترجمة بقت تطلع كاملة بعد ما تخلص، ولو مفيش نص الشاشة بتقولك بدل ما تسكت.\n• نقل الملفات لـDownload بقى نقل فعلي، ولو النسخة مكملتش الأصل بيفضل زي ما هو.\n• «شارك التطبيق» بقى في الإعدادات ← عام."
+ "notes": "شارة HDR بقت تقول الحالة الحقيقية، وبيانات التشغيل في قايمة المزيد."
 }
