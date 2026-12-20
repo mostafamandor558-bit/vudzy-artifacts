@@ -1,12 +1,13 @@
 {
  "app": "pilgrim",
- "vc": 38,
- "name": "Al-Nour Mutamers 2.16",
- "tag": "pilgrim-vc38",
- "apk": "alnour-mutamers-v2.16-arm64.apk",
- "size": 15666977,
- "sha256": "a9c90bad4bb2ac130353441b2a253a879d0a465fefc2c88e898af216698368d7",
- "versionName": "2.16",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc38/alnour-mutamers-v2.16-arm64.apk",
- "md5": "e2e5ae832b8206f172a322e5143b3ebe"
+ "vc": 39,
+ "name": "Al-Nour Mutamers 2.17",
+ "tag": "pilgrim-vc39",
+ "apk": "alnour-mutamers-v2.17-vc39-arm64-972109a3.apk",
+ "size": 15667453,
+ "sha256": "c4725b4f4c54de01f39d931b2c0b5996835f68758d3b0edafa1d0d873027494e",
+ "versionName": "2.17",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc39/alnour-mutamers-v2.17-vc39-arm64-972109a3.apk",
+ "md5": "92ee948a744c012c2bfa94cfed23fe06",
+ "notes": "برنامج المعتمرين اتحدّث:\n• القفل بقى أقوى، ولو كان عندك رقم قديم هيتحول لوحده أول مرة تفتح.\n• الأرقام في الشاشات بقت عربية زي باقي التطبيقات.\nبيانات المعتمرين زي ما هي على التليفون."
 }
