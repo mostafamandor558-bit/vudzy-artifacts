@@ -1,26 +1,26 @@
 {
  "app": "clicker",
- "vc": 63,
- "name": "Vudzy Clicker 1.1.51",
- "tag": "clicker-vc63",
- "apk": "VudzyClicker-1.1.51-vc63-signed-299750a3.apk",
+ "vc": 64,
+ "name": "Vudzy Clicker 1.1.52",
+ "tag": "clicker-vc64",
+ "apk": "VudzyClicker-1.1.52-vc64-signed-3c05ddde.apk",
  "size": 209991,
- "sha256": "82edeeead2c3a3e37c7ea44c77d3ee2cf882e880d721fa6b68439268656784bd",
- "versionName": "1.1.51",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc63/VudzyClicker-1.1.51-vc63-signed-299750a3.apk",
- "md5": "77114882dcda72b598bf03b24129232c",
- "patch": "VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
- "patchFrom": 61,
- "patchSize": 80020,
- "patchSha256": "789fd9ad0d6585f59d4fb6c20eb5750c5ef5baa18676ae7919314835a9e36dc4",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc63/VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
+ "sha256": "3adb2b7194a7d49b4598bd65b82603bb641bea1925537eeed5216d2ffa75a0f2",
+ "versionName": "1.1.52",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc64/VudzyClicker-1.1.52-vc64-signed-3c05ddde.apk",
+ "md5": "dcbad065d6e101a3bf78de4c8fa48bfb",
+ "patch": "VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
+ "patchFrom": 63,
+ "patchSize": 84872,
+ "patchSha256": "0cb5db5fb5ba763739517bb01a6075f0b6fc17ad7683de6fb8c66b9e3b81e41c",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc64/VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
  "patches": {
-  "61": {
-   "name": "VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc63/VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
-   "size": 80020,
-   "sha256": "789fd9ad0d6585f59d4fb6c20eb5750c5ef5baa18676ae7919314835a9e36dc4"
+  "63": {
+   "name": "VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc64/VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
+   "size": 84872,
+   "sha256": "0cb5db5fb5ba763739517bb01a6075f0b6fc17ad7683de6fb8c66b9e3b81e41c"
   }
  },
- "notes": "كليكر اتحدّث:\n• شاشة الطوارئ بقت تظهر مرة واحدة لكل عطل بدل كل فتح، والتفاصيل لسه في «حل المشاكل».\n• إشعارات التطبيق بقت تشتغل (الجدولة والتسجيل).\n• زرار «شارك التطبيق» بقى يقولك لو المشاركة فشلت."
+ "notes": "نسخة أوتو كليكر: وضع فردي ووضع متعدد، الشريط بنفس الترتيب، النقط بتعيش مع لفّ الشاشة، تغيير الإعدادات بيطبق أثناء الشغل، وسقف ٢٠ نقطة. ومن غير كراش على الفتح."
 }
