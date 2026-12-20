@@ -1,26 +1,26 @@
 {
  "app": "tube",
- "vc": 106,
- "name": "Vudzy Tube 5.12.7",
- "tag": "tube-vc106",
- "apk": "VudzyTube-5.12.7-vc106-signed.apk",
+ "vc": 107,
+ "name": "Vudzy Tube 5.12.8",
+ "tag": "tube-vc107",
+ "apk": "VudzyTube-5.12.8-vc107-signed.apk",
  "size": 56030222,
- "sha256": "f1e7d7666bb344284ae3d727b613de57d7595df145b0be25878ee6b21f038823",
- "versionName": "5.12.7",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc106/VudzyTube-5.12.7-vc106-signed.apk",
- "md5": "e23feb88a06098d3c9be22b393e20a69",
- "patch": "VudzyTube-5.12.7-from-vc104.vdp",
- "patchFrom": 104,
- "patchSize": 1807841,
- "patchSha256": "9847e6de486d2b7b8d26f80fc38fe04f1bf5e103216c207611aacfcca319cb34",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc106/VudzyTube-5.12.7-from-vc104.vdp",
+ "sha256": "902f00a4133f95280946b78e11eab1e32458dd1008b9ae5705e163d0208ae805",
+ "versionName": "5.12.8",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc107/VudzyTube-5.12.8-vc107-signed.apk",
+ "md5": "17c66aebd3c88a56f9738fa9cbb6880f",
+ "patch": "VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
+ "patchFrom": 106,
+ "patchSize": 1773818,
+ "patchSha256": "3670360008cedce1171dbcbd558189ee1b9faea9871c5d6725c3e2bd55591726",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc107/VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
  "patches": {
-  "104": {
-   "name": "VudzyTube-5.12.7-from-vc104.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc106/VudzyTube-5.12.7-from-vc104.vdp",
-   "size": 1807841,
-   "sha256": "9847e6de486d2b7b8d26f80fc38fe04f1bf5e103216c207611aacfcca319cb34"
+  "106": {
+   "name": "VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc107/VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
+   "size": 1773818,
+   "sha256": "3670360008cedce1171dbcbd558189ee1b9faea9871c5d6725c3e2bd55591726"
   }
  },
- "notes": "زرار المشغل العائم بيقولك ليه مش شغال لو دوسه انت، وبيسكت لو خرجت من التطبيق بنفسك\nأرقام الصوت والسطوع والسرعة والجودة بقت بالعربي في الشاشة العربي، وبالإنجليزي في الشاشة الإنجليزي\n«نزّل الكل» موجود زي ما هو"
+ "notes": "تيوب اتحدّث:\n• الأرقام في شاشة المشغّل بقت عربية لما تفتح الفيديو من الإشعار، لو لغة التطبيق عربي."
 }
