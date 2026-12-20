@@ -1,26 +1,26 @@
 {
  "app": "scores",
- "vc": 70,
- "name": "Vudzy Scores 1.7.46",
- "tag": "scores-vc70",
- "apk": "VudzyScores-1.7.46-vc70-signed.apk",
- "size": 1703624,
- "sha256": "09ba6774c2beb48ceaf8b2ed740b45f3bc0f2cb362788cb5ce3d971009b24e5f",
- "versionName": "1.7.46",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc70/VudzyScores-1.7.46-vc70-signed.apk",
- "md5": "e040b2b114e39e2448b1a990f4dea2ef",
- "patch": "VudzyScores-1.7.46-from-vc69.vdp",
- "patchFrom": 69,
- "patchSize": 1114081,
- "patchSha256": "75ff33bb7ef48351303d50634b5277bc28f772fa6607a18fddbf2f82a9f1bf5c",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc70/VudzyScores-1.7.46-from-vc69.vdp",
+ "vc": 71,
+ "name": "Vudzy Scores 1.7.47",
+ "tag": "scores-vc71",
+ "apk": "VudzyScores-1.7.47-vc71-r2-signed-876e2c1b.apk",
+ "size": 1699528,
+ "sha256": "e90830f0c921b35a82e9631339b21830e83783793a70a4d42026c524b1baf405",
+ "versionName": "1.7.47",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc71/VudzyScores-1.7.47-vc71-r2-signed-876e2c1b.apk",
+ "md5": "132188bdfd7225ce0b9581e243a264c5",
+ "patch": "VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
+ "patchFrom": 70,
+ "patchSize": 1111051,
+ "patchSha256": "77099f1532632cac8a49335485170bc552673b6bb843e4b49730d7057c1e6da6",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc71/VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
  "patches": {
-  "69": {
-   "name": "VudzyScores-1.7.46-from-vc69.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc70/VudzyScores-1.7.46-from-vc69.vdp",
-   "size": 1114081,
-   "sha256": "75ff33bb7ef48351303d50634b5277bc28f772fa6607a18fddbf2f82a9f1bf5c"
+  "70": {
+   "name": "VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc71/VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
+   "size": 1111051,
+   "sha256": "77099f1532632cac8a49335485170bc552673b6bb843e4b49730d7057c1e6da6"
   }
  },
- "notes": "المتابعة اتظبطت:\n• الصفحة بقت تقولك سبب إنها فاضية بدل ما تقول «مفيش ماتشات» على طول: لو النت فصل، أو لو الفرق اللي بتتابعها مالهاش ماتشات النهاردة، أو لو عندك ماتشات في المفضلة مش النهاردة.\n• الماتشات اللي في المفضلة بقت بتتجاب، ولو مش من ماتشات النهاردة، وبتظهر بنتيجتها الحالية مش القديمة.\n• الفرق اللي كانت متابعة بالاسم من غير رقم بقت تتصلح لوحدها، ولو مش عارف يتأكد من الفريق بيسيبه ويقولك.\n• زرار «مباشر» بقى يقولك عندك كام ماتشاة في «الكل» بدل ما يقول مفيش لايف."
+ "notes": "المفضلة القديمة اتشالت، كل المباريات في قايمة واحدة، وماتشات فرقك في الأول، والكراش اتصلح."
 }
