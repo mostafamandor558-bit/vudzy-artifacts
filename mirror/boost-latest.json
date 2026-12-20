@@ -1,32 +1,26 @@
 {
  "app": "boost",
- "vc": 81,
- "name": "Vudzy Boost 1.10.36",
- "tag": "boost-vc81",
- "apk": "VudzyBoost-1.10.36-vc81-signed.apk",
- "size": 909559,
- "sha256": "c7de7aadd2a5e626faa5065d8dc8dc752e8475c342fba15059707bc3363e22fb",
- "versionName": "1.10.36",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc81/VudzyBoost-1.10.36-vc81-signed.apk",
- "md5": "d8fc77f6efb68ad36451fef6fd2ea465",
- "patch": "VudzyBoost-1.10.36-from-vc80.vdp",
- "patchFrom": 80,
- "patchSize": 323841,
- "patchSha256": "a6f3cf113e44f896e30e1b4db59a8eb7fbdad17359e4cda102e807905302b502",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc81/VudzyBoost-1.10.36-from-vc80.vdp",
+ "vc": 82,
+ "name": "Vudzy Boost 2.0.0",
+ "tag": "boost-vc82",
+ "apk": "VudzyBoost-2.0.0-vc82-signed.apk",
+ "size": 1551511,
+ "sha256": "f2f0bb8dcc8c16404bb997fda09e31722311bec41169309b6841760838e4e7d0",
+ "versionName": "2.0.0",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc82/VudzyBoost-2.0.0-vc82-signed.apk",
+ "md5": "400ba71effaed82015636925e41be8b6",
+ "patch": "VudzyBoost-2.0.0-from-vc81.vdp",
+ "patchFrom": 81,
+ "patchSize": 999276,
+ "patchSha256": "75fdc1ae71f629020cda1f0716b4c8c4322410bd90ec38849a33aee1ed89917c",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc82/VudzyBoost-2.0.0-from-vc81.vdp",
  "patches": {
-  "79": {
-   "name": "VudzyBoost-1.10.36-from-vc79.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc81/VudzyBoost-1.10.36-from-vc79.vdp",
-   "size": 323580,
-   "sha256": "edcaac2c3c443a0f0b395de6f510958824c42c09da10c7b4e74ae419adcded3a"
-  },
-  "80": {
-   "name": "VudzyBoost-1.10.36-from-vc80.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc81/VudzyBoost-1.10.36-from-vc80.vdp",
-   "size": 323841,
-   "sha256": "a6f3cf113e44f896e30e1b4db59a8eb7fbdad17359e4cda102e807905302b502"
+  "81": {
+   "name": "VudzyBoost-2.0.0-from-vc81.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc82/VudzyBoost-2.0.0-from-vc81.vdp",
+   "size": 999276,
+   "sha256": "75fdc1ae71f629020cda1f0716b4c8c4322410bd90ec38849a33aee1ed89917c"
   }
  },
- "notes": "التحديث بقى ظاهر فوق في أول شاشة بشريط «جديد» ورقم النسخة، وأول ما تنزل نسخة جديدة بيظهر لوحده\nشاشة التحديث بقت تقولك الجديد في النسخة قبل ما تنزّل\nلو إذن «إحصائيات الاستخدام» مقفول، التطبيق بيقولك في سطر واحد وبيوديك على الشاشة اللي تفتحه بدل ما يفضل مستني"
+ "notes": "بوست بقى حاجتين بس.\n• زرار واحد بيقطع النت عن كل التطبيقات، ما عدا اللي تختاره من قايمة.\n• زرار بيوقف التطبيقات اللي تختارها، واحد ورا التاني، وبيقولك نتيجة كل واحد.\nاتشال خالص: النفق والسيرفرات وقياس البينج وسجل الجلسات وكل الإعدادات الزيادة.\nمحتاج حاجتين مرة واحدة بس: إذن VPN عشان القطع، وصلاحية الوصول عشان يقدر يوقف تطبيق تاني."
 }
