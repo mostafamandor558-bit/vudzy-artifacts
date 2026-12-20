@@ -1,26 +1,26 @@
 {
  "app": "clicker",
- "vc": 61,
- "name": "Vudzy Clicker 1.1.49",
- "tag": "clicker-vc61",
- "apk": "VudzyClicker-1.1.49-vc61-signed.apk",
+ "vc": 63,
+ "name": "Vudzy Clicker 1.1.51",
+ "tag": "clicker-vc63",
+ "apk": "VudzyClicker-1.1.51-vc63-signed-299750a3.apk",
  "size": 209991,
- "sha256": "0c27687ac9fb981faefc8cd3b36bc1f2c5d32e83473e89924fa9c1682d05922f",
- "versionName": "1.1.49",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc61/VudzyClicker-1.1.49-vc61-signed.apk",
- "md5": "d30d8413474c61481b69c6e22434fa0b",
- "patch": "VudzyClicker-1.1.49-from-vc60.vdp",
- "patchFrom": 60,
- "patchSize": 82985,
- "patchSha256": "bc449d5fa186b9096e13a6a23b8629be08ce7a145a6209f1bae69ca4cc2147f9",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc61/VudzyClicker-1.1.49-from-vc60.vdp",
+ "sha256": "82edeeead2c3a3e37c7ea44c77d3ee2cf882e880d721fa6b68439268656784bd",
+ "versionName": "1.1.51",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc63/VudzyClicker-1.1.51-vc63-signed-299750a3.apk",
+ "md5": "77114882dcda72b598bf03b24129232c",
+ "patch": "VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
+ "patchFrom": 61,
+ "patchSize": 80020,
+ "patchSha256": "789fd9ad0d6585f59d4fb6c20eb5750c5ef5baa18676ae7919314835a9e36dc4",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc63/VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
  "patches": {
-  "60": {
-   "name": "VudzyClicker-1.1.49-from-vc60.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc61/VudzyClicker-1.1.49-from-vc60.vdp",
-   "size": 82985,
-   "sha256": "bc449d5fa186b9096e13a6a23b8629be08ce7a145a6209f1bae69ca4cc2147f9"
+  "61": {
+   "name": "VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc63/VudzyClicker-1.1.51-from-vc61-d4d2938e.vdp",
+   "size": 80020,
+   "sha256": "789fd9ad0d6585f59d4fb6c20eb5750c5ef5baa18676ae7919314835a9e36dc4"
   }
  },
- "notes": "أول ما تفعّل التشغيل المجدول هيسألك مرة واحدة تسمح بالتنبيهات الدقيقة، عشان يبدأ في وقته مش متأخر\nالتنبيه بيفضل متسجل بعد ريستارت الموبايل أو تغيير الساعة أو تحديث التطبيق\nالنقر نفسه زي ما هو، مفيش أي تغيير في طريقة الدوس"
+ "notes": "كليكر اتحدّث:\n• شاشة الطوارئ بقت تظهر مرة واحدة لكل عطل بدل كل فتح، والتفاصيل لسه في «حل المشاكل».\n• إشعارات التطبيق بقت تشتغل (الجدولة والتسجيل).\n• زرار «شارك التطبيق» بقى يقولك لو المشاركة فشلت."
 }
