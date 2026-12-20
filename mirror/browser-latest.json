@@ -1,26 +1,26 @@
 {
  "app": "browser",
- "vc": 27,
- "name": "Vudzy Browser 1.0.26",
- "tag": "browser-vc27",
- "apk": "vudzy-browser-1.0.26-vc27-signed.apk",
+ "vc": 29,
+ "name": "Vudzy Browser 1.0.28",
+ "tag": "browser-vc29",
+ "apk": "vudzy-browser-1.0.28-vc29-signed.apk",
  "size": 76974131,
- "sha256": "a6599eea46644d3e922437b35983471f5cbe6f5acbfe951d7baa289f4fe6992b",
- "versionName": "1.0.26",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc27/vudzy-browser-1.0.26-vc27-signed.apk",
- "md5": "a0b591520827a1cb372d0b3f18d64b48",
- "patch": "VudzyBrowser-1.0.26-from-vc26.vdp",
- "patchFrom": 26,
- "patchSize": 9232349,
- "patchSha256": "701420f27389186ef5790c4afbb95b124757701c58a0763b9af2957bac9b5ae8",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc27/VudzyBrowser-1.0.26-from-vc26.vdp",
+ "sha256": "d92b3c3c581dc02c02e5a7e0c95cfa30322b7b7bfb03b551db4855431eed3fbb",
+ "versionName": "1.0.28",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc29/vudzy-browser-1.0.28-vc29-signed.apk",
+ "md5": "363ecd8d4b2f4ba5f17bf143591b49c3",
+ "patch": "vudzy-browser-vc27-to-vc29.vdp",
+ "patchFrom": 27,
+ "patchSize": 2657538,
+ "patchSha256": "a942ea51c6cd137eddc990645e7b10a7a44a3139b59395b39d69558f370b6cd6",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc29/vudzy-browser-vc27-to-vc29.vdp",
  "patches": {
-  "26": {
-   "name": "VudzyBrowser-1.0.26-from-vc26.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc27/VudzyBrowser-1.0.26-from-vc26.vdp",
-   "size": 9232349,
-   "sha256": "701420f27389186ef5790c4afbb95b124757701c58a0763b9af2957bac9b5ae8"
+  "27": {
+   "name": "vudzy-browser-vc27-to-vc29.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc29/vudzy-browser-vc27-to-vc29.vdp",
+   "size": 2657538,
+   "sha256": "a942ea51c6cd137eddc990645e7b10a7a44a3139b59395b39d69558f370b6cd6"
   }
  },
- "notes": "اختصار لأي موقع من المواقع السريعة على الشاشة الرئيسية."
+ "notes": "إصلاحات من الجولة: المواقع اللي كانت بتطلع «الموقع مش آمن» من صورة أو سكربت واحد بقت تفتح، وزرار «اقفل الدرع لهذا الموقع» بقى يظهر، والعدّاد بقى صح، والموقع اللي من غير https بيفتح."
 }
