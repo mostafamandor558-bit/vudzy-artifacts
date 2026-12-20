@@ -1,26 +1,32 @@
 {
  "app": "boost",
- "vc": 85,
- "name": "Vudzy Boost 2.1.1",
- "tag": "boost-vc85",
- "apk": "VudzyBoost-2.1.1-vc85-signed-80798712.apk",
- "size": 1551511,
- "sha256": "45db597f13e08bde7c48e460e849b6bcb71b4c39237caeb4570839100697f07b",
- "versionName": "2.1.1",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc85/VudzyBoost-2.1.1-vc85-signed-80798712.apk",
- "md5": "194e5aaceb0f2e847c7e5d100448674d",
- "patch": "VudzyBoost-2.1.1-from-vc83-e5601298.vdp",
- "patchFrom": 83,
- "patchSize": 967548,
- "patchSha256": "c456381b80db91427f36bde6953deee71fe37ef58be3f92b3bad4271f3f67391",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc85/VudzyBoost-2.1.1-from-vc83-e5601298.vdp",
+ "vc": 87,
+ "name": "Vudzy Boost 2.2.1",
+ "tag": "boost-vc87",
+ "apk": "VudzyBoost-2.2.1-vc87-signed-61e44004.apk",
+ "size": 1555607,
+ "sha256": "ee63fb137c39b3458e42ab28acf2e406ea3a9c01557c3357909812be5040d836",
+ "versionName": "2.2.1",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-vc87-signed-61e44004.apk",
+ "md5": "bd61f0538b18ff75dfb4a020a0f8c9e8",
+ "patch": "VudzyBoost-2.2.1-from-vc85.vdp",
+ "patchFrom": 85,
+ "patchSize": 982995,
+ "patchSha256": "0cdbb690e94bdfba249dc0d60497a2419749cd0c953c0b736cfa89406cc0af66",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-from-vc85.vdp",
  "patches": {
   "83": {
-   "name": "VudzyBoost-2.1.1-from-vc83-e5601298.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc85/VudzyBoost-2.1.1-from-vc83-e5601298.vdp",
-   "size": 967548,
-   "sha256": "c456381b80db91427f36bde6953deee71fe37ef58be3f92b3bad4271f3f67391"
+   "name": "VudzyBoost-2.2.1-from-vc83-0e1a3bc6.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-from-vc83-0e1a3bc6.vdp",
+   "size": 982318,
+   "sha256": "cca09be0f73854f52f7cdec8dcb91fe07c90e7dfc0a4e95010b25d985c15adca"
+  },
+  "85": {
+   "name": "VudzyBoost-2.2.1-from-vc85.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-from-vc85.vdp",
+   "size": 982995,
+   "sha256": "0cdbb690e94bdfba249dc0d60497a2419749cd0c953c0b736cfa89406cc0af66"
   }
  },
- "notes": "اختار الكل في قايمة التطبيقات، وكارت فريمات بيقول الحقيقة."
+ "notes": "اختيار الكل، شريط بينج وحرارة فوق اللعبة، تنبيه لو النت اتغيّر، وزر واحد قبل الماتش."
 }
