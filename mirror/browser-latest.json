@@ -1,26 +1,25 @@
 {
  "app": "browser",
- "vc": 29,
- "name": "Vudzy Browser 1.0.28",
- "tag": "browser-vc29",
- "apk": "vudzy-browser-1.0.28-vc29-signed.apk",
+ "vc": 33,
+ "name": "Vudzy Browser 1.0.32",
+ "tag": "browser-vc33",
+ "apk": "vudzy-browser-1.0.32-vc33-signed.apk",
  "size": 76974131,
- "sha256": "d92b3c3c581dc02c02e5a7e0c95cfa30322b7b7bfb03b551db4855431eed3fbb",
- "versionName": "1.0.28",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc29/vudzy-browser-1.0.28-vc29-signed.apk",
- "md5": "363ecd8d4b2f4ba5f17bf143591b49c3",
- "patch": "vudzy-browser-vc27-to-vc29.vdp",
- "patchFrom": 27,
- "patchSize": 2657538,
- "patchSha256": "a942ea51c6cd137eddc990645e7b10a7a44a3139b59395b39d69558f370b6cd6",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc29/vudzy-browser-vc27-to-vc29.vdp",
+ "sha256": "feaa858b72f006aad5f383968cee798520a48eb3b9943ada2e3fd5a55e91fdf5",
+ "versionName": "1.0.32",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc33/vudzy-browser-1.0.32-vc33-signed.apk",
+ "md5": "5b4c38142256d44ba8d8868af4b909a9",
+ "patch": "vudzy-browser-vc29-to-vc33.vdp",
+ "patchFrom": 29,
+ "patchSha256": "d6c8571ad57fa1d2a58b26a5ff442979c20c972b01a1703f627ede599d95e4a8",
+ "patchSize": 2668559,
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc33/vudzy-browser-vc29-to-vc33.vdp",
+ "notes": "قفل التبويب العادي مابقاش يمسح كوكيز المتصفح ولا تخزين المواقع. التبويب الخاص بقى له ملف تعريف لوحده، وقفله بيمسح اللي عمله هو بس. التحميل اللي الشبكة قطعت عليه بيستنى بفاصل بيكبر لحد خمس دقايق، والملف اللي كان بينزل وقت ما التطبيق يقفل بيكمّل بدل ما يتعلّم إنه اتوقف. أرقام الإشعارات مابقتش تتصادم. فحص الفيديو مابقاش يقول سليم من غير عيّنة واحدة، وبيقرى الفهرس بعد ٤٠٠ بنية. تور ليه مهلة دقيقتين وشاشة الإعدادات مابقيتش تعلن فشله قبلها. سكربتات asi/ast بتاخد قيمة التسريع الصح. تحديث التطبيق مابيسيبش ملفات جانبية لو فشل. وقائمة مواقعك مابقتش تروح لخدمة أيقونات خارجية.\n\nإصلاحات من الجولة: قفل أي تبويب عادي مابقاش يمسح كوكيز المواقع، والتبويب الخاص بقى في مساحة لوحده، والتحميل بيعيد المحاولة بفاصل بدل ما يلف على الفاضي، وإشعارات التحميل والتحديث مابقاش يتغطوا على بعض.",
  "patches": {
-  "27": {
-   "name": "vudzy-browser-vc27-to-vc29.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc29/vudzy-browser-vc27-to-vc29.vdp",
-   "size": 2657538,
-   "sha256": "a942ea51c6cd137eddc990645e7b10a7a44a3139b59395b39d69558f370b6cd6"
+  "29": {
+   "name": "vudzy-browser-vc29-to-vc33.vdp",
+   "size": 2668559,
+   "sha256": "d6c8571ad57fa1d2a58b26a5ff442979c20c972b01a1703f627ede599d95e4a8"
   }
- },
- "notes": "إصلاحات من الجولة: المواقع اللي كانت بتطلع «الموقع مش آمن» من صورة أو سكربت واحد بقت تفتح، وزرار «اقفل الدرع لهذا الموقع» بقى يظهر، والعدّاد بقى صح، والموقع اللي من غير https بيفتح."
+ }
 }
