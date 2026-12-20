@@ -1,32 +1,32 @@
 {
  "app": "boost",
- "vc": 87,
- "name": "Vudzy Boost 2.2.1",
- "tag": "boost-vc87",
- "apk": "VudzyBoost-2.2.1-vc87-signed-61e44004.apk",
- "size": 1555607,
- "sha256": "ee63fb137c39b3458e42ab28acf2e406ea3a9c01557c3357909812be5040d836",
- "versionName": "2.2.1",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-vc87-signed-61e44004.apk",
- "md5": "bd61f0538b18ff75dfb4a020a0f8c9e8",
- "patch": "VudzyBoost-2.2.1-from-vc85.vdp",
- "patchFrom": 85,
- "patchSize": 982995,
- "patchSha256": "0cdbb690e94bdfba249dc0d60497a2419749cd0c953c0b736cfa89406cc0af66",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-from-vc85.vdp",
+ "vc": 89,
+ "name": "Vudzy Boost 2.3.1",
+ "tag": "boost-vc89",
+ "apk": "VudzyBoost-2.3.1-vc89-signed-af457a55.apk",
+ "size": 1559703,
+ "sha256": "9b1b30c6ec064b8d3fadff9cb488abfdcc394a0e4fddb4875c8a6116c9f327d3",
+ "versionName": "2.3.1",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-vc89-signed-af457a55.apk",
+ "md5": "5ed7d7e22677bfeb0f996c4a97bedf9f",
+ "patch": "VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
+ "patchFrom": 87,
+ "patchSize": 987140,
+ "patchSha256": "eaedfd47b67191b4d1f1f9761cf47b1382079147bc96b811dccf3d2a70670c41",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
  "patches": {
-  "83": {
-   "name": "VudzyBoost-2.2.1-from-vc83-0e1a3bc6.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-from-vc83-0e1a3bc6.vdp",
-   "size": 982318,
-   "sha256": "cca09be0f73854f52f7cdec8dcb91fe07c90e7dfc0a4e95010b25d985c15adca"
-  },
   "85": {
-   "name": "VudzyBoost-2.2.1-from-vc85.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc87/VudzyBoost-2.2.1-from-vc85.vdp",
-   "size": 982995,
-   "sha256": "0cdbb690e94bdfba249dc0d60497a2419749cd0c953c0b736cfa89406cc0af66"
+   "name": "VudzyBoost-2.3.1-from-vc85.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-from-vc85.vdp",
+   "size": 988424,
+   "sha256": "37cda62de4ab4d5e302d0048585bd148d03f690354b1946f6386d6d9b329934a"
+  },
+  "87": {
+   "name": "VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
+   "size": 987140,
+   "sha256": "eaedfd47b67191b4d1f1f9761cf47b1382079147bc96b811dccf3d2a70670c41"
   }
  },
- "notes": "اختيار الكل، شريط بينج وحرارة فوق اللعبة، تنبيه لو النت اتغيّر، وزر واحد قبل الماتش."
+ "notes": "شاشة التطبيقات بقت أسرع، والكارتين اللي كانوا بيعملوا نفس الحاجة بقوا كارت واحد."
 }
