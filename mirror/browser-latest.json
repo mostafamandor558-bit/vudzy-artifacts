@@ -1,26 +1,26 @@
 {
  "app": "browser",
- "vc": 26,
- "name": "Vudzy Browser 1.0.25",
- "tag": "browser-vc26",
- "apk": "vudzy-browser-1.0.25-vc26-signed.apk",
+ "vc": 27,
+ "name": "Vudzy Browser 1.0.26",
+ "tag": "browser-vc27",
+ "apk": "vudzy-browser-1.0.26-vc27-signed.apk",
  "size": 76974131,
- "sha256": "0b960c5b21cd17fcc2347b04be89349f052d94f2abb9b19459ff2ed714850739",
- "versionName": "1.0.25",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc26/vudzy-browser-1.0.25-vc26-signed.apk",
- "md5": "225c9c96e1ae66c99fc9c6bbc2e8ac90",
- "patch": "vudzy-browser-vc25-to-vc26-59befa01.vdp",
- "patchFrom": 25,
- "patchSize": 2675246,
- "patchSha256": "97c1344cd206c30498c12bf4b6231e037cd3afa87afa90b27b95229f9d012efb",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc26/vudzy-browser-vc25-to-vc26-59befa01.vdp",
+ "sha256": "a6599eea46644d3e922437b35983471f5cbe6f5acbfe951d7baa289f4fe6992b",
+ "versionName": "1.0.26",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc27/vudzy-browser-1.0.26-vc27-signed.apk",
+ "md5": "a0b591520827a1cb372d0b3f18d64b48",
+ "patch": "VudzyBrowser-1.0.26-from-vc26.vdp",
+ "patchFrom": 26,
+ "patchSize": 9232349,
+ "patchSha256": "701420f27389186ef5790c4afbb95b124757701c58a0763b9af2957bac9b5ae8",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc27/VudzyBrowser-1.0.26-from-vc26.vdp",
  "patches": {
-  "25": {
-   "name": "vudzy-browser-vc25-to-vc26-59befa01.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc26/vudzy-browser-vc25-to-vc26-59befa01.vdp",
-   "size": 2675246,
-   "sha256": "97c1344cd206c30498c12bf4b6231e037cd3afa87afa90b27b95229f9d012efb"
+  "26": {
+   "name": "VudzyBrowser-1.0.26-from-vc26.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc27/VudzyBrowser-1.0.26-from-vc26.vdp",
+   "size": 9232349,
+   "sha256": "701420f27389186ef5790c4afbb95b124757701c58a0763b9af2957bac9b5ae8"
   }
  },
- "notes": "المتصفح اتحدّث:\n• إشعار في قايمة إشعارات التليفون لكل تحميل، فيه النسبة والسرعة، وتقدر توقفه من الإشعار نفسه.\n• لما الملف يخلص الإشعار بيفضل، والضغط عليه بيفتح الملف.\n• إشعار محصلش وعلق بعد ما التطبيق اتقفل بيتشال لوحده."
+ "notes": "اختصار لأي موقع من المواقع السريعة على الشاشة الرئيسية."
 }
