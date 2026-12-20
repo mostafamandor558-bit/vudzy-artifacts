@@ -1,13 +1,26 @@
 {
  "app": "ai",
- "vc": 21,
- "name": "Vudzy AI 1.21",
- "tag": "ai-vc21",
- "apk": "vudzy-ai-1.21-d4d40558.apk",
- "size": 383930,
- "sha256": "7a596d30095015e5afa4c7250946f374be8b230ba8fc33c66562a36ddd116e81",
- "versionName": "1.21",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc21/vudzy-ai-1.21-d4d40558.apk",
- "md5": "8749c621c17a06a4d921aafc14f54f48",
- "notes": "زرار مايك للسؤال بالصوت، ومرفقات صور وPDF مع السؤال."
+ "vc": 22,
+ "name": "Vudzy AI 1.22",
+ "tag": "ai-vc22",
+ "apk": "vudzy-ai-1.22-e8bf826c.apk",
+ "size": 388026,
+ "sha256": "bc859e2212c27782f49d76c4c57b1d29f1944becec5ecae608d34d247467677b",
+ "versionName": "1.22",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc22/vudzy-ai-1.22-e8bf826c.apk",
+ "md5": "10a02d11fe8e74a67e1a8319c4253144",
+ "patch": "vudzy-ai-1.22-from-vc21.vdp",
+ "patchFrom": 21,
+ "patchSize": 96369,
+ "patchSha256": "adcded18d91ae61cccc6d455b56caeeb089680fbccc3a7b79fc8199696bcbc13",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc22/vudzy-ai-1.22-from-vc21.vdp",
+ "patches": {
+  "21": {
+   "name": "vudzy-ai-1.22-from-vc21.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc22/vudzy-ai-1.22-from-vc21.vdp",
+   "size": 96369,
+   "sha256": "adcded18d91ae61cccc6d455b56caeeb089680fbccc3a7b79fc8199696bcbc13"
+  }
+ },
+ "notes": "إصلاحات من الجولة: مفيش كراش على الفتح، مفتاح تالف مش بيضيّع الباقي، الرد الناقص بيتقال، المرفق بيوصل مع كمّل معايا، جرّب تاني، وسجل تغييرات النسخة."
 }
