@@ -1,32 +1,38 @@
 {
  "app": "boost",
- "vc": 89,
- "name": "Vudzy Boost 2.3.1",
- "tag": "boost-vc89",
- "apk": "VudzyBoost-2.3.1-vc89-signed-af457a55.apk",
- "size": 1559703,
- "sha256": "9b1b30c6ec064b8d3fadff9cb488abfdcc394a0e4fddb4875c8a6116c9f327d3",
- "versionName": "2.3.1",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-vc89-signed-af457a55.apk",
- "md5": "5ed7d7e22677bfeb0f996c4a97bedf9f",
- "patch": "VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
- "patchFrom": 87,
- "patchSize": 987140,
- "patchSha256": "eaedfd47b67191b4d1f1f9761cf47b1382079147bc96b811dccf3d2a70670c41",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
+ "vc": 91,
+ "name": "Vudzy Boost 2.4.1",
+ "tag": "boost-vc91",
+ "apk": "VudzyBoost-2.4.1-vc91-signed-519cdbfb.apk",
+ "size": 1711352,
+ "sha256": "6d54e6da11d31f01984e3accc81daea2d8afcb13831fb8b5425526585ffe3451",
+ "versionName": "2.4.1",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc91/VudzyBoost-2.4.1-vc91-signed-519cdbfb.apk",
+ "md5": "78f46d9ee0421c7d1dba20f7b932e388",
+ "patch": "VudzyBoost-2.4.1-from-vc89-88ed6538.vdp",
+ "patchFrom": 89,
+ "patchSize": 1154711,
+ "patchSha256": "eab9f6309acd8b2b5437846b0f9143ff1d65c5015f103e0dc6a5ff930c17038b",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc91/VudzyBoost-2.4.1-from-vc89-88ed6538.vdp",
  "patches": {
   "85": {
-   "name": "VudzyBoost-2.3.1-from-vc85.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-from-vc85.vdp",
-   "size": 988424,
-   "sha256": "37cda62de4ab4d5e302d0048585bd148d03f690354b1946f6386d6d9b329934a"
+   "name": "VudzyBoost-2.4.1-from-vc85.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc91/VudzyBoost-2.4.1-from-vc85.vdp",
+   "size": 1169066,
+   "sha256": "c95944ac47ab54a0b4e3f802545bb2e8c7d895ec4ad29c682cbad06f51f504d6"
   },
   "87": {
-   "name": "VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc89/VudzyBoost-2.3.1-from-vc87-51c0702f.vdp",
-   "size": 987140,
-   "sha256": "eaedfd47b67191b4d1f1f9761cf47b1382079147bc96b811dccf3d2a70670c41"
+   "name": "VudzyBoost-2.4.1-from-vc87.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc91/VudzyBoost-2.4.1-from-vc87.vdp",
+   "size": 1169057,
+   "sha256": "010fde77fae716a14ffdb4c1c5d954a60ebd7a5ea5eec4234998e09cf5e803f8"
+  },
+  "89": {
+   "name": "VudzyBoost-2.4.1-from-vc89-88ed6538.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc91/VudzyBoost-2.4.1-from-vc89-88ed6538.vdp",
+   "size": 1154711,
+   "sha256": "eab9f6309acd8b2b5437846b0f9143ff1d65c5015f103e0dc6a5ff930c17038b"
   }
  },
- "notes": "شاشة التطبيقات بقت أسرع، والكارتين اللي كانوا بيعملوا نفس الحاجة بقوا كارت واحد."
+ "notes": "إذن سكوت الصوت بقى بيظهر صح، والصوت بيرجع زي ما كان، وشاشة التطبيقات أسرع."
 }
