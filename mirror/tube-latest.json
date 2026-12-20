@@ -1,26 +1,26 @@
 {
  "app": "tube",
- "vc": 107,
- "name": "Vudzy Tube 5.12.8",
- "tag": "tube-vc107",
- "apk": "VudzyTube-5.12.8-vc107-signed.apk",
+ "vc": 108,
+ "name": "Vudzy Tube 5.12.9",
+ "tag": "tube-vc108",
+ "apk": "VudzyTube-5.12.9-vc108-signed.apk",
  "size": 56030222,
- "sha256": "902f00a4133f95280946b78e11eab1e32458dd1008b9ae5705e163d0208ae805",
- "versionName": "5.12.8",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc107/VudzyTube-5.12.8-vc107-signed.apk",
- "md5": "17c66aebd3c88a56f9738fa9cbb6880f",
- "patch": "VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
- "patchFrom": 106,
- "patchSize": 1773818,
- "patchSha256": "3670360008cedce1171dbcbd558189ee1b9faea9871c5d6725c3e2bd55591726",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc107/VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
+ "sha256": "74edba09efc779ca3e8ea65719df901bee1ff1e2ec1ee669fd62049390f7ed29",
+ "versionName": "5.12.9",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc108/VudzyTube-5.12.9-vc108-signed.apk",
+ "md5": "0174b6622e56cdf6138407cee7eb54a2",
+ "patch": "VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
+ "patchFrom": 107,
+ "patchSize": 1806786,
+ "patchSha256": "39b8936ec901b5c68d06523bed51cc2dd55220742755c9a6fab5c0b5bdfc7e0f",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc108/VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
  "patches": {
-  "106": {
-   "name": "VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc107/VudzyTube-5.12.8-from-vc106-e7a3706a.vdp",
-   "size": 1773818,
-   "sha256": "3670360008cedce1171dbcbd558189ee1b9faea9871c5d6725c3e2bd55591726"
+  "107": {
+   "name": "VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc108/VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
+   "size": 1806786,
+   "sha256": "39b8936ec901b5c68d06523bed51cc2dd55220742755c9a6fab5c0b5bdfc7e0f"
   }
  },
- "notes": "تيوب اتحدّث:\n• الأرقام في شاشة المشغّل بقت عربية لما تفتح الفيديو من الإشعار، لو لغة التطبيق عربي."
+ "notes": "إصلاحات من الجولة: الخزنة بقت تفتح بعد ما تقفل التطبيق، وتغيير الرقم السري مش بيضيّع الملفات القديمة، والوضع الآمن مش بيمسح مفتاح الخزنة، والملف اللي نزّلته قبل كده مش بيضيع من المكتبة، والترجمة التلقائية بتنزل."
 }
