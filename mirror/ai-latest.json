@@ -1,26 +1,26 @@
 {
  "app": "ai",
- "vc": 22,
- "name": "Vudzy AI 1.22",
- "tag": "ai-vc22",
- "apk": "vudzy-ai-1.22-e8bf826c.apk",
+ "vc": 23,
+ "name": "Vudzy AI 1.23",
+ "tag": "ai-vc23",
+ "apk": "vudzy-ai-1.23-fa8c0880.apk",
  "size": 388026,
- "sha256": "bc859e2212c27782f49d76c4c57b1d29f1944becec5ecae608d34d247467677b",
- "versionName": "1.22",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc22/vudzy-ai-1.22-e8bf826c.apk",
- "md5": "10a02d11fe8e74a67e1a8319c4253144",
- "patch": "vudzy-ai-1.22-from-vc21.vdp",
- "patchFrom": 21,
- "patchSize": 96369,
- "patchSha256": "adcded18d91ae61cccc6d455b56caeeb089680fbccc3a7b79fc8199696bcbc13",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc22/vudzy-ai-1.22-from-vc21.vdp",
+ "sha256": "329adc56a019e84b0680eaf007c548a8e42486262220a7ea908de57036f8b4f7",
+ "versionName": "1.23",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/vudzy-ai-1.23-fa8c0880.apk",
+ "md5": "0518f6931fe2913bdcd4842e4f72c32b",
+ "patch": "vudzy-ai-1.23-from-vc22.vdp",
+ "patchFrom": 22,
+ "patchSize": 96501,
+ "patchSha256": "f90f6d5a870a2f8ee9039b491c2a53dd4b2ad6acdbc0252ca6dbeacbb27533ad",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/vudzy-ai-1.23-from-vc22.vdp",
  "patches": {
-  "21": {
-   "name": "vudzy-ai-1.22-from-vc21.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc22/vudzy-ai-1.22-from-vc21.vdp",
-   "size": 96369,
-   "sha256": "adcded18d91ae61cccc6d455b56caeeb089680fbccc3a7b79fc8199696bcbc13"
+  "22": {
+   "name": "vudzy-ai-1.23-from-vc22.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/vudzy-ai-1.23-from-vc22.vdp",
+   "size": 96501,
+   "sha256": "f90f6d5a870a2f8ee9039b491c2a53dd4b2ad6acdbc0252ca6dbeacbb27533ad"
   }
  },
- "notes": "إصلاحات من الجولة: مفيش كراش على الفتح، مفتاح تالف مش بيضيّع الباقي، الرد الناقص بيتقال، المرفق بيوصل مع كمّل معايا، جرّب تاني، وسجل تغييرات النسخة."
+ "notes": "إصلاح: شاشة «تثبيت تطبيقات غير معروفة» مبقتش تظهر على أول فتح، والإذن بقى يتطلب وقت التثبيت بس."
 }
