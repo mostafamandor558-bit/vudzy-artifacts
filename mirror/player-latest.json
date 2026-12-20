@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 237,
- "name": "Vudzy Player 1.26.76",
- "tag": "player-vc237",
- "apk": "VudzyPlayer-1.26.76-vc237-signed-551a4925.apk",
+ "vc": 239,
+ "name": "Vudzy Player 1.26.78",
+ "tag": "player-vc239",
+ "apk": "VudzyPlayer-1.26.78-vc239-7811b6e6.apk",
  "size": 12327008,
- "sha256": "a53568388e3078f743ff9c0a5ff2b9938f326f4e49a8bc5b7de8befc3a2a5cde",
- "versionName": "1.26.76",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc237/VudzyPlayer-1.26.76-vc237-signed-551a4925.apk",
- "md5": "1a1cb2f354395d950e09403f1a75fb5c",
- "patch": "VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
- "patchFrom": 236,
- "patchSize": 1298834,
- "patchSha256": "8ecefd4fd19cd7398e8af20be2754d21867d7c9abf17aa4643a3070ffeb78d1a",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc237/VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
+ "sha256": "b00b22dbacc69ed6b5c6124b30c5b5f04716216cc406b92b5d844751e74471d0",
+ "versionName": "1.26.78",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc239/VudzyPlayer-1.26.78-vc239-7811b6e6.apk",
+ "md5": "d286a2782a98f4a8b70e713b6985b505",
+ "patch": "VudzyPlayer-1.26.78-from-vc237-26de400f.vdp",
+ "patchFrom": 237,
+ "patchSize": 1318297,
+ "patchSha256": "68a03ab74583c6308ee8550f8242a9ce3a4f1fb3689cd6c5f53c11e991e53827",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc239/VudzyPlayer-1.26.78-from-vc237-26de400f.vdp",
  "patches": {
-  "236": {
-   "name": "VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc237/VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
-   "size": 1298834,
-   "sha256": "8ecefd4fd19cd7398e8af20be2754d21867d7c9abf17aa4643a3070ffeb78d1a"
+  "237": {
+   "name": "VudzyPlayer-1.26.78-from-vc237-26de400f.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc239/VudzyPlayer-1.26.78-from-vc237-26de400f.vdp",
+   "size": 1318297,
+   "sha256": "68a03ab74583c6308ee8550f8242a9ce3a4f1fb3689cd6c5f53c11e991e53827"
   }
  },
- "notes": "التواريخ والأرقام بقت عربي في كل الشاشات، ورسالة التحديث بقت عربي."
+ "notes": "إصلاحات من الجولة: إشعارات التحميل والترجمة بقت تظهر، الترجمة الأونلاين مقفولة افتراضي والقايمة بتقول كل المواقع اللي ممكن يطلع لها النص، حذف الفيديو بقى بيسأل قبل ما يمسح، وزر التصوير شغال."
 }
