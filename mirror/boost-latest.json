@@ -1,32 +1,26 @@
 {
  "app": "boost",
- "vc": 97,
- "name": "Vudzy Boost 2.4.7",
- "tag": "boost-vc97",
- "apk": "VudzyBoost-2.4.7-vc97-signed-ee50bc97.apk",
+ "vc": 98,
+ "name": "Vudzy Boost 2.4.8",
+ "tag": "boost-vc98",
+ "apk": "VudzyBoost-2.4.8-vc98-signed-07813908.apk",
  "size": 1715448,
- "sha256": "08cd2a6ea1d9fd8d458b5b76a4d3b930d4a3139489dc14359801851581648c0c",
- "versionName": "2.4.7",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc97/VudzyBoost-2.4.7-vc97-signed-ee50bc97.apk",
- "md5": "053cbe050b565c276b20f976148dbeed",
- "patch": "VudzyBoost-2.4.7-from-vc93-b5b885fc.vdp",
- "patchFrom": 93,
- "patchSize": 1135945,
- "patchSha256": "5772f0d39b24c7e3e2abf10c3a8e8974c62423ad9fc7e0db6dd7cd73793db970",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc97/VudzyBoost-2.4.7-from-vc93-b5b885fc.vdp",
+ "sha256": "f9a428b11b198c0ff65b088945b5c85169ec7f94da1978f45671e181e08c10b6",
+ "versionName": "2.4.8",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-vc98-signed-07813908.apk",
+ "md5": "8078ebc73928fedfaa3f6c8c95557ce7",
+ "patch": "VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
+ "patchFrom": 97,
+ "patchSize": 1135438,
+ "patchSha256": "22959f5f972d17a8e2100c3ababbe21e5c49595ab5035fe3dc936459a7425ddd",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
  "patches": {
-  "91": {
-   "name": "VudzyBoost-2.4.7-from-vc91.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc97/VudzyBoost-2.4.7-from-vc91.vdp",
-   "size": 1142251,
-   "sha256": "b2e084df7ae166e5e4f7459c70691e832429d8cd0859f3a76853ce08137f866e"
-  },
-  "93": {
-   "name": "VudzyBoost-2.4.7-from-vc93-b5b885fc.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc97/VudzyBoost-2.4.7-from-vc93-b5b885fc.vdp",
-   "size": 1135945,
-   "sha256": "5772f0d39b24c7e3e2abf10c3a8e8974c62423ad9fc7e0db6dd7cd73793db970"
+  "97": {
+   "name": "VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
+   "size": 1135438,
+   "sha256": "22959f5f972d17a8e2100c3ababbe21e5c49595ab5035fe3dc936459a7425ddd"
   }
  },
- "notes": "الشيلد بقى بيسيب نت اللعبة وخدمات جوجل اللي بتسجل الدخول، وبيقولك بالظبط إيه اللي خرج من النفق."
+ "notes": "إصلاحات من الجولة: تنبيه تغيّر الشبكة وفحص الصحة رجعوا يشتغلوا، الحارس مش بيقفل شيلد شغال، الشريط بيقولك لو الشيلد وقع، وإشعار فشل واحد واضح."
 }
