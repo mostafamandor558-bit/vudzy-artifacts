@@ -1,13 +1,13 @@
 {
  "app": "ai",
- "vc": 19,
- "name": "Vudzy AI 1.19",
- "tag": "ai-vc19",
- "apk": "VudzyAI-1.19-vc19.apk",
- "size": 375597,
- "sha256": "80b345636434dd711bec81c041d69d4353c04a8e91c45614b24f715a096bdc0a",
- "versionName": "1.19",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc19/VudzyAI-1.19-vc19.apk",
- "md5": "f3144bd518cc021e05d4e5d1fd167d86",
- "notes": "شاشة تحديثات جديدة فيها النسخة اللي عندك وآخر نسخة على السيرفر\nقائمة «اللي جديد» بتتقرأ من المانيفست مش من الكود\nمدخل التحديثات ظاهر في القائمة الرئيسية مع علامة «جديد» لما تبقى فيه نسخة أحدث\nالأبديتر بقى بيقرأ الميرور من raw CDN بس وبيحمّل من GitHub مباشرة — أسرع ومفيش نداء لـapi.github.com"
+ "vc": 21,
+ "name": "Vudzy AI 1.21",
+ "tag": "ai-vc21",
+ "apk": "vudzy-ai-1.21-d4d40558.apk",
+ "size": 383930,
+ "sha256": "7a596d30095015e5afa4c7250946f374be8b230ba8fc33c66562a36ddd116e81",
+ "versionName": "1.21",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc21/vudzy-ai-1.21-d4d40558.apk",
+ "md5": "8749c621c17a06a4d921aafc14f54f48",
+ "notes": "زرار مايك للسؤال بالصوت، ومرفقات صور وPDF مع السؤال."
 }
