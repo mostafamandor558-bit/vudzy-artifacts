@@ -1,26 +1,26 @@
 {
  "app": "tube",
- "vc": 108,
- "name": "Vudzy Tube 5.12.9",
- "tag": "tube-vc108",
- "apk": "VudzyTube-5.12.9-vc108-signed.apk",
- "size": 56030222,
- "sha256": "74edba09efc779ca3e8ea65719df901bee1ff1e2ec1ee669fd62049390f7ed29",
- "versionName": "5.12.9",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc108/VudzyTube-5.12.9-vc108-signed.apk",
- "md5": "0174b6622e56cdf6138407cee7eb54a2",
- "patch": "VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
- "patchFrom": 107,
- "patchSize": 1806786,
- "patchSha256": "39b8936ec901b5c68d06523bed51cc2dd55220742755c9a6fab5c0b5bdfc7e0f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc108/VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
+ "vc": 109,
+ "name": "Vudzy Tube 5.12.10",
+ "tag": "tube-vc109",
+ "apk": "VudzyTube-5.12.10-vc109-signed.apk",
+ "size": 56034318,
+ "sha256": "ebcaa04652eefa01dfbf341d5101449d08f651fa0b117dea5a1d2a50f7bd3844",
+ "versionName": "5.12.10",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc109/VudzyTube-5.12.10-vc109-signed.apk",
+ "md5": "14752f85f7bc628caef2bf56b2eefc32",
+ "patch": "VudzyTube-5.12.10-from-vc108-646fa172.vdp",
+ "patchFrom": 108,
+ "patchSize": 1821631,
+ "patchSha256": "07cd2dc69750bd9d7e3ff633ea73625db1278941b23987a70331d4118432959e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc109/VudzyTube-5.12.10-from-vc108-646fa172.vdp",
  "patches": {
-  "107": {
-   "name": "VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc108/VudzyTube-5.12.9-from-vc107-4a4a0890.vdp",
-   "size": 1806786,
-   "sha256": "39b8936ec901b5c68d06523bed51cc2dd55220742755c9a6fab5c0b5bdfc7e0f"
+  "108": {
+   "name": "VudzyTube-5.12.10-from-vc108-646fa172.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc109/VudzyTube-5.12.10-from-vc108-646fa172.vdp",
+   "size": 1821631,
+   "sha256": "07cd2dc69750bd9d7e3ff633ea73625db1278941b23987a70331d4118432959e"
   }
  },
- "notes": "إصلاحات من الجولة: الخزنة بقت تفتح بعد ما تقفل التطبيق، وتغيير الرقم السري مش بيضيّع الملفات القديمة، والوضع الآمن مش بيمسح مفتاح الخزنة، والملف اللي نزّلته قبل كده مش بيضيع من المكتبة، والترجمة التلقائية بتنزل."
+ "notes": "إصلاحات من الجولة: نقل الملفات من الكمبيوتر بقى محمي بكود، الترجمة بتنزل مع الفيديو، الروابط اللي محتاجة كوكيز بقت تنزل، وقايمة التحميلات مابقتش تضيع."
 }
