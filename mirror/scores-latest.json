@@ -1,32 +1,26 @@
 {
  "app": "scores",
- "vc": 68,
- "name": "Vudzy Scores 1.7.44",
- "tag": "scores-vc68",
- "apk": "VudzyScores-1.7.44-vc68-signed.apk",
+ "vc": 69,
+ "name": "Vudzy Scores 1.7.45",
+ "tag": "scores-vc69",
+ "apk": "VudzyScores-1.7.45-vc69-signed.apk",
  "size": 1699528,
- "sha256": "7cd1c20cb8b7f54328d6cd0ea9ade7322c02a952d68151b37f82affd3ec57ab4",
- "versionName": "1.7.44",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc68/VudzyScores-1.7.44-vc68-signed.apk",
- "md5": "ab4356583026fdf6a346ddcb81c49744",
- "patch": "VudzyScores-1.7.44-from-vc67.vdp",
- "patchFrom": 67,
- "patchSize": 1112958,
- "patchSha256": "7b9a8f3709565808c022b19207523898ee460c0c9bcd6768b474bd46c89fabdb",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc68/VudzyScores-1.7.44-from-vc67.vdp",
+ "sha256": "bd4068842e2b48b5f33756406a0b8d63e559a33c61c06103a5b53781fe984538",
+ "versionName": "1.7.45",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc69/VudzyScores-1.7.45-vc69-signed.apk",
+ "md5": "0dd3471322094bf9402b0c20b4872398",
+ "patch": "VudzyScores-1.7.45-from-vc68.vdp",
+ "patchFrom": 68,
+ "patchSize": 1106277,
+ "patchSha256": "5665a1ee61552de7c97356fd84a2d66565383bc30659f14ffaf61ba7d495193d",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc69/VudzyScores-1.7.45-from-vc68.vdp",
  "patches": {
-  "65": {
-   "name": "VudzyScores-1.7.44-from-vc65.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc68/VudzyScores-1.7.44-from-vc65.vdp",
-   "size": 1113028,
-   "sha256": "5b1580f0c3b70d66065ad27a31194e64ad5acf05878f144152c1ac7005139a24"
-  },
-  "67": {
-   "name": "VudzyScores-1.7.44-from-vc67.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc68/VudzyScores-1.7.44-from-vc67.vdp",
-   "size": 1112958,
-   "sha256": "7b9a8f3709565808c022b19207523898ee460c0c9bcd6768b474bd46c89fabdb"
+  "68": {
+   "name": "VudzyScores-1.7.45-from-vc68.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc69/VudzyScores-1.7.45-from-vc68.vdp",
+   "size": 1106277,
+   "sha256": "5665a1ee61552de7c97356fd84a2d66565383bc30659f14ffaf61ba7d495193d"
   }
  },
- "notes": "شاشة المباراة بقت فيها التوقعات قبل المباراة (أودز عشري من المصدر)\nأفضل اللاعبين في المباراة: أكثر تسديد، أدق تمرير، تدخلات دفاعية، تصديات — للفريقين\nآخر ٥ نتائج لكل فريق وآخر ٥ مواجهات بينهم، بقت جوه الصفحة من غير طلبات زيادة\nأخبار المباراة من المصدر، والضغط على الخبر بيفتحه في المتصفح\nالإحصائيات بقت ١٦ إحصائية بدل ١٢، والنسب بقت بالنسبة المئوية صح (دقة التمرير ٦٠٪ مش ٠.٦)\nإصلاح: كاش جولات الدوري المصري كان بيتكتب من ٣ خيوط في نفس الوقت، وده كان ممكن يخرب الملف وتضيع الجولات كلها\nصفحة فريق الدوري المصري: بقت بتعرض اللي متخزن وبتكمل تحميل في الخلفية، ولو فشلت بتقولك بدل ما تفضل «جاري التحميل»"
+ "notes": "المتابعة اتصلحت:\n• الفرق اللي كانت متابعة من غير رقم بقت تتصلح لوحدها و ترجع تظهر.\n• الماتشات اللي عامل عليها نجمة بقت تفضل موجودة و لو اليوم خلص.\n• لو النت بطيء، الصفحة بتقولك كام فريق ماجابش رد بدل ما تقول مفيش ماتشات."
 }
