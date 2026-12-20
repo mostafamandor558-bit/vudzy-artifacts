@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 236,
- "name": "Vudzy Player 1.26.75",
- "tag": "player-vc236",
- "apk": "VudzyPlayer-1.26.75-vc236-r2-signed-1f21546d.apk",
+ "vc": 237,
+ "name": "Vudzy Player 1.26.76",
+ "tag": "player-vc237",
+ "apk": "VudzyPlayer-1.26.76-vc237-signed-551a4925.apk",
  "size": 12327008,
- "sha256": "e1902c71a3a989e299b1488ca894e155693233cdf8afab2f55846afd2fde785e",
- "versionName": "1.26.75",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc236/VudzyPlayer-1.26.75-vc236-r2-signed-1f21546d.apk",
- "md5": "13196c7911bf9ab65b5a48b0a171afea",
- "patch": "VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
- "patchFrom": 235,
- "patchSize": 1317764,
- "patchSha256": "28df8f2a915668a055313522c3e8a35390278ae438520edcaf1392bc4c083e92",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc236/VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
+ "sha256": "a53568388e3078f743ff9c0a5ff2b9938f326f4e49a8bc5b7de8befc3a2a5cde",
+ "versionName": "1.26.76",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc237/VudzyPlayer-1.26.76-vc237-signed-551a4925.apk",
+ "md5": "1a1cb2f354395d950e09403f1a75fb5c",
+ "patch": "VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
+ "patchFrom": 236,
+ "patchSize": 1298834,
+ "patchSha256": "8ecefd4fd19cd7398e8af20be2754d21867d7c9abf17aa4643a3070ffeb78d1a",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc237/VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
  "patches": {
-  "235": {
-   "name": "VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc236/VudzyPlayer-1.26.75-r2-from-vc235-2f12fb22.vdp",
-   "size": 1317764,
-   "sha256": "28df8f2a915668a055313522c3e8a35390278ae438520edcaf1392bc4c083e92"
+  "236": {
+   "name": "VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc237/VudzyPlayer-1.26.76-from-vc236-6e3a3859.vdp",
+   "size": 1298834,
+   "sha256": "8ecefd4fd19cd7398e8af20be2754d21867d7c9abf17aa4643a3070ffeb78d1a"
   }
  },
- "notes": "شارة HDR بقت تقول الحالة الحقيقية، وبيانات التشغيل في قايمة المزيد."
+ "notes": "التواريخ والأرقام بقت عربي في كل الشاشات، ورسالة التحديث بقت عربي."
 }
