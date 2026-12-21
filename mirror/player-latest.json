@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 254,
- "name": "Vudzy Player 1.26.93",
- "tag": "player-vc254",
- "apk": "Player-1.26.93-vc254-arabic-signed-c9a74fe8.apk",
+ "vc": 255,
+ "name": "Vudzy Player 1.26.94",
+ "tag": "player-vc255",
+ "apk": "Player-1.26.94-vc255-signed-932d0c2b.apk",
  "size": 16119523,
- "sha256": "d46a86095c6108c4e4e94ed3c22f331eb15cab698483e858d0ab669ed2a73ce5",
- "versionName": "1.26.93",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc254/Player-1.26.93-vc254-arabic-signed-c9a74fe8.apk",
- "md5": "893d3c6dc668e6dd4064ac6ae142a076",
- "patch": "Player-1.26.93-from-vc253.vdp",
- "patchFrom": 253,
- "patchSize": 5401666,
- "patchSha256": "add13d96a3a19adb0423cff16ee1bf6fbd6e86670abe114cb22f7e93c4e0f14f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc254/Player-1.26.93-from-vc253.vdp",
+ "sha256": "1b2c4182aa7fdd1ba5f8565aee57511822e125f6d9d1afb9039020bb53025751",
+ "versionName": "1.26.94",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc255/Player-1.26.94-vc255-signed-932d0c2b.apk",
+ "md5": "87380d9790522ae28e2ae6d7753510ea",
+ "patch": "Player-1.26.94-from-vc254.vdp",
+ "patchFrom": 254,
+ "patchSize": 5708848,
+ "patchSha256": "8636554204c95ebbcdf362adeda6c833d5ba6ab4e23437cc62d5594d4ed2ac93",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc255/Player-1.26.94-from-vc254.vdp",
  "patches": {
-  "253": {
-   "name": "Player-1.26.93-from-vc253.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc254/Player-1.26.93-from-vc253.vdp",
-   "size": 5401666,
-   "sha256": "add13d96a3a19adb0423cff16ee1bf6fbd6e86670abe114cb22f7e93c4e0f14f"
+  "254": {
+   "name": "Player-1.26.94-from-vc254.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc255/Player-1.26.94-from-vc254.vdp",
+   "size": 5708848,
+   "sha256": "8636554204c95ebbcdf362adeda6c833d5ba6ab4e23437cc62d5594d4ed2ac93"
   }
  },
- "notes": "عربت عناوين تفاصيل الفيديو والتعريف والتنبيه الأول، ورسائل البحث والترجمة. سلاسل تعريف التطبيق بقت تتبع الإصدار، وأرقام الإحصاءات بقت بالعربي."
+ "notes": "الموديل الأصغر بيكمل النسخ لما النافذة الأولى تتأخر، بدل إلغاء المهمة. عدّاد السطور وPiP وإيقاف البث اتظبطوا."
 }
