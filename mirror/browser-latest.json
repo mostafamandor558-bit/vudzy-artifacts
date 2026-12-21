@@ -1,26 +1,26 @@
 {
  "app": "browser",
- "vc": 37,
- "name": "Vudzy Browser 1.0.36",
- "tag": "browser-vc37",
- "apk": "vudzy-browser-1.0.36-vc37-signed.apk",
+ "vc": 38,
+ "name": "Vudzy Browser 1.0.37",
+ "tag": "browser-vc38",
+ "apk": "vudzy-browser-1.0.37-vc38-signed.apk",
  "size": 76974131,
- "sha256": "731be9844873dcce910c1ec1752c16b19bc3e2f1266805aaa318b7956c192403",
- "versionName": "1.0.36",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc37/vudzy-browser-1.0.36-vc37-signed.apk",
- "md5": "afc3590e0aabd065cd034a3658722c2c",
- "patch": "vudzy-browser-vc36-to-vc37.vdp",
- "patchFrom": 36,
- "patchSize": 2684317,
- "patchSha256": "aa5be7afd955b2f53d1a9aeac94f19ff12c72035c5d3c7788d8b11dea9486cd5",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc37/vudzy-browser-vc36-to-vc37.vdp",
+ "sha256": "4c2531bc94f95f1e362b4328fa8e1b5cdaf9f05b87e9bf90f23d61b18dad480b",
+ "versionName": "1.0.37",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc38/vudzy-browser-1.0.37-vc38-signed.apk",
+ "md5": "bc28e74f115cc8274b2098f1a6a10c6a",
+ "patch": "vudzy-browser-vc37-to-vc38.vdp",
+ "patchFrom": 37,
+ "patchSize": 2584296,
+ "patchSha256": "29d8d94a215a763773dee672cf1ee04b90fed33fe076ea6782c67ac9b677848e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc38/vudzy-browser-vc37-to-vc38.vdp",
  "patches": {
-  "36": {
-   "name": "vudzy-browser-vc36-to-vc37.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc37/vudzy-browser-vc36-to-vc37.vdp",
-   "size": 2684317,
-   "sha256": "aa5be7afd955b2f53d1a9aeac94f19ff12c72035c5d3c7788d8b11dea9486cd5"
+  "37": {
+   "name": "vudzy-browser-vc37-to-vc38.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc38/vudzy-browser-vc37-to-vc38.vdp",
+   "size": 2584296,
+   "sha256": "29d8d94a215a763773dee672cf1ee04b90fed33fe076ea6782c67ac9b677848e"
   }
  },
- "notes": "شاشة التحميلات بقت تقول حالة المحرّك وعدد الطابور فوق القائمة، وفيها زرار يفتح مجلد التحميلات. كل صف في الانتظار بيقول رقمه في الطابور. الوظيفة اللي تقعد ٢٠ ثانية من غير ما تبدأ بتتعلّم فاشلة بسبب عربي وزرار جرّب تاني. نفس الرابط مابيتضافش مرتين — بيتنقل لأول الطابور. ولو خدمة التحميل ماقامتش أو رفضت، التطبيق بيشغّل المحرّك بنفسه بعد خمس ثواني والملفات بتنزل، والسطر بيقول مين اللي شغال."
+ "notes": "تحميل الملفات الكبيرة بقى أخف: شاشة التحميلات ما بتتعادش مع كل تحديث، والتقدم بيتحدّث كل ٢٥٠ ملي ثانية كحد أقصى."
 }
