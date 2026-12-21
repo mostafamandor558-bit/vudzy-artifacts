@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 246,
- "name": "Vudzy Player 1.26.85",
- "tag": "player-vc246",
- "apk": "VudzyPlayer-1.26.85-vc246-fda10407.apk",
- "size": 12327232,
- "sha256": "13d910e240d7f2002bbe319d3151d5128c0e4ad7c1936468704afca1284c5ba2",
- "versionName": "1.26.85",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc246/VudzyPlayer-1.26.85-vc246-fda10407.apk",
- "md5": "f84bcd7682046121ac8983b69eaf1ab2",
- "patch": "VudzyPlayer-1.26.85-from-vc242.vdp",
- "patchFrom": 242,
- "patchSize": 1378536,
- "patchSha256": "8eaad6583dbd9bc1d464376fe318ed547af669a054a03ef6cfa51390ac4af99a",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc246/VudzyPlayer-1.26.85-from-vc242.vdp",
+ "vc": 248,
+ "name": "Vudzy Player 1.26.87",
+ "tag": "player-vc248",
+ "apk": "VudzyPlayer-1.26.87-vc248-530b8ca5.apk",
+ "size": 12331384,
+ "sha256": "f880d16e2497492d5bb543a9b5f958426aafb56d6e66aecbeb0b1b6a7f4964d2",
+ "versionName": "1.26.87",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc248/VudzyPlayer-1.26.87-vc248-530b8ca5.apk",
+ "md5": "065cf8ab0e7fe2461d49dea1d5a26d63",
+ "patch": "VudzyPlayer-1.26.87-from-vc246.vdp",
+ "patchFrom": 246,
+ "patchSize": 1386502,
+ "patchSha256": "769a9e4e418f7b3fb6d9d6f4fce14b7f567c7fbbbc6cb7a5ec75022016983a68",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc248/VudzyPlayer-1.26.87-from-vc246.vdp",
  "patches": {
-  "242": {
-   "name": "VudzyPlayer-1.26.85-from-vc242.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc246/VudzyPlayer-1.26.85-from-vc242.vdp",
-   "size": 1378536,
-   "sha256": "8eaad6583dbd9bc1d464376fe318ed547af669a054a03ef6cfa51390ac4af99a"
+  "246": {
+   "name": "VudzyPlayer-1.26.87-from-vc246.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc248/VudzyPlayer-1.26.87-from-vc246.vdp",
+   "size": 1386502,
+   "sha256": "769a9e4e418f7b3fb6d9d6f4fce14b7f567c7fbbbc6cb7a5ec75022016983a68"
   }
  },
- "notes": "ترتيب أزرار المشغل وحجمها اتظبط، والتكرار اتشال؛ قايمة السرعات بتقفل بعد ثانيتين."
+ "notes": "ترتيب أزرار المشغل وحجمها اتظبط، وقايمة السرعات بتتقفل بعد ثانيتين من اختيار السرعة."
 }
