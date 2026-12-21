@@ -20,6 +20,12 @@
    "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/vudzy-ai-1.23-from-vc22.vdp",
    "size": 96501,
    "sha256": "f90f6d5a870a2f8ee9039b491c2a53dd4b2ad6acdbc0252ca6dbeacbb27533ad"
+  },
+  "21": {
+   "name": "VudzyAI-1.23-from-vc21.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/VudzyAI-1.23-from-vc21.vdp",
+   "size": 219218,
+   "sha256": "8c4574871efc996d098f1864a5400a42df432b47c2c3984f2ca1c82240daace9"
   }
  },
  "notes": "إصلاح: شاشة «تثبيت تطبيقات غير معروفة» مبقتش تظهر على أول فتح، والإذن بقى يتطلب وقت التثبيت بس."
