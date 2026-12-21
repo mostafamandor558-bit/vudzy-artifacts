@@ -1,26 +1,32 @@
 {
  "app": "scores",
- "vc": 73,
- "name": "Vudzy Scores 1.7.49",
- "tag": "scores-vc73",
- "apk": "VudzyScores-1.7.49-vc73-signed-bc9df7f5.apk",
+ "vc": 74,
+ "name": "Vudzy Scores 1.7.50",
+ "tag": "scores-vc74",
+ "apk": "VudzyScores-1.7.50-vc74-signed-6c5659f0.apk",
  "size": 1703477,
- "sha256": "3819b579cc6e4753caf19a17ddf1f4c02cb7577e5bd80e0a262701daad2ac891",
- "versionName": "1.7.49",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc73/VudzyScores-1.7.49-vc73-signed-bc9df7f5.apk",
- "md5": "72d05399eae508810033ac9252fc2635",
- "patch": "VudzyScores-1.7.49-from-vc71.vdp",
- "patchFrom": 71,
- "patchSize": 1119893,
- "patchSha256": "bc3f1496b7552f0ce3996c59f11e117eb72d7c2d34bd2abc823d1353f06f2889",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc73/VudzyScores-1.7.49-from-vc71.vdp",
+ "sha256": "281f5af3df93dba11572515c3c6a8718306c61d11884621375d4d4828e04ab48",
+ "versionName": "1.7.50",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-vc74-signed-6c5659f0.apk",
+ "md5": "1e4893588141871f840d86a19a343569",
+ "patch": "VudzyScores-1.7.50-from-vc73.vdp",
+ "patchFrom": 73,
+ "patchSize": 1131699,
+ "patchSha256": "d74ee941cdc135ed3c6d5a34c3b0b4970f7004375b05ad2e04d9e30e9f30ea40",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-from-vc73.vdp",
  "patches": {
   "71": {
-   "name": "VudzyScores-1.7.49-from-vc71.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc73/VudzyScores-1.7.49-from-vc71.vdp",
-   "size": 1119893,
-   "sha256": "bc3f1496b7552f0ce3996c59f11e117eb72d7c2d34bd2abc823d1353f06f2889"
+   "name": "VudzyScores-1.7.50-from-vc71.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-from-vc71.vdp",
+   "size": 1460033,
+   "sha256": "717d933d9b32df1248cdcf83b5b216d3ab894a588011726a436261b79c870af7"
+  },
+  "73": {
+   "name": "VudzyScores-1.7.50-from-vc73.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-from-vc73.vdp",
+   "size": 1131699,
+   "sha256": "d74ee941cdc135ed3c6d5a34c3b0b4970f7004375b05ad2e04d9e30e9f30ea40"
   }
  },
- "notes": "تنزيل التحديث بقى في الخلفية بإشعار وإمكانية إلغائه. حسّنت تحديث النتائج والودجات، ووحّدت الأرقام، ورجّعت اسم «الدوري المصري الممتاز»."
+ "notes": "إصلاح شارة المباريات المباشرة وتعريب أسماء الفرق."
 }
