@@ -1,26 +1,26 @@
 {
  "app": "tube",
- "vc": 109,
- "name": "Vudzy Tube 5.12.10",
- "tag": "tube-vc109",
- "apk": "VudzyTube-5.12.10-vc109-signed.apk",
- "size": 56034318,
- "sha256": "ebcaa04652eefa01dfbf341d5101449d08f651fa0b117dea5a1d2a50f7bd3844",
- "versionName": "5.12.10",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc109/VudzyTube-5.12.10-vc109-signed.apk",
- "md5": "14752f85f7bc628caef2bf56b2eefc32",
- "patch": "VudzyTube-5.12.10-from-vc108-646fa172.vdp",
- "patchFrom": 108,
- "patchSize": 1821631,
- "patchSha256": "07cd2dc69750bd9d7e3ff633ea73625db1278941b23987a70331d4118432959e",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc109/VudzyTube-5.12.10-from-vc108-646fa172.vdp",
+ "vc": 110,
+ "name": "Vudzy Tube 5.12.11",
+ "tag": "tube-vc110",
+ "apk": "VudzyTube-5.12.11-vc110-signed.apk",
+ "size": 59454536,
+ "sha256": "c9e4a1131093d479292802a676afa02cd559c4029201c1d8ea8612271c4fddef",
+ "versionName": "5.12.11",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc110/VudzyTube-5.12.11-vc110-signed.apk",
+ "md5": "52226944527bbb35178e16eca29df3d1",
+ "patch": "VudzyTube-5.12.11-from-vc109.vdp",
+ "patchFrom": 109,
+ "patchSize": 5244279,
+ "patchSha256": "1792c6b2fd1ab21a398d5a690db1735aaa353597b1dea824133f0724ada527aa",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc110/VudzyTube-5.12.11-from-vc109.vdp",
  "patches": {
-  "108": {
-   "name": "VudzyTube-5.12.10-from-vc108-646fa172.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc109/VudzyTube-5.12.10-from-vc108-646fa172.vdp",
-   "size": 1821631,
-   "sha256": "07cd2dc69750bd9d7e3ff633ea73625db1278941b23987a70331d4118432959e"
+  "109": {
+   "name": "VudzyTube-5.12.11-from-vc109.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc110/VudzyTube-5.12.11-from-vc109.vdp",
+   "size": 5244279,
+   "sha256": "1792c6b2fd1ab21a398d5a690db1735aaa353597b1dea824133f0724ada527aa"
   }
  },
- "notes": "إصلاحات من الجولة: نقل الملفات من الكمبيوتر بقى محمي بكود، الترجمة بتنزل مع الفيديو، الروابط اللي محتاجة كوكيز بقت تنزل، وقايمة التحميلات مابقتش تضيع."
+ "notes": "تحسينات لقائمة التحميلات: معالجة انتظار التنزيلات، وزر لفتح الملف بعد اكتماله."
 }
