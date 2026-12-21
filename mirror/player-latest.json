@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 252,
- "name": "Vudzy Player 1.26.91",
- "tag": "player-vc252",
- "apk": "VudzyPlayer-1.26.91-vc252-391ef26d.apk",
+ "vc": 253,
+ "name": "Vudzy Player 1.26.92",
+ "tag": "player-vc253",
+ "apk": "VudzyPlayer-1.26.92-vc253-239c6dee.apk",
  "size": 12331384,
- "sha256": "7652ba578b2d65c2ca4017c5b381919be2f84198cc04553b4f41f9a30698ba56",
- "versionName": "1.26.91",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc252/VudzyPlayer-1.26.91-vc252-391ef26d.apk",
- "md5": "b0890b12516a1319be5fa876c65a4c47",
- "patch": "VudzyPlayer-1.26.91-from-vc251.vdp",
- "patchFrom": 251,
- "patchSize": 1324729,
- "patchSha256": "54191f0e0e645f55bd83668233682e9c95ced84ef23e0e4903ec50cabb3afbc9",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc252/VudzyPlayer-1.26.91-from-vc251.vdp",
+ "sha256": "610d23b1ad4c18ca84d8962a751713640676d2d8dc16d1ef05d8569530060c33",
+ "versionName": "1.26.92",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc253/VudzyPlayer-1.26.92-vc253-239c6dee.apk",
+ "md5": "d78dbec816916802ee5f96ef8f004aa3",
+ "patch": "VudzyPlayer-1.26.92-from-vc252.vdp",
+ "patchFrom": 252,
+ "patchSize": 1323791,
+ "patchSha256": "6e27b9610d55fdb51979a3084410c494a3399589181470c0292737dd87c7915e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc253/VudzyPlayer-1.26.92-from-vc252.vdp",
  "patches": {
-  "251": {
-   "name": "VudzyPlayer-1.26.91-from-vc251.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc252/VudzyPlayer-1.26.91-from-vc251.vdp",
-   "size": 1324729,
-   "sha256": "54191f0e0e645f55bd83668233682e9c95ced84ef23e0e4903ec50cabb3afbc9"
+  "252": {
+   "name": "VudzyPlayer-1.26.92-from-vc252.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc253/VudzyPlayer-1.26.92-from-vc252.vdp",
+   "size": 1323791,
+   "sha256": "6e27b9610d55fdb51979a3084410c494a3399589181470c0292737dd87c7915e"
   }
  },
- "notes": "قائمة السرعات بتتقفل بعد ثانيتين من اختيار السرعة."
+ "notes": "الضغط المطوّل على السرعة بقى مؤقت وبيرجع للسرعة الأصلية لما ترفع إيدك."
 }
