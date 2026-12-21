@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 248,
- "name": "Vudzy Player 1.26.87",
- "tag": "player-vc248",
- "apk": "VudzyPlayer-1.26.87-vc248-530b8ca5.apk",
+ "vc": 251,
+ "name": "Vudzy Player 1.26.90",
+ "tag": "player-vc251",
+ "apk": "VudzyPlayer-1.26.90-vc251-66f81bcd.apk",
  "size": 12331384,
- "sha256": "f880d16e2497492d5bb543a9b5f958426aafb56d6e66aecbeb0b1b6a7f4964d2",
- "versionName": "1.26.87",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc248/VudzyPlayer-1.26.87-vc248-530b8ca5.apk",
- "md5": "065cf8ab0e7fe2461d49dea1d5a26d63",
- "patch": "VudzyPlayer-1.26.87-from-vc246.vdp",
- "patchFrom": 246,
- "patchSize": 1386502,
- "patchSha256": "769a9e4e418f7b3fb6d9d6f4fce14b7f567c7fbbbc6cb7a5ec75022016983a68",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc248/VudzyPlayer-1.26.87-from-vc246.vdp",
+ "sha256": "9a253510dffd032707cad0eb0e08745d75e8cf7a3bc4b5bafaef5ab0f6d5d8b1",
+ "versionName": "1.26.90",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc251/VudzyPlayer-1.26.90-vc251-66f81bcd.apk",
+ "md5": "2f6634800f3120c89ca47c5bc1820fa6",
+ "patch": "VudzyPlayer-1.26.90-from-vc248.vdp",
+ "patchFrom": 248,
+ "patchSize": 1321120,
+ "patchSha256": "506f595e476f87c3322ce0254c7d8cc8b855759ecf5e386fa72c2e873a5aebe2",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc251/VudzyPlayer-1.26.90-from-vc248.vdp",
  "patches": {
-  "246": {
-   "name": "VudzyPlayer-1.26.87-from-vc246.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc248/VudzyPlayer-1.26.87-from-vc246.vdp",
-   "size": 1386502,
-   "sha256": "769a9e4e418f7b3fb6d9d6f4fce14b7f567c7fbbbc6cb7a5ec75022016983a68"
+  "248": {
+   "name": "VudzyPlayer-1.26.90-from-vc248.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc251/VudzyPlayer-1.26.90-from-vc248.vdp",
+   "size": 1321120,
+   "sha256": "506f595e476f87c3322ce0254c7d8cc8b855759ecf5e386fa72c2e873a5aebe2"
   }
  },
- "notes": "ترتيب أزرار المشغل وحجمها اتظبط، وقايمة السرعات بتتقفل بعد ثانيتين من اختيار السرعة."
+ "notes": "قايمة السرعات بتتقفل بعد ثانيتين من الاختيار."
 }
