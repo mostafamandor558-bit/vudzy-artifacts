@@ -20,6 +20,36 @@
    "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
    "size": 1135438,
    "sha256": "22959f5f972d17a8e2100c3ababbe21e5c49595ab5035fe3dc936459a7425ddd"
+  },
+  "85": {
+   "name": "VudzyBoost-2.4.8-from-vc85.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc85.vdp",
+   "size": 1484867,
+   "sha256": "88262bbc5ab7edea0212fead22c58b1aa29a8643f0a2968508dbd0aa31201aba"
+  },
+  "87": {
+   "name": "VudzyBoost-2.4.8-from-vc87.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc87.vdp",
+   "size": 1472394,
+   "sha256": "cb5014de6d8a21153213cd90f30636f468bdf26b8a658bf042e53089e1fc9c14"
+  },
+  "89": {
+   "name": "VudzyBoost-2.4.8-from-vc89.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc89.vdp",
+   "size": 1485994,
+   "sha256": "6acf7d00f6a43d178a4ca8459dddcc9ef778e72c31567c68903d200c0976a644"
+  },
+  "91": {
+   "name": "VudzyBoost-2.4.8-from-vc91.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc91.vdp",
+   "size": 1471656,
+   "sha256": "298fd0caa337a638862ff5f2aff2d5be16fd7437cd40fc066471236da56cd041"
+  },
+  "93": {
+   "name": "VudzyBoost-2.4.8-from-vc93.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc93.vdp",
+   "size": 1485755,
+   "sha256": "2691acd28a4b85cb02fd083b51d9d54c7af139e4ba23eb7d9f0f655175b2fa9b"
   }
  },
  "notes": "إصلاحات من الجولة: تنبيه تغيّر الشبكة وفحص الصحة رجعوا يشتغلوا، الحارس مش بيقفل شيلد شغال، الشريط بيقولك لو الشيلد وقع، وإشعار فشل واحد واضح."
