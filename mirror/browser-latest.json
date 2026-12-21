@@ -1,56 +1,62 @@
 {
  "app": "browser",
- "vc": 43,
- "name": "Vudzy Browser 1.0.42",
- "tag": "browser-vc43",
- "apk": "vudzy-browser-1.0.42-vc43-signed.apk",
- "size": 76978071,
- "sha256": "3cbe0cbda31fa7dcdbf82718064504fd9afd26966935382828c1bc48859f92a7",
- "versionName": "1.0.42",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-1.0.42-vc43-signed.apk",
- "md5": "09bdda96bbf2a2935e49273f03859c43",
- "patch": "vudzy-browser-vc39-to-vc43.vdp",
- "patchFrom": 39,
- "patchSize": 4255021,
- "patchSha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc39-to-vc43.vdp",
+ "vc": 46,
+ "name": "Vudzy Browser 1.0.45",
+ "tag": "browser-vc46",
+ "apk": "vudzy-browser-1.0.45-vc46-signed.apk",
+ "size": 76994455,
+ "sha256": "c846b3edc84320fd079bc5c357277d88acdb4e54b6163b123f6a235b2365509e",
+ "versionName": "1.0.45",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-1.0.45-vc46-signed.apk",
+ "md5": "96b110a09c456f50f9842f5b5802dd54",
+ "patch": "vudzy-browser-vc43-to-vc46.vdp",
+ "patchFrom": 43,
+ "patchSize": 4247681,
+ "patchSha256": "c1eccfc80a1b6d90186f21de9655e59edfcfca4e3f4fb9d6560524460fe3a45f",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc43-to-vc46.vdp",
  "patches": {
   "34": {
-   "name": "vudzy-browser-vc34-to-vc43.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc34-to-vc43.vdp",
-   "size": 8129429,
-   "sha256": "2edd422f7864c5c2f35cfd5a6455d5126737e8512117e59c62b9dc4743ec4923"
+   "name": "vudzy-browser-vc34-to-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc34-to-vc46.vdp",
+   "size": 8138882,
+   "sha256": "06df926cb74bcf4c120b3af90e01ef027b94036cfe267eb4ae8b44c8685fa966"
   },
   "35": {
-   "name": "vudzy-browser-vc35-to-vc43.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc35-to-vc43.vdp",
-   "size": 4255021,
-   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+   "name": "vudzy-browser-vc35-to-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc35-to-vc46.vdp",
+   "size": 4261236,
+   "sha256": "0f8d319681422c4a5b387c90e8f9074e9dc3e22648dce236c265e0c9b6cdd579"
   },
   "36": {
-   "name": "vudzy-browser-vc36-to-vc43.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc36-to-vc43.vdp",
-   "size": 4255021,
-   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+   "name": "vudzy-browser-vc36-to-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc36-to-vc46.vdp",
+   "size": 4261236,
+   "sha256": "0f8d319681422c4a5b387c90e8f9074e9dc3e22648dce236c265e0c9b6cdd579"
   },
   "37": {
-   "name": "vudzy-browser-vc37-to-vc43.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc37-to-vc43.vdp",
-   "size": 4255021,
-   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+   "name": "vudzy-browser-vc37-to-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc37-to-vc46.vdp",
+   "size": 4261236,
+   "sha256": "0f8d319681422c4a5b387c90e8f9074e9dc3e22648dce236c265e0c9b6cdd579"
   },
   "38": {
-   "name": "vudzy-browser-vc38-to-vc43.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc38-to-vc43.vdp",
-   "size": 4255021,
-   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+   "name": "vudzy-browser-vc38-to-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc38-to-vc46.vdp",
+   "size": 4261236,
+   "sha256": "0f8d319681422c4a5b387c90e8f9074e9dc3e22648dce236c265e0c9b6cdd579"
   },
   "39": {
-   "name": "vudzy-browser-vc39-to-vc43.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc39-to-vc43.vdp",
-   "size": 4255021,
-   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+   "name": "vudzy-browser-vc39-to-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc39-to-vc46.vdp",
+   "size": 4261236,
+   "sha256": "0f8d319681422c4a5b387c90e8f9074e9dc3e22648dce236c265e0c9b6cdd579"
+  },
+  "43": {
+   "name": "vudzy-browser-vc43-to-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc46/vudzy-browser-vc43-to-vc46.vdp",
+   "size": 4247681,
+   "sha256": "c1eccfc80a1b6d90186f21de9655e59edfcfca4e3f4fb9d6560524460fe3a45f"
   }
  },
- "notes": "التحميل مابقاش يستنى المحرك: أي رابط ملف بيتحط في الطابور وبيبدأ في نفس اللحظة جوه التطبيق، والخدمة بقت هي اللي بتكمّل في الخلفية مش شرط للبدء. وسطر الحالة بقى فيه زرار «شغّل المحرك» لما يكون واقف وفيه وظائف مستنية، وبيرجع يشتغل لوحده. والصف بيقول ليه مستني مش بس رقمه."
+ "notes": "صف التحميل بقى بيتحدث لحظة بلحظة، وبيكمل لوحده لما الملف يخلص."
 }
