@@ -1,26 +1,56 @@
 {
  "app": "browser",
- "vc": 39,
- "name": "Vudzy Browser 1.0.38",
- "tag": "browser-vc39",
- "apk": "vudzy-browser-1.0.38-vc39-signed.apk",
- "size": 76974131,
- "sha256": "0291958cdaa277fc157f8d1d1f7670ef390eaa40ae7058952785fea6235134dd",
- "versionName": "1.0.38",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc39/vudzy-browser-1.0.38-vc39-signed.apk",
- "md5": "f5f3543653d3ae36a1a9b99e409f3736",
- "patch": "vudzy-browser-vc38-to-vc39.vdp",
- "patchFrom": 38,
- "patchSize": 2651311,
- "patchSha256": "002f532d6a209443581938dd2cecfb750de0c5aba353004fc3366ff2c052f511",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc39/vudzy-browser-vc38-to-vc39.vdp",
+ "vc": 43,
+ "name": "Vudzy Browser 1.0.42",
+ "tag": "browser-vc43",
+ "apk": "vudzy-browser-1.0.42-vc43-signed.apk",
+ "size": 76978071,
+ "sha256": "3cbe0cbda31fa7dcdbf82718064504fd9afd26966935382828c1bc48859f92a7",
+ "versionName": "1.0.42",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-1.0.42-vc43-signed.apk",
+ "md5": "09bdda96bbf2a2935e49273f03859c43",
+ "patch": "vudzy-browser-vc39-to-vc43.vdp",
+ "patchFrom": 39,
+ "patchSize": 4255021,
+ "patchSha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc39-to-vc43.vdp",
  "patches": {
+  "34": {
+   "name": "vudzy-browser-vc34-to-vc43.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc34-to-vc43.vdp",
+   "size": 8129429,
+   "sha256": "2edd422f7864c5c2f35cfd5a6455d5126737e8512117e59c62b9dc4743ec4923"
+  },
+  "35": {
+   "name": "vudzy-browser-vc35-to-vc43.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc35-to-vc43.vdp",
+   "size": 4255021,
+   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+  },
+  "36": {
+   "name": "vudzy-browser-vc36-to-vc43.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc36-to-vc43.vdp",
+   "size": 4255021,
+   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+  },
+  "37": {
+   "name": "vudzy-browser-vc37-to-vc43.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc37-to-vc43.vdp",
+   "size": 4255021,
+   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+  },
   "38": {
-   "name": "vudzy-browser-vc38-to-vc39.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc39/vudzy-browser-vc38-to-vc39.vdp",
-   "size": 2651311,
-   "sha256": "002f532d6a209443581938dd2cecfb750de0c5aba353004fc3366ff2c052f511"
+   "name": "vudzy-browser-vc38-to-vc43.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc38-to-vc43.vdp",
+   "size": 4255021,
+   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
+  },
+  "39": {
+   "name": "vudzy-browser-vc39-to-vc43.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc43/vudzy-browser-vc39-to-vc43.vdp",
+   "size": 4255021,
+   "sha256": "cb208d515160c6c29caffc5afea5de0c6193959b30c7c786667f6b0c2d4fc7b6"
   }
  },
- "notes": "التنزيل مابقاش بيتوقف على صلاحية الإشعارات: الشغل بيتحط في الطابور الأول، وبعدين الصلاحية بتتطلب بعد ثانية. ولو خدمة التحميل ماقامتش، التطبيق بيشغّل المحرّك بنفسه بعد ٥ ثواني، وبعد ١٢ ثانية لو فيه وظائف مستنية ومفيش حاجة بتنزل. ومعاها إصلاح انفجار الذاكرة في شاشة التحميلات (تحديث الصفوف بس، والشاشة بتتبني مرة)، وسطر الحالة بيقول «المحرّك جاهز» لما الطابور فاضي."
+ "notes": "التحميل مابقاش يستنى المحرك: أي رابط ملف بيتحط في الطابور وبيبدأ في نفس اللحظة جوه التطبيق، والخدمة بقت هي اللي بتكمّل في الخلفية مش شرط للبدء. وسطر الحالة بقى فيه زرار «شغّل المحرك» لما يكون واقف وفيه وظائف مستنية، وبيرجع يشتغل لوحده. والصف بيقول ليه مستني مش بس رقمه."
 }
