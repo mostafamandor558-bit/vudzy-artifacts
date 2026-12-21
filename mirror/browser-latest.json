@@ -1,25 +1,26 @@
 {
  "app": "browser",
- "vc": 33,
- "name": "Vudzy Browser 1.0.32",
- "tag": "browser-vc33",
- "apk": "vudzy-browser-1.0.32-vc33-signed.apk",
- "size": 76974131,
- "sha256": "feaa858b72f006aad5f383968cee798520a48eb3b9943ada2e3fd5a55e91fdf5",
- "versionName": "1.0.32",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc33/vudzy-browser-1.0.32-vc33-signed.apk",
- "md5": "5b4c38142256d44ba8d8868af4b909a9",
- "patch": "vudzy-browser-vc29-to-vc33.vdp",
- "patchFrom": 29,
- "patchSha256": "d6c8571ad57fa1d2a58b26a5ff442979c20c972b01a1703f627ede599d95e4a8",
- "patchSize": 2668559,
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc33/vudzy-browser-vc29-to-vc33.vdp",
- "notes": "قفل التبويب العادي مابقاش يمسح كوكيز المتصفح ولا تخزين المواقع. التبويب الخاص بقى له ملف تعريف لوحده، وقفله بيمسح اللي عمله هو بس. التحميل اللي الشبكة قطعت عليه بيستنى بفاصل بيكبر لحد خمس دقايق، والملف اللي كان بينزل وقت ما التطبيق يقفل بيكمّل بدل ما يتعلّم إنه اتوقف. أرقام الإشعارات مابقتش تتصادم. فحص الفيديو مابقاش يقول سليم من غير عيّنة واحدة، وبيقرى الفهرس بعد ٤٠٠ بنية. تور ليه مهلة دقيقتين وشاشة الإعدادات مابقيتش تعلن فشله قبلها. سكربتات asi/ast بتاخد قيمة التسريع الصح. تحديث التطبيق مابيسيبش ملفات جانبية لو فشل. وقائمة مواقعك مابقتش تروح لخدمة أيقونات خارجية.\n\nإصلاحات من الجولة: قفل أي تبويب عادي مابقاش يمسح كوكيز المواقع، والتبويب الخاص بقى في مساحة لوحده، والتحميل بيعيد المحاولة بفاصل بدل ما يلف على الفاضي، وإشعارات التحميل والتحديث مابقاش يتغطوا على بعض.",
+ "vc": 34,
+ "name": "Vudzy Browser 1.0.33",
+ "tag": "browser-vc34",
+ "apk": "VudzyBrowser-1.0.33-vc34-signed.apk",
+ "size": 76974127,
+ "sha256": "fae6f16c039375f0a294ebdce26f44452998bb2e33b13448f14f82045c141c10",
+ "versionName": "1.0.33",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc34/VudzyBrowser-1.0.33-vc34-signed.apk",
+ "md5": "c0832d5627537fffe79f0b2b230970e6",
+ "patch": "VudzyBrowser-1.0.33-from-vc33.vdp",
+ "patchFrom": 33,
+ "patchSize": 9233334,
+ "patchSha256": "a52c77498677a3c104b0055ac40fb95bc2ae398d9371407eb704843a0287ffb3",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc34/VudzyBrowser-1.0.33-from-vc33.vdp",
  "patches": {
-  "29": {
-   "name": "vudzy-browser-vc29-to-vc33.vdp",
-   "size": 2668559,
-   "sha256": "d6c8571ad57fa1d2a58b26a5ff442979c20c972b01a1703f627ede599d95e4a8"
+  "33": {
+   "name": "VudzyBrowser-1.0.33-from-vc33.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc34/VudzyBrowser-1.0.33-from-vc33.vdp",
+   "size": 9233334,
+   "sha256": "a52c77498677a3c104b0055ac40fb95bc2ae398d9371407eb704843a0287ffb3"
   }
- }
+ },
+ "notes": "إصلاح تنزيل الملفات من المتصفح: الروابط بتدخل مسار التحميل، والكوكيز بتتبعت مع الفحص والتنزيل."
 }
