@@ -1,26 +1,26 @@
 {
  "app": "browser",
- "vc": 35,
- "name": "Vudzy Browser 1.0.34",
- "tag": "browser-vc35",
- "apk": "VudzyBrowser-vc35-1.0.34-signed.apk",
+ "vc": 36,
+ "name": "Vudzy Browser 1.0.35",
+ "tag": "browser-vc36",
+ "apk": "VudzyBrowser-vc36-1.0.35-signed.apk",
  "size": 76974131,
- "sha256": "e03f12d26167d3a7e707e076e263a47bfa2b89168886be24d35dfd9696b54ebc",
- "versionName": "1.0.34",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc35/VudzyBrowser-vc35-1.0.34-signed.apk",
- "md5": "eebe60283552ff5ab52f038c11b74b94",
- "patch": "VudzyBrowser-1.0.34-from-vc34.vdp",
- "patchFrom": 34,
- "patchSize": 9233959,
- "patchSha256": "58a7d91d33bee079ef06d543fe66eee2f8830947983a2773380da87028768245",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc35/VudzyBrowser-1.0.34-from-vc34.vdp",
+ "sha256": "e777fb9169ec9359bd9574b6b4ade2c71fd990042c1cc22736c1554a496d9578",
+ "versionName": "1.0.35",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc36/VudzyBrowser-vc36-1.0.35-signed.apk",
+ "md5": "72056140281a6baa9e06c61b5c4a907e",
+ "patch": "VudzyBrowser-1.0.35-from-vc35.vdp",
+ "patchFrom": 35,
+ "patchSize": 8115880,
+ "patchSha256": "555e2a3b167759faa003d1a535cd282b0225afc3eaf145bbd1c6acee52aaee62",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc36/VudzyBrowser-1.0.35-from-vc35.vdp",
  "patches": {
-  "34": {
-   "name": "VudzyBrowser-1.0.34-from-vc34.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc35/VudzyBrowser-1.0.34-from-vc34.vdp",
-   "size": 9233959,
-   "sha256": "58a7d91d33bee079ef06d543fe66eee2f8830947983a2773380da87028768245"
+  "35": {
+   "name": "VudzyBrowser-1.0.35-from-vc35.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc36/VudzyBrowser-1.0.35-from-vc35.vdp",
+   "size": 8115880,
+   "sha256": "555e2a3b167759faa003d1a535cd282b0225afc3eaf145bbd1c6acee52aaee62"
   }
  },
- "notes": "إصلاحات التنزيل: روابط الملفات والبوابة بقت توصل لمسار التنزيل، والكوكيز بتتبعت مع الفحص والتنزيل، مع دعم HLS المشفّر."
+ "notes": "لو الموقع حاجبك، تقدر تقفل النفق وتجرّب تاني، أو تفتح الصفحة في متصفح تاني."
 }
