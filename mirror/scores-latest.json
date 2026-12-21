@@ -1,26 +1,26 @@
 {
  "app": "scores",
- "vc": 71,
- "name": "Vudzy Scores 1.7.47",
- "tag": "scores-vc71",
- "apk": "VudzyScores-1.7.47-vc71-r2-signed-876e2c1b.apk",
- "size": 1699528,
- "sha256": "e90830f0c921b35a82e9631339b21830e83783793a70a4d42026c524b1baf405",
- "versionName": "1.7.47",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc71/VudzyScores-1.7.47-vc71-r2-signed-876e2c1b.apk",
- "md5": "132188bdfd7225ce0b9581e243a264c5",
- "patch": "VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
- "patchFrom": 70,
- "patchSize": 1111051,
- "patchSha256": "77099f1532632cac8a49335485170bc552673b6bb843e4b49730d7057c1e6da6",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc71/VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
+ "vc": 73,
+ "name": "Vudzy Scores 1.7.49",
+ "tag": "scores-vc73",
+ "apk": "VudzyScores-1.7.49-vc73-signed-bc9df7f5.apk",
+ "size": 1703477,
+ "sha256": "3819b579cc6e4753caf19a17ddf1f4c02cb7577e5bd80e0a262701daad2ac891",
+ "versionName": "1.7.49",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc73/VudzyScores-1.7.49-vc73-signed-bc9df7f5.apk",
+ "md5": "72d05399eae508810033ac9252fc2635",
+ "patch": "VudzyScores-1.7.49-from-vc71.vdp",
+ "patchFrom": 71,
+ "patchSize": 1119893,
+ "patchSha256": "bc3f1496b7552f0ce3996c59f11e117eb72d7c2d34bd2abc823d1353f06f2889",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc73/VudzyScores-1.7.49-from-vc71.vdp",
  "patches": {
-  "70": {
-   "name": "VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc71/VudzyScores-1.7.47-r2-from-vc70-e2765de6.vdp",
-   "size": 1111051,
-   "sha256": "77099f1532632cac8a49335485170bc552673b6bb843e4b49730d7057c1e6da6"
+  "71": {
+   "name": "VudzyScores-1.7.49-from-vc71.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc73/VudzyScores-1.7.49-from-vc71.vdp",
+   "size": 1119893,
+   "sha256": "bc3f1496b7552f0ce3996c59f11e117eb72d7c2d34bd2abc823d1353f06f2889"
   }
  },
- "notes": "المفضلة القديمة اتشالت، كل المباريات في قايمة واحدة، وماتشات فرقك في الأول، والكراش اتصلح."
+ "notes": "تنزيل التحديث بقى في الخلفية بإشعار وإمكانية إلغائه. حسّنت تحديث النتائج والودجات، ووحّدت الأرقام، ورجّعت اسم «الدوري المصري الممتاز»."
 }
