@@ -1,26 +1,26 @@
 {
  "app": "player",
- "vc": 253,
- "name": "Vudzy Player 1.26.92",
- "tag": "player-vc253",
- "apk": "VudzyPlayer-1.26.92-vc253-239c6dee.apk",
- "size": 12331384,
- "sha256": "610d23b1ad4c18ca84d8962a751713640676d2d8dc16d1ef05d8569530060c33",
- "versionName": "1.26.92",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc253/VudzyPlayer-1.26.92-vc253-239c6dee.apk",
- "md5": "d78dbec816916802ee5f96ef8f004aa3",
- "patch": "VudzyPlayer-1.26.92-from-vc252.vdp",
- "patchFrom": 252,
- "patchSize": 1323791,
- "patchSha256": "6e27b9610d55fdb51979a3084410c494a3399589181470c0292737dd87c7915e",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc253/VudzyPlayer-1.26.92-from-vc252.vdp",
+ "vc": 254,
+ "name": "Vudzy Player 1.26.93",
+ "tag": "player-vc254",
+ "apk": "Player-1.26.93-vc254-arabic-signed-c9a74fe8.apk",
+ "size": 16119523,
+ "sha256": "d46a86095c6108c4e4e94ed3c22f331eb15cab698483e858d0ab669ed2a73ce5",
+ "versionName": "1.26.93",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc254/Player-1.26.93-vc254-arabic-signed-c9a74fe8.apk",
+ "md5": "893d3c6dc668e6dd4064ac6ae142a076",
+ "patch": "Player-1.26.93-from-vc253.vdp",
+ "patchFrom": 253,
+ "patchSize": 5401666,
+ "patchSha256": "add13d96a3a19adb0423cff16ee1bf6fbd6e86670abe114cb22f7e93c4e0f14f",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc254/Player-1.26.93-from-vc253.vdp",
  "patches": {
-  "252": {
-   "name": "VudzyPlayer-1.26.92-from-vc252.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc253/VudzyPlayer-1.26.92-from-vc252.vdp",
-   "size": 1323791,
-   "sha256": "6e27b9610d55fdb51979a3084410c494a3399589181470c0292737dd87c7915e"
+  "253": {
+   "name": "Player-1.26.93-from-vc253.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc254/Player-1.26.93-from-vc253.vdp",
+   "size": 5401666,
+   "sha256": "add13d96a3a19adb0423cff16ee1bf6fbd6e86670abe114cb22f7e93c4e0f14f"
   }
  },
- "notes": "الضغط المطوّل على السرعة بقى مؤقت وبيرجع للسرعة الأصلية لما ترفع إيدك."
+ "notes": "عربت عناوين تفاصيل الفيديو والتعريف والتنبيه الأول، ورسائل البحث والترجمة. سلاسل تعريف التطبيق بقت تتبع الإصدار، وأرقام الإحصاءات بقت بالعربي."
 }
