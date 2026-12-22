@@ -1,26 +1,13 @@
 {
- "app": "clicker",
- "vc": 64,
- "name": "Vudzy Clicker 1.1.52",
- "tag": "clicker-vc64",
- "apk": "VudzyClicker-1.1.52-vc64-signed-3c05ddde.apk",
- "size": 209991,
- "sha256": "3adb2b7194a7d49b4598bd65b82603bb641bea1925537eeed5216d2ffa75a0f2",
- "versionName": "1.1.52",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc64/VudzyClicker-1.1.52-vc64-signed-3c05ddde.apk",
- "md5": "dcbad065d6e101a3bf78de4c8fa48bfb",
- "patch": "VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
- "patchFrom": 63,
- "patchSize": 84872,
- "patchSha256": "0cb5db5fb5ba763739517bb01a6075f0b6fc17ad7683de6fb8c66b9e3b81e41c",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc64/VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
- "patches": {
-  "63": {
-   "name": "VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc64/VudzyClicker-1.1.52-from-vc63-f2202dc4.vdp",
-   "size": 84872,
-   "sha256": "0cb5db5fb5ba763739517bb01a6075f0b6fc17ad7683de6fb8c66b9e3b81e41c"
-  }
- },
- "notes": "نسخة أوتو كليكر: وضع فردي ووضع متعدد، الشريط بنفس الترتيب، النقط بتعيش مع لفّ الشاشة، تغيير الإعدادات بيطبق أثناء الشغل، وسقف ٢٠ نقطة. ومن غير كراش على الفتح."
+  "app": "clicker",
+  "vc": 70,
+  "name": "Vudzy Clicker 1.1.58",
+  "tag": "clicker-vc70",
+  "apk": "VudzyClicker-1.1.58-vc70-signed.apk",
+  "size": 222279,
+  "sha256": "199dd2b519e2f2433fd288d614fb9519d7d7616594ac03c90d97a7c3849ed7a6",
+  "versionName": "1.1.58",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc70/VudzyClicker-1.1.58-vc70-signed.apk",
+  "md5": "407170053b32594e57eb79df61bafea8",
+  "notes": "- أقل فاصل بقى ١ مللي بدل ٢٠، وتحذير بيظهر لو الفاصل أقل من ٤٠ مللي لأن ده اللي بيبطّل الموبايل\n- حد النقاط في الخطوة الواحدة بقى ١٠٠ بدل ٢٠، والرقم مكتوب في الشاشة\n- «زر الإغلاق في القائمة» بقى إعداد حقيقي بيشغّله ويقفله\n- لما التسجيل يعدّي على شاشة بنك أو باسورد بيقول كل مرة بدل ما يسكت بعد أول مرة\n- شكل الشريط: أيقونة صغيرة زي ما هي، أو شريط رفيع على حرف الشاشة، تختار من الإعدادات\n- التحميل والتحديث بيكمّلوا من مكانهم لو النت قطع"
 }
