@@ -1,13 +1,26 @@
 {
  "app": "pilgrim",
- "vc": 39,
- "name": "Al-Nour Mutamers 2.17",
- "tag": "pilgrim-vc39",
- "apk": "alnour-mutamers-v2.17-vc39-arm64-972109a3.apk",
- "size": 15667453,
- "sha256": "c4725b4f4c54de01f39d931b2c0b5996835f68758d3b0edafa1d0d873027494e",
- "versionName": "2.17",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc39/alnour-mutamers-v2.17-vc39-arm64-972109a3.apk",
- "md5": "92ee948a744c012c2bfa94cfed23fe06",
- "notes": "برنامج المعتمرين اتحدّث:\n• القفل بقى أقوى، ولو كان عندك رقم قديم هيتحول لوحده أول مرة تفتح.\n• الأرقام في الشاشات بقت عربية زي باقي التطبيقات.\nبيانات المعتمرين زي ما هي على التليفون."
+ "vc": 46,
+ "name": "Al-Nour Mutamers 2.24",
+ "tag": "pilgrim-vc46",
+ "apk": "alnour-mutamers-v2.24-vc46-arm64.apk",
+ "size": 17428581,
+ "sha256": "7d0ad20f3f9d52c638506f4d63643b822f2fdbb57e22f93e2381731c4d0a1881",
+ "versionName": "2.24",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc46/alnour-mutamers-v2.24-vc46-arm64.apk",
+ "md5": "e0acba22d4052781d430e8411681aa13",
+ "patch": "alnour-mutamers-v2.24-from-vc39.vdp",
+ "patchFrom": 39,
+ "patchSize": 6469460,
+ "patchSha256": "4a447d1a093ccb1bf0f1f5e0f6322450bbbc8ccae22e00a2b49b8d94caf2fce4",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc46/alnour-mutamers-v2.24-from-vc39.vdp",
+ "patches": {
+  "39": {
+   "name": "alnour-mutamers-v2.24-from-vc39.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc46/alnour-mutamers-v2.24-from-vc39.vdp",
+   "size": 6469460,
+   "sha256": "4a447d1a093ccb1bf0f1f5e0f6322450bbbc8ccae22e00a2b49b8d94caf2fce4"
+  }
+ },
+ "notes": "- قاعدة البيانات والصور بقت مشفّرة على الموبايل بمفتاح في الـKeyStore، والترحيل بيحافظ على البيانات ولو فشل بيرجع القديمة ويقول\n- حذف المعتمر بيمسح رسائله المعلّقة كمان\n- استيراد قايمة من إكسل أو CSV مع معاينة قبل الإضافة\n- فلتر: متأخرين، مستحق خلال ٣ أيام، جواز محتاج تجديد، أوراق ناقصة، عليهم متبقي\n- تنبيه يومي ٩ الصبح بالأقساط والجوازات\n- نسخة تلقائية كل ٢٤ ساعة بآخر ٣ نسخ واستعادة\n- سجل تغييرات، وقفل تلقائي بعد خمول\n- التحميل والتحديث بيكمّلوا من مكانهم\n- بعد التحديث، افتح «حالة الحماية» واضغط «افحص التشفير دلوقتي» لمراجعة حالة التشفير لكل عنصر."
 }
