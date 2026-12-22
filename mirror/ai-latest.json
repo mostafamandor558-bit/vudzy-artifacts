@@ -1,32 +1,13 @@
 {
- "app": "ai",
- "vc": 23,
- "name": "Vudzy AI 1.23",
- "tag": "ai-vc23",
- "apk": "vudzy-ai-1.23-fa8c0880.apk",
- "size": 388026,
- "sha256": "329adc56a019e84b0680eaf007c548a8e42486262220a7ea908de57036f8b4f7",
- "versionName": "1.23",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/vudzy-ai-1.23-fa8c0880.apk",
- "md5": "0518f6931fe2913bdcd4842e4f72c32b",
- "patch": "vudzy-ai-1.23-from-vc22.vdp",
- "patchFrom": 22,
- "patchSize": 96501,
- "patchSha256": "f90f6d5a870a2f8ee9039b491c2a53dd4b2ad6acdbc0252ca6dbeacbb27533ad",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/vudzy-ai-1.23-from-vc22.vdp",
- "patches": {
-  "22": {
-   "name": "vudzy-ai-1.23-from-vc22.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/vudzy-ai-1.23-from-vc22.vdp",
-   "size": 96501,
-   "sha256": "f90f6d5a870a2f8ee9039b491c2a53dd4b2ad6acdbc0252ca6dbeacbb27533ad"
-  },
-  "21": {
-   "name": "VudzyAI-1.23-from-vc21.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc23/VudzyAI-1.23-from-vc21.vdp",
-   "size": 219218,
-   "sha256": "8c4574871efc996d098f1864a5400a42df432b47c2c3984f2ca1c82240daace9"
-  }
- },
- "notes": "إصلاح: شاشة «تثبيت تطبيقات غير معروفة» مبقتش تظهر على أول فتح، والإذن بقى يتطلب وقت التثبيت بس."
+  "app": "ai",
+  "vc": 27,
+  "name": "Vudzy AI 1.27",
+  "tag": "ai-vc27",
+  "apk": "vudzy-ai-1.27-1bcec2a7.apk",
+  "size": 412602,
+  "sha256": "29ad72c179734f8656ae48cdc2d512208696ab4ec56495a778126a61c69f9f52",
+  "versionName": "1.27",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc27/vudzy-ai-1.27-1bcec2a7.apk",
+  "md5": "37681eaf52517ee42cee8bd2e71150fa",
+  "notes": "- مرفقات PDF وDOCX وTXT والكود بتتقري على الجهاز، والصورة بتتبعت لجيميناي بس؛ الموديلات اللي مش بتستقبل الصور بتقول ده بوضوح\n- الموديلات اللي اختفت من مزوّدها بتتشال من القائمة\n- المحادثة الطويلة بتتحافظ على آخر جولات كاملة وتختصر الأقدم محليًا، مع حد أقصى ١٢ ألف حرف\n- السياق المشترك بين الموديلات شغال افتراضيًا، وتقدر تقفله من الإعدادات\n- ٨ شخصيات جاهزة وشخصية من كتابتك، ومكتبة ٢٠ أمر جاهز\n- مشاركة المحادثة برابط يفتح في Vudzy AI، أو كنص لأي تطبيق تاني\n- بحث ويب بمصادر وروابط، وتقدر تشغّله أو تسيبه مقفول\n- تصدير واستيراد نسخة JSON من الإعدادات من غير مفاتيح API\n- التحميل والتحديث بيكمّلوا من مكانهم لو النت قطع"
 }
