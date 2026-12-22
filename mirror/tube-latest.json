@@ -1,32 +1,25 @@
 {
  "app": "tube",
- "vc": 110,
- "name": "Vudzy Tube 5.12.11",
- "tag": "tube-vc110",
- "apk": "VudzyTube-5.12.11-vc110-signed.apk",
+ "vc": 111,
+ "name": "Vudzy Tube 5.12.12",
+ "tag": "tube-vc111",
+ "apk": "VudzyTube-5.12.12-vc111-signed.apk",
  "size": 59454536,
- "sha256": "c9e4a1131093d479292802a676afa02cd559c4029201c1d8ea8612271c4fddef",
- "versionName": "5.12.11",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc110/VudzyTube-5.12.11-vc110-signed.apk",
- "md5": "52226944527bbb35178e16eca29df3d1",
- "patch": "VudzyTube-5.12.11-from-vc109.vdp",
- "patchFrom": 109,
- "patchSize": 5244279,
- "patchSha256": "1792c6b2fd1ab21a398d5a690db1735aaa353597b1dea824133f0724ada527aa",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc110/VudzyTube-5.12.11-from-vc109.vdp",
+ "sha256": "b27d8db795f9e855b4afbd166ed2f43e6a36475e3f9e2c10bcbe772db5cdbc0a",
+ "versionName": "5.12.12",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc111/VudzyTube-5.12.12-vc111-signed.apk",
+ "md5": "bfa63f79a17a2636707afc2d538424b5",
+ "patch": "Tube-5.12.12-from-vc110.vdp",
+ "patchFrom": 110,
+ "patchSize": 3497849,
+ "patchSha256": "0499294898bb04b1f898c370d8a77c3676bea340dfba48905ece34e9b3d29218",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc111/Tube-5.12.12-from-vc110.vdp",
  "patches": {
-  "109": {
-   "name": "VudzyTube-5.12.11-from-vc109.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc110/VudzyTube-5.12.11-from-vc109.vdp",
-   "size": 5244279,
-   "sha256": "1792c6b2fd1ab21a398d5a690db1735aaa353597b1dea824133f0724ada527aa"
-  },
-  "107": {
-   "name": "VudzyTube-5.12.11-from-vc107.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc110/VudzyTube-5.12.11-from-vc107.vdp",
-   "size": 8677531,
-   "sha256": "f3bd44312f9185b102e35b1ad9cb6f30336d85ee2ddd2b14e1a9b7b2395146f2"
+  "110": {
+   "name": "Tube-5.12.12-from-vc110.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc111/Tube-5.12.12-from-vc110.vdp",
+   "size": 3497849,
+   "sha256": "0499294898bb04b1f898c370d8a77c3676bea340dfba48905ece34e9b3d29218"
   }
- },
- "notes": "تحسينات لقائمة التحميلات: معالجة انتظار التنزيلات، وزر لفتح الملف بعد اكتماله."
+ }
 }
