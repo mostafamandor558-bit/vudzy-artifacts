@@ -1,32 +1,13 @@
 {
- "app": "scores",
- "vc": 74,
- "name": "Vudzy Scores 1.7.50",
- "tag": "scores-vc74",
- "apk": "VudzyScores-1.7.50-vc74-signed-6c5659f0.apk",
- "size": 1703477,
- "sha256": "281f5af3df93dba11572515c3c6a8718306c61d11884621375d4d4828e04ab48",
- "versionName": "1.7.50",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-vc74-signed-6c5659f0.apk",
- "md5": "1e4893588141871f840d86a19a343569",
- "patch": "VudzyScores-1.7.50-from-vc73.vdp",
- "patchFrom": 73,
- "patchSize": 1131699,
- "patchSha256": "d74ee941cdc135ed3c6d5a34c3b0b4970f7004375b05ad2e04d9e30e9f30ea40",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-from-vc73.vdp",
- "patches": {
-  "71": {
-   "name": "VudzyScores-1.7.50-from-vc71.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-from-vc71.vdp",
-   "size": 1460033,
-   "sha256": "717d933d9b32df1248cdcf83b5b216d3ab894a588011726a436261b79c870af7"
-  },
-  "73": {
-   "name": "VudzyScores-1.7.50-from-vc73.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc74/VudzyScores-1.7.50-from-vc73.vdp",
-   "size": 1131699,
-   "sha256": "d74ee941cdc135ed3c6d5a34c3b0b4970f7004375b05ad2e04d9e30e9f30ea40"
-  }
- },
- "notes": "إصلاح شارة المباريات المباشرة وتعريب أسماء الفرق."
+  "app": "scores",
+  "vc": 75,
+  "name": "Vudzy Scores 1.7.51",
+  "tag": "scores-vc75",
+  "apk": "VudzyScores-1.7.51-vc75-signed-20f8e506.apk",
+  "size": 1703477,
+  "sha256": "9b1c43c7709ac76691cd3a137e157d9d919ed0d73be8c8afe3d9fc3ee3615e6b",
+  "versionName": "1.7.51",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc75/VudzyScores-1.7.51-vc75-signed-20f8e506.apk",
+  "md5": "aab63e24171f372c35702a05ddd4900f",
+  "notes": ""
 }
