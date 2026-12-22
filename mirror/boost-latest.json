@@ -1,56 +1,13 @@
 {
  "app": "boost",
- "vc": 98,
- "name": "Vudzy Boost 2.4.8",
- "tag": "boost-vc98",
- "apk": "VudzyBoost-2.4.8-vc98-signed-07813908.apk",
- "size": 1715448,
- "sha256": "f9a428b11b198c0ff65b088945b5c85169ec7f94da1978f45671e181e08c10b6",
- "versionName": "2.4.8",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-vc98-signed-07813908.apk",
- "md5": "8078ebc73928fedfaa3f6c8c95557ce7",
- "patch": "VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
- "patchFrom": 97,
- "patchSize": 1135438,
- "patchSha256": "22959f5f972d17a8e2100c3ababbe21e5c49595ab5035fe3dc936459a7425ddd",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
- "patches": {
-  "97": {
-   "name": "VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc97-00c9c933.vdp",
-   "size": 1135438,
-   "sha256": "22959f5f972d17a8e2100c3ababbe21e5c49595ab5035fe3dc936459a7425ddd"
-  },
-  "85": {
-   "name": "VudzyBoost-2.4.8-from-vc85.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc85.vdp",
-   "size": 1484867,
-   "sha256": "88262bbc5ab7edea0212fead22c58b1aa29a8643f0a2968508dbd0aa31201aba"
-  },
-  "87": {
-   "name": "VudzyBoost-2.4.8-from-vc87.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc87.vdp",
-   "size": 1472394,
-   "sha256": "cb5014de6d8a21153213cd90f30636f468bdf26b8a658bf042e53089e1fc9c14"
-  },
-  "89": {
-   "name": "VudzyBoost-2.4.8-from-vc89.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc89.vdp",
-   "size": 1485994,
-   "sha256": "6acf7d00f6a43d178a4ca8459dddcc9ef778e72c31567c68903d200c0976a644"
-  },
-  "91": {
-   "name": "VudzyBoost-2.4.8-from-vc91.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc91.vdp",
-   "size": 1471656,
-   "sha256": "298fd0caa337a638862ff5f2aff2d5be16fd7437cd40fc066471236da56cd041"
-  },
-  "93": {
-   "name": "VudzyBoost-2.4.8-from-vc93.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc98/VudzyBoost-2.4.8-from-vc93.vdp",
-   "size": 1485755,
-   "sha256": "2691acd28a4b85cb02fd083b51d9d54c7af139e4ba23eb7d9f0f655175b2fa9b"
-  }
- },
- "notes": "إصلاحات من الجولة: تنبيه تغيّر الشبكة وفحص الصحة رجعوا يشتغلوا، الحارس مش بيقفل شيلد شغال، الشريط بيقولك لو الشيلد وقع، وإشعار فشل واحد واضح."
+ "vc": 103,
+ "name": "Vudzy Boost 2.6.1",
+ "tag": "boost-vc103",
+ "apk": "VudzyBoost-2.6.1-vc103-signed-4d4162f3.apk",
+ "size": 1731832,
+ "sha256": "4d4162f32f84ea9b21b43efec4789f70cbe18f7e0b4f303ad9c09c02afadd16b",
+ "versionName": "2.6.1",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc103/VudzyBoost-2.6.1-vc103-signed-4d4162f3.apk",
+ "md5": "d5b297eb0e685fc132ffef3d66d76bb8",
+ "notes": "إيقاف التطبيقات:\n- طلب إيقاف جديد بقى يرفض وهو شغال بدل ما يقطع العملية اللي بتمشي\n- بيختار زر «إيقاف إجباري» الصح لما النص يظهر على أكتر من عنصر\n- النتيجة بقت تتأكد على طول بدل ما تستنى ٢.٥ ثانية، فالتطبيق اللي بيرجع بسرعة مابيتحسبش فشل\n- مهلة فتح الصفحة بقت ٤٥ ثانية بدل ٢٠، فالأجهزة البطيئة مابتفشلش وهي هتفتح\n\nجديد:\n- مؤشر تذبذب الشبكة وفقد الحزم في الشريط\n- قفل السطوع والدوران أثناء الجلسة\n- مفتاح نت لكل تطبيق لوحده\n- سجل جلسات وملخص أسبوعي ودرجة استقرار من ١٠٠\n- الشيلد بيفتح لوحده لما اللعبة تيجي قدام\n\nالتحميل والتحديث:\n- التحميل بيكمّل من مكانه لو النت قطع بدل ما يبدأ من الأول"
 }
