@@ -1,0 +1,35 @@
+{
+  "app": "ai",
+  "vc": 29,
+  "name": "Vudzy AI 1.29",
+  "tag": "ai-vc29",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc29/vudzy-ai-1.29-7b859cd0.apk",
+  "size": 412578,
+  "sha256": "6f207d0260be701ef2ca17d0602fd43a7e490e7e62d9844822deb2a9f0361c93",
+  "versionName": "1.29",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc29/vudzy-ai-1.29-7b859cd0.apk",
+  "md5": "c9e2d620011f617cbe10fcb3b12b4bda",
+  "patch": "ai-1.29-vc29-from-vc27.vdp",
+  "patchFrom": 27,
+  "patchSize": 122238,
+  "patchSha256": "4349cdd47aa1830ec5eae6913134737352f88c6d1d8df4972f906eb3714aaa02",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc29/ai-1.29-vc29-from-vc27.vdp",
+  "patches": {
+    "27": {
+      "name": "ai-1.29-vc29-from-vc27.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc29/ai-1.29-vc29-from-vc27.vdp",
+      "size": 122238,
+      "sha256": "4349cdd47aa1830ec5eae6913134737352f88c6d1d8df4972f906eb3714aaa02"
+    }
+  },
+  "notes": [
+    "المايك بقى بيرجّع الكلام في خانة الكتابة — كان بيفتح ومش بيرجّع حاجة",
+    "رفع الملفات بقى شغال على كل الشاشات: صور و PDF ووورد وتكست وكود",
+    "لينكات المصادر اللي الموديل بيكتبها بقت تظهر مرقّمة تحت كل رد وتفتح بضغطة",
+    "التطبيق بيفتح على آخر شاشة كنت فيها — كل الأدوات مش محتاجة تفتحها كل مرة",
+    "الخلاصة بتفضل على نفس الموديل اللي كتبها قبل كده",
+    "كل الأدوات بيسيب ردودك القديمة على الشاشة بدل ما يمسحها"
+  ],
+  "versionCode": 29,
+  "apkFile": "vudzy-ai-1.29-7b859cd0.apk"
+}
