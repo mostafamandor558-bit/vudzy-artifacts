@@ -1,25 +1,25 @@
 {
  "app": "tv",
- "vc": 70,
- "name": "Vudzy TV 1.0.70",
- "tag": "tv-vc70",
- "apk": "vudzy-tv-1.0.70-vc70-2cd7aeb5.apk",
+ "vc": 71,
+ "name": "Vudzy TV 1.0.71",
+ "tag": "tv-vc71",
+ "apk": "vudzy-tv-1.0.71-vc71-b93c3f89.apk",
  "size": 376658,
- "sha256": "7e5289b1a12dd7ace34d38e908e012a3acf1cd4f0cd66a253dde2e4bfb93eaab",
- "versionName": "1.0.70",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc70/vudzy-tv-1.0.70-vc70-2cd7aeb5.apk",
- "md5": "c51e9e1dc593e9f22bc280e7a82f65a4",
- "patch": "vudzy-tv-1.0.70-from-vc68.vdp",
+ "sha256": "a64c32661534cf2363030a04091d2ee70c6df130b335822c071ca0232e17f448",
+ "versionName": "1.0.71",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc71/vudzy-tv-1.0.71-vc71-b93c3f89.apk",
+ "md5": "ff472dd55a0e7a92717df3082d745447",
+ "patch": "vudzy-tv-1.0.71-from-vc68.vdp",
  "patchFrom": 68,
- "patchSize": 143621,
- "patchSha256": "d8eb27e4ad6f909ac78f951b569e24b42d8282d3caf2d4715579a5214eb3dd4f",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc70/vudzy-tv-1.0.70-from-vc68.vdp",
+ "patchSize": 145056,
+ "patchSha256": "d6f315603fe32a07d4c9561738a21647a13ce67d7708c3be1bcc39c9f9a06deb",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc71/vudzy-tv-1.0.71-from-vc68.vdp",
  "patches": {
   "68": {
-   "name": "vudzy-tv-1.0.70-from-vc68.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc70/vudzy-tv-1.0.70-from-vc68.vdp",
-   "size": 143621,
-   "sha256": "d8eb27e4ad6f909ac78f951b569e24b42d8282d3caf2d4715579a5214eb3dd4f"
+   "name": "vudzy-tv-1.0.71-from-vc68.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc71/vudzy-tv-1.0.71-from-vc68.vdp",
+   "size": 145056,
+   "sha256": "d6f315603fe32a07d4c9561738a21647a13ce67d7708c3be1bcc39c9f9a06deb"
   }
  }
 }
