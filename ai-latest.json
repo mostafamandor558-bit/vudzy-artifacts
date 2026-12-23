@@ -9,19 +9,6 @@
   "versionName": "1.31",
   "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc31/vudzy-ai-1.31.apk",
   "md5": "3d2a11ac065e1fafbe0cd0f0d50720ac",
-  "patch": "vudzy-ai-1.31-from-vc29.vdp",
-  "patchFrom": 29,
-  "patchSize": 127595,
-  "patchSha256": "c0d700c614db79ae1aad325d798f5e971139745e2744291ffab3e03a7c7ce93e",
-  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc31/vudzy-ai-1.31-from-vc29.vdp",
-  "patches": {
-    "29": {
-      "name": "vudzy-ai-1.31-from-vc29.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc31/vudzy-ai-1.31-from-vc29.vdp",
-      "size": 127595,
-      "sha256": "c0d700c614db79ae1aad325d798f5e971139745e2744291ffab3e03a7c7ce93e"
-    }
-  },
   "notes": [
     "المفاتيح كلها بقت جوه زرار Sources في الإعدادات، ومش ظاهرة على الصفحة",
     "المفتاح المحفوظ بيتعرض أول 4 حروف وآخر 4 بس، مش كامل",
