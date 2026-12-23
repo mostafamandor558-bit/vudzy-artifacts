@@ -1,32 +1,39 @@
 {
  "app": "clicker",
- "vc": 75,
- "name": "Vudzy Clicker 1.1.63",
- "tag": "clicker-vc75",
- "apk": "VudzyClicker-1.1.63-vc75-signed.apk",
- "size": 226375,
- "sha256": "93bc34aaf9facf9edecc81198a427b7bc0a34f409a0548fac24afeded956b7f2",
- "versionName": "1.1.63",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc75/VudzyClicker-1.1.63-vc75-signed.apk",
- "md5": "f351e7713bca8af3eda9ae558090e1ec",
- "patch": "VudzyClicker-1.1.63-from-vc49.vdp",
- "patchFrom": 49,
- "patchSize": 106882,
- "patchSha256": "1d52bd86b45365667bbacc4008f70deae06e7f588473bab9e638451d82fbb9bc",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc75/VudzyClicker-1.1.63-from-vc49.vdp",
+ "vc": 77,
+ "name": "Vudzy Clicker 1.1.65",
+ "tag": "clicker-vc77",
+ "apk": "VudzyClicker-1.1.65-vc77-signed.apk",
+ "size": 230471,
+ "sha256": "aac3704572468c8a3a1c1284ce1c5e883752b591b43d62e738725e64cfdc74d9",
+ "versionName": "1.1.65",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-vc77-signed.apk",
+ "md5": "022973bd5e0356b0b4d6ca59e4a2991a",
+ "patch": "VudzyClicker-1.1.65-from-vc75.vdp",
+ "patchFrom": 75,
+ "patchSize": 103267,
+ "patchSha256": "e7ce41dee72d79ac302ea0234ace30f4a0ca5d0b5da01df94c5cec247aaa9bf3",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-from-vc75.vdp",
  "patches": {
   "49": {
-   "name": "VudzyClicker-1.1.63-from-vc49.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc75/VudzyClicker-1.1.63-from-vc49.vdp",
-   "size": 106882,
-   "sha256": "1d52bd86b45365667bbacc4008f70deae06e7f588473bab9e638451d82fbb9bc"
+   "name": "VudzyClicker-1.1.65-from-vc49.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-from-vc49.vdp",
+   "size": 109317,
+   "sha256": "4a6e26ac3a961a7f86c74dbade8c5a557889ebd8e161a4f174d9cb158d36ed04"
+  },
+  "75": {
+   "name": "VudzyClicker-1.1.65-from-vc75.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-from-vc75.vdp",
+   "size": 103267,
+   "sha256": "e7ce41dee72d79ac302ea0234ace30f4a0ca5d0b5da01df94c5cec247aaa9bf3"
   }
  },
  "notes": [
   "أحجام جاهزة للنقطة والشريط: صغير ومتوسط وكبير",
   "تفاوت في توقيت الدوسات كمان، مش المكان بس",
-  "الجديد في التحديث بقى ظاهر جوه التطبيق قبل زرار التحديث",
   "العلامة بقت بتتحرك بسلاسة على كل الشاشة، مش جوه التطبيق بس",
-  "علامة إيقاف جنب العلامة توقف الدوس على طول بضغطة"
+  "علامة إيقاف جنب العلامة توقف الدوس على طول بضغطة",
+  "شاشة التحديث بقت واحدة: الجديد في التحديث بسطور كاملة، وشيت تحميل فيه الشريط والسرعة",
+  "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى"
  ]
 }
