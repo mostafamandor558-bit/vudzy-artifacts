@@ -1,18 +1,18 @@
 {
  "app": "clicker",
- "vc": 83,
- "name": "Vudzy Clicker 1.1.71",
- "tag": "clicker-vc83",
- "apk": "VudzyClicker-1.1.71-vc83-signed.apk",
+ "vc": 84,
+ "name": "Vudzy Clicker 1.1.72",
+ "tag": "clicker-vc84",
+ "apk": "VudzyClicker-1.1.72-vc84-signed.apk",
  "size": 230471,
- "sha256": "adbef2cfb699332f2c80cd655115c994170e979e1bae504bdfb0681a4da41edf",
- "versionName": "1.1.71",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc83/VudzyClicker-1.1.71-vc83-signed.apk",
- "md5": "5775696f135f6f473a8b06b8a4244f9d",
+ "sha256": "a250fbfd1606460a67c3702c348e2868edc20123c6ae749baa1cfe68ea55be3b",
+ "versionName": "1.1.72",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc84/VudzyClicker-1.1.72-vc84-signed.apk",
+ "md5": "e61cf245aa5443931f81cced90843cac",
  "notes": [
-  "التطبيق بقى بيشيك على التحديث في الخلفية ويجيبلك إشعار حتى وهو مقفول",
-  "الإشعار بيظهر مرة واحدة لكل نسخة، ومابيرجعش بعد ما تقفله",
-  "الضغط على الإشعار بيفتح شاشة التحديث جوه التطبيق",
+  "الإشعارات بقت بتوصل والتطبيق مقفول",
+  "في الإعدادات سطر بيقولك التحديث في الخلفية مسموح ولا لأ",
+  "الإشعار بيظهر مرة واحدة لكل نسخة",
   "باقي التطبيق زي ما هو"
  ]
 }
