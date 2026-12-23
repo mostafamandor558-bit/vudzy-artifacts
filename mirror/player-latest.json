@@ -1,20 +1,32 @@
 {
  "app": "player",
- "vc": 268,
- "name": "Vudzy Player 1.27.7",
- "tag": "player-vc268",
- "apk": "VudzyPlayer-1.27.7-vc268-signed.apk",
- "size": 20097677,
- "sha256": "625f065ccb2c3677ff73ae24800c77483f344359e670e7053b75e8b401c97303",
- "versionName": "1.27.7",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc268/VudzyPlayer-1.27.7-vc268-signed.apk",
- "md5": "75ecd074249ab07f9ead240aa821a89c",
+ "vc": 269,
+ "name": "Vudzy Player 1.27.8",
+ "tag": "player-vc269",
+ "apk": "VudzyPlayer-1.27.8-vc269-signed.apk",
+ "size": 20114061,
+ "sha256": "4a89aae10f40e67f9045fcf73ae2af4c7a4fec9aa224eed92f1f46a8e09a3011",
+ "versionName": "1.27.8",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc269/VudzyPlayer-1.27.8-vc269-signed.apk",
+ "md5": "859cd7ca1399b4b40dd2f6d3eb963018",
+ "patch": "VudzyPlayer-1.27.8-from-vc268.vdp",
+ "patchFrom": 268,
+ "patchSize": 5255290,
+ "patchSha256": "030d3ffe84aedb60c400a9954424476c794bf2ef2135b72661a281cef3a9af97",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc269/VudzyPlayer-1.27.8-from-vc268.vdp",
+ "patches": {
+  "268": {
+   "name": "VudzyPlayer-1.27.8-from-vc268.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc269/VudzyPlayer-1.27.8-from-vc268.vdp",
+   "size": 5255290,
+   "sha256": "030d3ffe84aedb60c400a9954424476c794bf2ef2135b72661a281cef3a9af97"
+  }
+ },
  "notes": [
-  "الصوت بقى شغال على الملفات اللي كانت مش بتشتغل: AC3 وE-AC3 وDTS بقوا بيتفكوا جوه التطبيق",
-  "لو ملف ناقص، التطبيق بيقولك «الملف ناقص» بدل ما تفضل الشاشة سودة",
-  "لو نوع الصوت مش مدعوم، بيقولك اسمه على الشاشة",
-  "إشعار التحديث بقى يجيلك لوحده حتى والتطبيق مقفول، وفيه سطر في الإعدادات بيقولك مسموح ولا لأ",
-  "الضغط مرتين يمين أو شمال بيقدّم أو يرجّع ١٠ ثواني",
+  "سطر البطارية في الإعدادات بيحدّث حالته لما ترجع من شاشة النظام",
+  "زر الإذن بيفتح المسارات المتاحة في النظام، بما فيها إعدادات Honor",
+  "شريط التشغيل والضغطتين بقوا على شكل MX اللي طلبته",
+  "الضغطتين يمين أو شمال بيقفزوا ١٠ ثواني بنفس شكل المرجع",
   "باقي التطبيق زي ما هو"
  ]
 }
