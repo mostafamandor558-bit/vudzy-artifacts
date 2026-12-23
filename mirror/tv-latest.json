@@ -1,39 +1,45 @@
 {
  "app": "tv",
- "vc": 75,
- "name": "Vudzy TV 1.0.75",
- "tag": "tv-vc75",
- "apk": "vudzy-tv-1.0.75-vc75-14839352.apk",
- "size": 384850,
- "sha256": "04ece7bab15ca50e05802555481223d15a205021560330ae927598b4f4fb6c5c",
- "versionName": "1.0.75",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc75/vudzy-tv-1.0.75-vc75-14839352.apk",
- "md5": "cbe253aeaa10ea92eddda76ba2dbae2e",
- "patch": "VudzyTV-1.0.75-from-vc74.vdp",
- "patchFrom": 74,
- "patchSize": 153954,
- "patchSha256": "dbb581dbe774aa8b29da5a63b6781f65d64873e94625880cb8a52f85b03193ce",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc75/VudzyTV-1.0.75-from-vc74.vdp",
+ "vc": 76,
+ "name": "Vudzy TV 1.0.76",
+ "tag": "tv-vc76",
+ "apk": "vudzy-tv-1.0.76-vc76-dba3999c.apk",
+ "size": 388946,
+ "sha256": "8741a425540ad8e0504c40203fb95ffae2cda56375b0491c567300c506ee6257",
+ "versionName": "1.0.76",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc76/vudzy-tv-1.0.76-vc76-dba3999c.apk",
+ "md5": "0a4ff884a16e8a91bfe026e42253aa93",
+ "patch": "VudzyTV-1.0.76-from-vc75.vdp",
+ "patchFrom": 75,
+ "patchSize": 156339,
+ "patchSha256": "d6fcff8c81f6bc88d38d0bda97e0827c7c3c158dae5cf1c285631592112da36e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc76/VudzyTV-1.0.76-from-vc75.vdp",
  "patches": {
   "68": {
-   "name": "VudzyTV-1.0.75-from-vc68.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc75/VudzyTV-1.0.75-from-vc68.vdp",
-   "size": 153920,
-   "sha256": "ba624f4070a3cf504e694a85d3a1a81f4f9880593aa6c3372ad10de6037640f6"
+   "name": "VudzyTV-1.0.76-from-vc68.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc76/VudzyTV-1.0.76-from-vc68.vdp",
+   "size": 157504,
+   "sha256": "2533c4c427eef7d2f96a29817e79bedff2280fbfcb834f5c1b1b7fcc732fef95"
   },
   "74": {
-   "name": "VudzyTV-1.0.75-from-vc74.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc75/VudzyTV-1.0.75-from-vc74.vdp",
-   "size": 153954,
-   "sha256": "dbb581dbe774aa8b29da5a63b6781f65d64873e94625880cb8a52f85b03193ce"
+   "name": "VudzyTV-1.0.76-from-vc74.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc76/VudzyTV-1.0.76-from-vc74.vdp",
+   "size": 157541,
+   "sha256": "cdfd4e82ebe2eb25c33ed66d1fedd4b2a4a951352c5466a8cdeadf62da643a8a"
+  },
+  "75": {
+   "name": "VudzyTV-1.0.76-from-vc75.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc76/VudzyTV-1.0.76-from-vc75.vdp",
+   "size": 156339,
+   "sha256": "d6fcff8c81f6bc88d38d0bda97e0827c7c3c158dae5cf1c285631592112da36e"
   }
  },
  "notes": [
-  "شريط التطبيق بقى تلات قوايم: قوايمي، بحث، الإعدادات",
-  "الجديد في التحديث بيظهر جوه التطبيق قبل زرار التنزيل",
-  "أسماء الممثلين في صفحة الفيلم بتتفتح على أعمالهم",
-  "تقييم IMDb وعدد الأصوات على صفحة الفيلم وعلى كل بطاقة",
-  "أحمله منين بيبعت الفيلم لـ Vudzy Tube يدوّر عليه وينزّله",
-  "القوايم بتتشارك كملف أو نص وتتفتح على جهاز تاني"
+  "شاشة التحديث بقت كارت جوه الصفحة، بيزق اللي تحته ومش بيغطي أي صف",
+  "الجديد في التحديث سطور كاملة، من غير أقواس ولا قص",
+  "شاشة تحميل واحدة: شريط ذهبي ونسبة وسرعة، وزرار إلغاء وتثبيت",
+  "الإلغاء بيوقف التحميل، والمرة الجاية بيكمّل من نفس المكان",
+  "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى",
+  "شريط التطبيق: قوايمي، بحث، الإعدادات"
  ]
 }
