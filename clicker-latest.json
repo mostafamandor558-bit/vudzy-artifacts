@@ -1,22 +1,22 @@
 {
   "app": "clicker",
-  "vc": 77,
-  "name": "Vudzy Clicker 1.1.65",
-  "tag": "clicker-vc77",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-vc77-signed.apk",
-  "size": 230471,
-  "sha256": "aac3704572468c8a3a1c1284ce1c5e883752b591b43d62e738725e64cfdc74d9",
-  "versionName": "1.1.65",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-vc77-signed.apk",
-  "md5": "022973bd5e0356b0b4d6ca59e4a2991a",
+  "vc": 78,
+  "name": "Vudzy Clicker 1.1.66",
+  "tag": "clicker-vc78",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc78/VudzyClicker-1.1.66-vc78-signed.apk",
+  "size": 234567,
+  "sha256": "b0c571883288c0c77136e80a9343673b4454bb8d115a6b70d1f954eb604d3afc",
+  "versionName": "1.1.66",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc78/VudzyClicker-1.1.66-vc78-signed.apk",
+  "md5": "38fc3588f21e32bf1e2dc18dd93bfe5d",
   "notes": [
-    "أحجام جاهزة للنقطة والشريط: صغير ومتوسط وكبير",
-    "تفاوت في توقيت الدوسات كمان، مش المكان بس",
-    "العلامة بقت بتتحرك بسلاسة على كل الشاشة، مش جوه التطبيق بس",
-    "علامة إيقاف جنب العلامة توقف الدوس على طول بضغطة",
+    "شاشة التفعيل بقت زر لكل وضع: هدف واحد وأهداف متعددة، وكل واحد ليه حالته",
+    "في وضع الهدف الواحد الشريط بقى 3 أزرار بس: بدء وإعدادات وتحريك",
+    "زرار التحريك: ضغطة طويلة تحرك الشريط، وضغطة واحدة تفتح زرار الإلغاء",
+    "إعدادات الهدف الواحد: الفاصل الزمني وشرط التوقف ومنع الكشف، والتغيير بيتطبق على طول",
     "شاشة التحديث بقت واحدة: الجديد في التحديث بسطور كاملة، وشيت تحميل فيه الشريط والسرعة",
     "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى"
   ],
-  "versionCode": 77,
-  "apkFile": "VudzyClicker-1.1.65-vc77-signed.apk"
+  "versionCode": 78,
+  "apkFile": "VudzyClicker-1.1.66-vc78-signed.apk"
 }
