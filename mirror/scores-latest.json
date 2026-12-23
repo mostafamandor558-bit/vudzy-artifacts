@@ -1,31 +1,39 @@
 {
  "app": "scores",
- "vc": 79,
- "name": "Vudzy Scores 1.7.55",
- "tag": "scores-vc79",
- "apk": "VudzyScores-1.7.55-vc79-signed.apk",
+ "vc": 80,
+ "name": "Vudzy Scores 1.7.56",
+ "tag": "scores-vc80",
+ "apk": "Scores-1.7.56-vc80-signed.apk",
  "size": 1732149,
- "sha256": "86a973c06b01671cc5607522a4372511cc39de2b0c146c7a2b6f5752ec815895",
- "versionName": "1.7.55",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-vc79-signed.apk",
- "md5": "d3c6eb2f2a4bcd24ee6f35e087c6903a",
- "patch": "VudzyScores-1.7.55-from-vc78.vdp",
+ "sha256": "0d86b56834c47d6bf91a3b14120a051611dc94141c1ed674f31399c0cdc2216e",
+ "versionName": "1.7.56",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc80/Scores-1.7.56-vc80-signed.apk",
+ "md5": "fe36acc9d2ffda96bd2a86717cf156ab",
+ "patch": "Scores-1.7.56-from-vc78.vdp",
  "patchFrom": 78,
- "patchSize": 1152612,
- "patchSha256": "a59dacc515f318b6c4c287b957f77b9a516aedb3efb9d14b84d117323d7eeede",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-from-vc78.vdp",
+ "patchSize": 1153107,
+ "patchSha256": "d96c17cccb8909cf7b1999c80fdbf65c00db27a8142130e71b5752bf1bdf7514",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc80/Scores-1.7.56-from-vc78.vdp",
  "patches": {
   "76": {
-   "name": "VudzyScores-1.7.55-from-vc76.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-from-vc76.vdp",
-   "size": 1170545,
-   "sha256": "c5e5d6d7507734706b29bcfd5f55a66e6fbf31d4a015efe92b990b3ae40b900e"
+   "name": "Scores-1.7.56-from-vc76.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc80/Scores-1.7.56-from-vc76.vdp",
+   "size": 1170450,
+   "sha256": "9eb2c3d809fd037a4e3727dfbc77a4736da76cdf04f5de54f6d0644b86fb8bac"
   },
   "78": {
-   "name": "VudzyScores-1.7.55-from-vc78.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-from-vc78.vdp",
-   "size": 1152612,
-   "sha256": "a59dacc515f318b6c4c287b957f77b9a516aedb3efb9d14b84d117323d7eeede"
+   "name": "Scores-1.7.56-from-vc78.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc80/Scores-1.7.56-from-vc78.vdp",
+   "size": 1153107,
+   "sha256": "d96c17cccb8909cf7b1999c80fdbf65c00db27a8142130e71b5752bf1bdf7514"
   }
- }
+ },
+ "notes": [
+  "التطبيق بقى بالعربي والإنجليزي، والتبديل من الإعدادات بيفتح على طول",
+  "شاشة الماتش بقت أسرع بكتير وبتفتح من الكاش",
+  "لو فلتر كان بيخفي كل ماتشات اليوم، القائمة بتعرضها كلها وبتقول إيه اللي كان مخبيها",
+  "تاب أخبار جديد لكل دوري ولكل فريق، والقناة الناقلة بقت باسم الماتش",
+  "مظهر فاتح جانب الداكن، والودجت بيتحدث من غير ما يصحّي النت كل ربع ساعة",
+  "تنبيه في شريط الإشعارات لما يبقى فيه تحديث، ومعاه الجديد في التحديث قبل التحميل"
+ ]
 }
