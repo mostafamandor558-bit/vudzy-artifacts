@@ -1,53 +1,39 @@
 {
   "app": "player",
-  "vc": 266,
-  "name": "Vudzy Player 1.27.5",
-  "tag": "player-vc266",
+  "vc": 267,
+  "name": "Vudzy Player 1.27.6",
+  "tag": "player-vc267",
   "size": 16243186,
-  "sha256": "ea0c4d6519772cb2eda86a43788ce0a1b859933b44d58c9f892ea598a0adee20",
-  "versionName": "1.27.5",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc266/Player-1.27.5-vc266-signed.apk",
-  "md5": "31286a1cac7031e76bf883f1940f3ff8",
-  "patch": "Player-1.27.5-from-vc265.vdp",
-  "patchFrom": 265,
-  "patchSize": 3329213,
-  "patchSha256": "66f45d1e5d1cc096a7a01c7317bf7bc5b310dd89d0a4ff20df37b1eb94e542c8",
-  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc266/Player-1.27.5-from-vc265.vdp",
+  "sha256": "f8436aa86c17312d83480980a39cd04bd521ec8db65a351a9efeb78933f865b3",
+  "versionName": "1.27.6",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc267/VudzyPlayer-1.27.6-vc267-signed.apk",
+  "md5": "fdf63e88545ccb2f42ef8532711b0d48",
+  "patch": "VudzyPlayer-1.27.6-from-vc266.vdp",
+  "patchFrom": 266,
+  "patchSize": 4027020,
+  "patchSha256": "a15dcc656f1ff251473b64448e20c998d84305ce585e63f81ac48c549955357c",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc267/VudzyPlayer-1.27.6-from-vc266.vdp",
   "patches": {
-    "261": {
-      "name": "Player-1.27.5-from-vc261.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc266/Player-1.27.5-from-vc261.vdp",
-      "size": 3329205,
-      "sha256": "2fccd9468d2efa96f24cf0b0366d933a41cef9a673eae28f6e41d170476dc311"
-    },
-    "262": {
-      "name": "Player-1.27.5-from-vc262.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc266/Player-1.27.5-from-vc262.vdp",
-      "size": 3329266,
-      "sha256": "c8566c8134f13a295f031e92eef225faa12adf4ab32589f75ff1dc21c334706c"
-    },
     "263": {
-      "name": "Player-1.27.5-from-vc263.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc266/Player-1.27.5-from-vc263.vdp",
-      "size": 3328137,
-      "sha256": "7c38a02d92bc14821135a4bbe886a75f094aaca3e3f62fa0059eb3d0f85943c5"
+      "name": "VudzyPlayer-1.27.6-from-vc263.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc267/VudzyPlayer-1.27.6-from-vc263.vdp",
+      "size": 3987134,
+      "sha256": "cbd04cbb4842cd68e42d46b29d6ebe58a3dda3abc3a7683c6765666032e41658"
     },
-    "265": {
-      "name": "Player-1.27.5-from-vc265.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc266/Player-1.27.5-from-vc265.vdp",
-      "size": 3329213,
-      "sha256": "66f45d1e5d1cc096a7a01c7317bf7bc5b310dd89d0a4ff20df37b1eb94e542c8"
+    "266": {
+      "name": "VudzyPlayer-1.27.6-from-vc266.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc267/VudzyPlayer-1.27.6-from-vc266.vdp",
+      "size": 4027020,
+      "sha256": "a15dcc656f1ff251473b64448e20c998d84305ce585e63f81ac48c549955357c"
     }
   },
-  "versionCode": 266,
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc266/Player-1.27.5-vc266-signed.apk",
-  "apkFile": "Player-1.27.5-vc266-signed.apk",
+  "versionCode": 267,
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc267/VudzyPlayer-1.27.6-vc267-signed.apk",
+  "apkFile": "VudzyPlayer-1.27.6-vc267-signed.apk",
   "notes": [
-    "شاشة التحديث بقت كارت جوه القائمة، بيزق اللي تحته ومش بيغطي أي صف",
-    "الجديد في التحديث سطور كاملة، من غير أقواس ولا قص",
-    "شاشة تحميل واحدة: شريط ذهبي ونسبة وسرعة، وزرار إلغاء وتثبيت",
-    "سهم التحميل اتشال من فوق كل الشاشات",
-    "تحسين مستوى الصوت +3/+6/+9/+12، وتأخير الصوت لكل مسار لوحده",
-    "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى"
+    "الصوت رجع لطريقة التشغيل القديمة اللي كانت شغالة",
+    "لو الملف فيه صوت مش مدعوم، التطبيق بيقول اسمه على الشاشة بدل ما يفضل أسود",
+    "خيارات تأخير الصوت والبوست بتشتغل بس لما تفعّلها بنفسك",
+    "كل حاجة نزلت في 1.27.5 زي ما هي"
   ]
 }
