@@ -1,21 +1,21 @@
 {
   "app": "ai",
-  "vc": 32,
-  "name": "Vudzy AI 1.32",
-  "tag": "ai-vc32",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc32/VudzyAI-1.32-vc32-signed.apk",
-  "size": 424890,
-  "sha256": "bd28099d7aedac80c5cbf2e8d5308a885bd7fb5d6e37673d54a94a9dbe871d22",
-  "versionName": "1.32",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc32/VudzyAI-1.32-vc32-signed.apk",
-  "md5": "536a80904b01b76296c21570adafdcff",
+  "vc": 33,
+  "name": "Vudzy AI 1.33",
+  "tag": "ai-vc33",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc33/VudzyAI-1.33-vc33-signed.apk",
+  "size": 428986,
+  "sha256": "ea29f465339684b76182605ba0f8a718145fd9e631aad73da1978080c8f86aec",
+  "versionName": "1.33",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/ai-vc33/VudzyAI-1.33-vc33-signed.apk",
+  "md5": "6a9118b554b02ae5f6feb7bca83d40c5",
   "notes": [
-    "الإعدادات فيها اختيار اللغة: عربي أو إنجليزي، والتطبيق كله بيتحول على طول",
-    "الاتجاه بيتقلب لوحده: عربي من اليمين وإنجليزي من الشمال",
-    "كل الشاشات بالإنجليزي: القوايم والأزرار والأخطاء والعدادات",
-    "كلامك انت وردود الموديلات ما بيتترجموش أبدًا",
-    "العربي هو الافتراضي زي ما هو"
+    "الإشعارات بقت بتوصل والتطبيق مقفول، وفيه سطر في الإعدادات بيقولك مسموح ولا لأ",
+    "اختيار اللغة عربي أو إنجليزي زي 1.32",
+    "الاتجاه بيتقلب مع اللغة",
+    "كلامك وردود الموديلات ما بيتترجموش",
+    "باقي التطبيق زي ما هو"
   ],
-  "versionCode": 32,
-  "apkFile": "VudzyAI-1.32-vc32-signed.apk"
+  "versionCode": 33,
+  "apkFile": "VudzyAI-1.33-vc33-signed.apk"
 }
