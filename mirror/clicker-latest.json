@@ -9,25 +9,6 @@
  "versionName": "1.1.65",
  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-vc77-signed.apk",
  "md5": "022973bd5e0356b0b4d6ca59e4a2991a",
- "patch": "VudzyClicker-1.1.65-from-vc75.vdp",
- "patchFrom": 75,
- "patchSize": 103267,
- "patchSha256": "e7ce41dee72d79ac302ea0234ace30f4a0ca5d0b5da01df94c5cec247aaa9bf3",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-from-vc75.vdp",
- "patches": {
-  "49": {
-   "name": "VudzyClicker-1.1.65-from-vc49.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-from-vc49.vdp",
-   "size": 109317,
-   "sha256": "4a6e26ac3a961a7f86c74dbade8c5a557889ebd8e161a4f174d9cb158d36ed04"
-  },
-  "75": {
-   "name": "VudzyClicker-1.1.65-from-vc75.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc77/VudzyClicker-1.1.65-from-vc75.vdp",
-   "size": 103267,
-   "sha256": "e7ce41dee72d79ac302ea0234ace30f4a0ca5d0b5da01df94c5cec247aaa9bf3"
-  }
- },
  "notes": [
   "أحجام جاهزة للنقطة والشريط: صغير ومتوسط وكبير",
   "تفاوت في توقيت الدوسات كمان، مش المكان بس",
