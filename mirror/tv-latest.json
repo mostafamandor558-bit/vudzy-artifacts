@@ -1,25 +1,33 @@
 {
  "app": "tv",
- "vc": 73,
- "name": "Vudzy TV 1.0.73",
- "tag": "tv-vc73",
- "apk": "vudzy-tv-1.0.73-vc73-db990bfe.apk",
+ "vc": 74,
+ "name": "Vudzy TV 1.0.74",
+ "tag": "tv-vc74",
+ "apk": "vudzy-tv-1.0.74-vc74-835890ee.apk",
  "size": 384850,
- "sha256": "2ddd734894136816030aca8b33e9c0c737fb7bde964f04a00e7c3aa514f83eee",
- "versionName": "1.0.73",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc73/vudzy-tv-1.0.73-vc73-db990bfe.apk",
- "md5": "1de0409ab424553f24609a1e46578a3c",
- "patch": "VudzyTV-1.0.73-from-vc68.vdp",
+ "sha256": "61d575e1365f5786f87475bece3af024557c617048e96604448b8a59b820c4a0",
+ "versionName": "1.0.74",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc74/vudzy-tv-1.0.74-vc74-835890ee.apk",
+ "md5": "6cc9494482f1414421cdc5b21909ff44",
+ "patch": "VudzyTV-1.0.74-from-vc68.vdp",
  "patchFrom": 68,
- "patchSize": 153784,
- "patchSha256": "edd814789b778b6fe8ec15d49e328715581691a940fce4edcf7f745e2d350ee0",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc73/VudzyTV-1.0.73-from-vc68.vdp",
+ "patchSize": 154922,
+ "patchSha256": "2bad9da51a31f0c2abbc5a5716f1c9bb242a482ba0e8a7da15c579c626039d71",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc74/VudzyTV-1.0.74-from-vc68.vdp",
  "patches": {
   "68": {
-   "name": "VudzyTV-1.0.73-from-vc68.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc73/VudzyTV-1.0.73-from-vc68.vdp",
-   "size": 153784,
-   "sha256": "edd814789b778b6fe8ec15d49e328715581691a940fce4edcf7f745e2d350ee0"
+   "name": "VudzyTV-1.0.74-from-vc68.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc74/VudzyTV-1.0.74-from-vc68.vdp",
+   "size": 154922,
+   "sha256": "2bad9da51a31f0c2abbc5a5716f1c9bb242a482ba0e8a7da15c579c626039d71"
   }
- }
+ },
+ "notes": [
+  "الجديد في التحديث بيظهر جوه التطبيق قبل ما تحدّث",
+  "أسماء الممثلين في صفحة الفيلم بقت تتفتح على أعمالهم",
+  "تقييم IMDb وعدد الأصوات على صفحة الفيلم وعلى كل بطاقة",
+  "أحمله منين بيبعت الفيلم لـ Vudzy Tube يدوّر عليه وينزّله",
+  "كمّل من حيث وقفت في الرئيسية، و4 من 12 جوه القوايم",
+  "القوايم بتتشارك كملف أو نص وتتفتح على جهاز تاني"
+ ]
 }
