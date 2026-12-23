@@ -1,19 +1,38 @@
 {
  "app": "tv",
- "vc": 85,
- "name": "Vudzy TV 1.0.85",
- "tag": "tv-vc85",
- "apk": "VudzyTV-1.0.85-vc85.apk",
- "size": 421571,
- "sha256": "18244ea46e3bc63b30fcdf0fc82f059247b2da9364617334fdc73c3b6e733400",
- "versionName": "1.0.85",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc85/VudzyTV-1.0.85-vc85.apk",
- "md5": "a86252bb33ae424b51180a400f6334d6",
+ "vc": 86,
+ "name": "Vudzy TV 1.0.86",
+ "tag": "tv-vc86",
+ "apk": "VudzyTV-1.0.86-vc86.apk",
+ "size": 425667,
+ "sha256": "335aca516408d2632440d7bef8050e45fb3f476e7aca495981ee5b4ce639881d",
+ "versionName": "1.0.86",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-vc86.apk",
+ "md5": "4d3ebb7ec6dceb256b1c4247503e9c31",
+ "patch": "VudzyTV-1.0.86-from-vc85.vdp",
+ "patchFrom": 85,
+ "patchSize": 405216,
+ "patchSha256": "e3280c2295fb3bd53556330b6ab5db1346beddd7a4bda22207810cf6e550b677",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-from-vc85.vdp",
+ "patches": {
+  "85": {
+   "name": "VudzyTV-1.0.86-from-vc85.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-from-vc85.vdp",
+   "size": 405216,
+   "sha256": "e3280c2295fb3bd53556330b6ab5db1346beddd7a4bda22207810cf6e550b677"
+  },
+  "84": {
+   "name": "VudzyTV-1.0.86-from-vc84.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-from-vc84.vdp",
+   "size": 405216,
+   "sha256": "e3280c2295fb3bd53556330b6ab5db1346beddd7a4bda22207810cf6e550b677"
+  }
+ },
  "notes": [
-  "إشعار التحديث بقى شغال فعلاً: التطبيق بيطلب الإذن مرة واحدة، ومش بيسجّل إنه بلّغك غير لما الإشعار يظهر فعلاً",
-  "الإعدادات بتقولك الإشعارات مفتوحة ولا مقفولة",
-  "لو الإذن كان مقفول التطبيق بيسأل تاني بدل ما يفضل ساكت",
-  "كل المصادر شغالة زي 1.0.83",
+  "الإشعارات بقت بتوصل والتطبيق مقفول: التطبيق بيطلب منك تستثنيه من توفير الطاقة مرة واحدة",
+  "في الإعدادات سطر بيقولك التحديث في الخلفية مسموح ولا لأ",
+  "القوايم بقت فيها اللي علّمت عليه بس، وكل حاجة في قايمة واحدة",
+  "لو علّمت على جزء، الحاجة بتنتقل لقايمة شوفتهم",
   "باقي الشاشات زي ما هي"
  ]
 }
