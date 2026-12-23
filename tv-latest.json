@@ -1,22 +1,21 @@
 {
-  "versionCode": 80,
-  "versionName": "1.0.80",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc80/vudzy-tv-1.0.80-vc80.apk",
-  "sha256": "7e17a3af6e733ba01eb50cf8be7713efa3ff20d0acd6ec3f45970632df631016",
+  "versionCode": 82,
+  "versionName": "1.0.82",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc82/vudzy-tv-1.0.82-vc82.apk",
+  "sha256": "006bc79f7349324ecce6ab623da393b21cd4a2783b14517e8bfcd1304471ed54",
   "notes": [
-    "صفوف نتائج البحث بقت بنفس مقاس صفوف القوايم",
-    "زرار البحث قعد في مكانه الصح جوه الخانة",
-    "شاشة الإعدادات بقى عنوانها فوق على طول، ومفيش سهم رجوع",
-    "عدّاد العناصر مبقاش يظهر وهو صفر، وبيبان على الحيطة الشمال",
-    "الجير والاسم وليبل الشريط اتحركوا على مقاسات التصميم",
-    "الخلفية بقت فيها حبيبات خفيفة زي التصميم"
+    "الرئيسية بقت بصورة الفيلم أو المسلسل وتحتها عنوانه",
+    "زر «أحمله منين» اتشال خلاص",
+    "العدادات بقت بتزوّد لما تعلّم حلقة أو جزء",
+    "الحبيبات بقت ظاهرة على الخلفية",
+    "التطبيق بقى بيشيك على التحديث في الخلفية ويجيبلك إشعار حتى وهو مقفول"
   ],
   "app": "tv",
-  "vc": 80,
-  "name": "Vudzy TV 1.0.80",
-  "tag": "tv-vc80",
-  "size": 388803,
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc80/vudzy-tv-1.0.80-vc80.apk",
-  "md5": "45e3bba08221c3526f4ef6c3fb206e85",
-  "apkFile": "vudzy-tv-1.0.80-vc80.apk"
+  "vc": 82,
+  "name": "Vudzy TV 1.0.82",
+  "tag": "tv-vc82",
+  "size": 421571,
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc82/vudzy-tv-1.0.82-vc82.apk",
+  "md5": "b7376e04cc9c1e814b2eb408d291963d",
+  "apkFile": "vudzy-tv-1.0.82-vc82.apk"
 }
