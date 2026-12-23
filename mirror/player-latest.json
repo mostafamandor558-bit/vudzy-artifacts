@@ -1,26 +1,37 @@
 {
  "app": "player",
- "vc": 259,
- "name": "Vudzy Player 1.26.98",
- "tag": "player-vc259",
- "apk": "Player-1.26.98-vc259.apk",
- "size": 16135907,
- "sha256": "a5d194ecd623eb89151bbbab9eade79e907c938c5b40690666ec610f7c9931a0",
- "versionName": "1.26.98",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc259/Player-1.26.98-vc259.apk",
- "md5": "0065ce6c370e75183ba7f0d7e9c22b2a",
- "patch": "Player-1.26.98-from-vc255.vdp",
- "patchFrom": 255,
- "patchSize": 5121578,
- "patchSha256": "316b6948777949b9c0797f9143d9523bd893be8dd72e1b8b9781088701d3f950",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc259/Player-1.26.98-from-vc255.vdp",
+ "vc": 261,
+ "name": "Vudzy Player 1.27.0",
+ "tag": "player-vc261",
+ "apk": "Player-1.27.0-vc261-signed.apk",
+ "size": 16243186,
+ "sha256": "d2c9b7965a8196f30f64d22d6c2b8f67baef3469404f579c265698b9b74498da",
+ "versionName": "1.27.0",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc261/Player-1.27.0-vc261-signed.apk",
+ "md5": "36984e60d944952996763dadfb35d188",
+ "patch": "Player-1.27.0-from-vc260.vdp",
+ "patchFrom": 260,
+ "patchSize": 5215134,
+ "patchSha256": "a3adf4f1c9b3585ad62d8c8a5d47711c47f15062559f72208738dd4e9a9d49c6",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc261/Player-1.27.0-from-vc260.vdp",
  "patches": {
   "255": {
-   "name": "Player-1.26.98-from-vc255.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc259/Player-1.26.98-from-vc255.vdp",
-   "size": 5121578,
-   "sha256": "316b6948777949b9c0797f9143d9523bd893be8dd72e1b8b9781088701d3f950"
+   "name": "Player-1.27.0-from-vc255.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc261/Player-1.27.0-from-vc255.vdp",
+   "size": 5232155,
+   "sha256": "a8591877d0aab7abea391e7ab45e253b5e8ba49fda4fb02a1a2742a6b4683fe6"
+  },
+  "259": {
+   "name": "Player-1.27.0-from-vc259.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc261/Player-1.27.0-from-vc259.vdp",
+   "size": 5232154,
+   "sha256": "6d5e8795561dde53e1aa04a41a71c1778a6c0f3ab8f35716dd7aae7a34a6bdf4"
+  },
+  "260": {
+   "name": "Player-1.27.0-from-vc260.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc261/Player-1.27.0-from-vc260.vdp",
+   "size": 5215134,
+   "sha256": "a3adf4f1c9b3585ad62d8c8a5d47711c47f15062559f72208738dd4e9a9d49c6"
   }
- },
- "notes": "- نافذة «أزرار شريط التحكم» بقت تعرض الأزرار اللي موجودة فعلًا، وزرار السرعة وزرار صورة-في-صورة اللي كانوا بيختفوا دايمًا اتشالوا من القايمة\n- الترجمة: تجميع الترجمة مابقاش يتسرّب لما الترجمة تتأخر، فترجمة تانية مابقتش تشتغل جنب الأولى\n- كود قديم اتشال من التطبيق (قوائم سرعة وترجمة قديمة)\n- الفحص التلقائي للتحديث بقى مكتوب عليه الحقيقة «كل ٦ ساعات»، والفحص بقى أطول نفسًا فمابقاش يقول «مفيش رد من السيرفر» على الشبكة البطيئة\n- التحميل والتحديث بيكمّلوا من مكانهم لو النت قطع\n- جديد: تأخير الصوت ±٠.٥ ثانية لكل فيلم\n- جديد: بث الفيلم على تليفزيون في نفس الشبكة بدون حساب جوجل\n- جديد: مزامنة الترجمة بالسحب — دوسة طويلة على سطر الترجمة وبعدين اسحب"
+ }
 }
