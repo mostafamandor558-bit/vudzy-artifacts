@@ -1,25 +1,32 @@
 {
  "app": "clicker",
- "vc": 73,
- "name": "Vudzy Clicker 1.1.61",
- "tag": "clicker-vc73",
- "apk": "VudzyClicker-1.1.61-vc73-signed.apk",
+ "vc": 75,
+ "name": "Vudzy Clicker 1.1.63",
+ "tag": "clicker-vc75",
+ "apk": "VudzyClicker-1.1.63-vc75-signed.apk",
  "size": 226375,
- "sha256": "6c52b6e69a61776cc3d89e98690939f528516e050f1dde0f29f830f26fa487cd",
- "versionName": "1.1.61",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc73/VudzyClicker-1.1.61-vc73-signed.apk",
- "md5": "25d4bc60dbe69ec37720f5cfb19abd24",
- "patch": "VudzyClicker-1.1.61-from-vc70.vdp",
- "patchFrom": 70,
- "patchSize": 101642,
- "patchSha256": "4b265f0555f34b5ffb426e5299464a55cf3dde07392b3ada6255aacf4044dd31",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc73/VudzyClicker-1.1.61-from-vc70.vdp",
+ "sha256": "93bc34aaf9facf9edecc81198a427b7bc0a34f409a0548fac24afeded956b7f2",
+ "versionName": "1.1.63",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc75/VudzyClicker-1.1.63-vc75-signed.apk",
+ "md5": "f351e7713bca8af3eda9ae558090e1ec",
+ "patch": "VudzyClicker-1.1.63-from-vc49.vdp",
+ "patchFrom": 49,
+ "patchSize": 106882,
+ "patchSha256": "1d52bd86b45365667bbacc4008f70deae06e7f588473bab9e638451d82fbb9bc",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc75/VudzyClicker-1.1.63-from-vc49.vdp",
  "patches": {
-  "70": {
-   "name": "VudzyClicker-1.1.61-from-vc70.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc73/VudzyClicker-1.1.61-from-vc70.vdp",
-   "size": 101642,
-   "sha256": "4b265f0555f34b5ffb426e5299464a55cf3dde07392b3ada6255aacf4044dd31"
+  "49": {
+   "name": "VudzyClicker-1.1.63-from-vc49.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc75/VudzyClicker-1.1.63-from-vc49.vdp",
+   "size": 106882,
+   "sha256": "1d52bd86b45365667bbacc4008f70deae06e7f588473bab9e638451d82fbb9bc"
   }
- }
+ },
+ "notes": [
+  "أحجام جاهزة للنقطة والشريط: صغير ومتوسط وكبير",
+  "تفاوت في توقيت الدوسات كمان، مش المكان بس",
+  "الجديد في التحديث بقى ظاهر جوه التطبيق قبل زرار التحديث",
+  "العلامة بقت بتتحرك بسلاسة على كل الشاشة، مش جوه التطبيق بس",
+  "علامة إيقاف جنب العلامة توقف الدوس على طول بضغطة"
+ ]
 }
