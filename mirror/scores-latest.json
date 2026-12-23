@@ -1,13 +1,25 @@
 {
-  "app": "scores",
-  "vc": 76,
-  "name": "Vudzy Scores 1.7.52",
-  "tag": "scores-vc76",
-  "apk": "VudzyScores-1.7.52-vc76-signed.apk",
-  "size": 1715765,
-  "sha256": "6cfd40e7cccf9d4be004f1612582b4cc066d69beeec5bdb99ff8a27d626198b6",
-  "versionName": "1.7.52",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc76/VudzyScores-1.7.52-vc76-signed.apk",
-  "md5": "8ff1bd546a8e23d0549aa72eabb638d1",
-  "notes": "- تنبيهات الأهداف ما بتقطعش عند نص الليل؛ متابعة الماتش اللي بدأ ١١:٥٠ بتكمل بعده\n- الفحص والتطبيق مقفول بيبقوا كل ١٥ دقيقة، وكل دقيقتين أثناء ماتش شغال\n- ودجت النتيجة بيتحدث كل ١٥ دقيقة بدل نص ساعة\n- تنبيه «مفيش نت» بيظهر مرة واحدة بدل ما يتكرر كل دورة\n- قائمة الماتشات بتتحدث كلها بدل أول صف بس، ومفيش كراش لو النتيجة رجعت بعد ما تقفل الشاشة\n- إذن التنبيهات الدقيقة بقى صف في الإعدادات بدل ما التطبيق يفتح إعدادات أندرويد لوحده\n- التحميل والتحديث بيكمّلوا من مكانهم لو النت قطع"
+ "app": "scores",
+ "vc": 78,
+ "name": "Vudzy Scores 1.7.54",
+ "tag": "scores-vc78",
+ "apk": "VudzyScores-1.7.54-vc78-signed-latest.apk",
+ "size": 1728053,
+ "sha256": "556e7df71736f4c19413f9d2c7275e89d1cf97e3ba915b81f7a0a4b9ae30477c",
+ "versionName": "1.7.54",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc78/VudzyScores-1.7.54-vc78-signed-latest.apk",
+ "md5": "9b00d0f21e3529d3d6f16a6636a25ca7",
+ "patch": "VudzyScores-1.7.54-from-vc76.vdp",
+ "patchFrom": 76,
+ "patchSize": 1166242,
+ "patchSha256": "50896ea0283dce9dc6ef4c69ef377ba456d07173192ca38834d44fb64fe116ec",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc78/VudzyScores-1.7.54-from-vc76.vdp",
+ "patches": {
+  "76": {
+   "name": "VudzyScores-1.7.54-from-vc76.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc78/VudzyScores-1.7.54-from-vc76.vdp",
+   "size": 1166242,
+   "sha256": "50896ea0283dce9dc6ef4c69ef377ba456d07173192ca38834d44fb64fe116ec"
+  }
+ }
 }
