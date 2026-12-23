@@ -1,25 +1,25 @@
 {
  "app": "clicker",
- "vc": 71,
- "name": "Vudzy Clicker 1.1.59",
- "tag": "clicker-vc71",
- "apk": "VudzyClicker-1.1.59-vc71-signed-latest.apk",
- "size": 222279,
- "sha256": "228e3a13dc937c35003aed556ab5a6a712a5fb8e1492429de92424719abd0030",
- "versionName": "1.1.59",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc71/VudzyClicker-1.1.59-vc71-signed-latest.apk",
- "md5": "bfb88e2a209d29c460fb020bead57d94",
- "patch": "VudzyClicker-1.1.59-from-vc70.vdp",
+ "vc": 73,
+ "name": "Vudzy Clicker 1.1.61",
+ "tag": "clicker-vc73",
+ "apk": "VudzyClicker-1.1.61-vc73-signed.apk",
+ "size": 226375,
+ "sha256": "6c52b6e69a61776cc3d89e98690939f528516e050f1dde0f29f830f26fa487cd",
+ "versionName": "1.1.61",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc73/VudzyClicker-1.1.61-vc73-signed.apk",
+ "md5": "25d4bc60dbe69ec37720f5cfb19abd24",
+ "patch": "VudzyClicker-1.1.61-from-vc70.vdp",
  "patchFrom": 70,
- "patchSize": 97798,
- "patchSha256": "2023b49ab4d0242936c8919eeb7e1132177dbab4d8cb49a65b18cb0066ec538e",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc71/VudzyClicker-1.1.59-from-vc70.vdp",
+ "patchSize": 101642,
+ "patchSha256": "4b265f0555f34b5ffb426e5299464a55cf3dde07392b3ada6255aacf4044dd31",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc73/VudzyClicker-1.1.61-from-vc70.vdp",
  "patches": {
   "70": {
-   "name": "VudzyClicker-1.1.59-from-vc70.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc71/VudzyClicker-1.1.59-from-vc70.vdp",
-   "size": 97798,
-   "sha256": "2023b49ab4d0242936c8919eeb7e1132177dbab4d8cb49a65b18cb0066ec538e"
+   "name": "VudzyClicker-1.1.61-from-vc70.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc73/VudzyClicker-1.1.61-from-vc70.vdp",
+   "size": 101642,
+   "sha256": "4b265f0555f34b5ffb426e5299464a55cf3dde07392b3ada6255aacf4044dd31"
   }
  }
 }
