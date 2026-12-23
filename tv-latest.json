@@ -1,7 +1,33 @@
 {
-  "versionCode": 62,
-  "versionName": "1.0.62",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc62/vudzy-tv-1.0.62-vc62-a3aac8f2.apk",
-  "sha256": "b9962b1ae8ac23f35c9b24171d98693f64257822dfdb6f8347585293c679612c",
-  "notes": "- البحث بيرجّع الرسوم المتحركة تاني، وقاعدة «بدون كرتون» بقت على أجزاء الأفلام بس\n- الأجزاء اللي لسه ما نزلتش بقت تظهر معلّمة «قريباً» بدل ما تتشال\n- «وقفت عند» بقى قايمة بكل الأماكن اللي وقفت عندها، والأحدث الأول\n- نسخة احتياطية واستعادة لملف واحد (القوايم والعلامات والأماكن والإعدادات)\n- «شارك التطبيق» بيبعت ملف الـAPK نفسه\n- ملاحظات الإصدار بتظهر في نافذة، وشارة ذهبية على زرار الإعدادات لحد ما تحدّث\n- شاشة «قريب» للحلقات الجاية ٣٠ يوم، وتنبيه لما حلقة جديدة تنزل\n- نسبة تقدم المسلسل «٤ من ١٢ حلقة»\n- بحث بالممثل أو المخرج\n- استيراد وتصدير Trakt كملف\n- التحميل والتحديث بيكمّلوا من مكانهم لو النت قطع"
+  "versionCode": 73,
+  "versionName": "1.0.73",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc73/vudzy-tv-1.0.73-vc73-db990bfe.apk",
+  "sha256": "2ddd734894136816030aca8b33e9c0c737fb7bde964f04a00e7c3aa514f83eee",
+  "notes": [
+    "فين أتفرج عليه اتشال خلاص من التطبيق",
+    "مفاتيح التحميل بقت جوه إعدادات المصدر",
+    "سرعة البحث والحفظ اتحسنت",
+    "الأزرار بقت أوضح"
+  ],
+  "app": "tv",
+  "vc": 73,
+  "name": "Vudzy TV 1.0.73",
+  "tag": "tv-vc73",
+  "size": 384850,
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc73/vudzy-tv-1.0.73-vc73-db990bfe.apk",
+  "md5": "1de0409ab424553f24609a1e46578a3c",
+  "patch": "VudzyTV-1.0.73-from-vc68.vdp",
+  "patchFrom": 68,
+  "patchSize": 153784,
+  "patchSha256": "edd814789b778b6fe8ec15d49e328715581691a940fce4edcf7f745e2d350ee0",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc73/VudzyTV-1.0.73-from-vc68.vdp",
+  "patches": {
+    "68": {
+      "name": "VudzyTV-1.0.73-from-vc68.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc73/VudzyTV-1.0.73-from-vc68.vdp",
+      "size": 153784,
+      "sha256": "edd814789b778b6fe8ec15d49e328715581691a940fce4edcf7f745e2d350ee0"
+    }
+  },
+  "apkFile": "vudzy-tv-1.0.73-vc73-db990bfe.apk"
 }
