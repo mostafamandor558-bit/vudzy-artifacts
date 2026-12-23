@@ -1,0 +1,25 @@
+{
+ "app": "tv",
+ "vc": 69,
+ "name": "Vudzy TV 1.0.69",
+ "tag": "tv-vc69",
+ "apk": "vudzy-tv-1.0.69-vc69-final3-187eef61.apk",
+ "size": 376658,
+ "sha256": "57432ca7296e0776ca432caab100d0c724a5ac2f210d952b1b2ba87802b30eee",
+ "versionName": "1.0.69",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc69/vudzy-tv-1.0.69-vc69-final3-187eef61.apk",
+ "md5": "96965863deb441be6d3a9d4da93646b3",
+ "patch": "vudzy-tv-1.0.69-from-vc68.vdp",
+ "patchFrom": 68,
+ "patchSize": 143057,
+ "patchSha256": "3c7b7a47f346e98bb31ae0f873262f4d075e38def358092a99b50137dc854511",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc69/vudzy-tv-1.0.69-from-vc68.vdp",
+ "patches": {
+  "68": {
+   "name": "vudzy-tv-1.0.69-from-vc68.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc69/vudzy-tv-1.0.69-from-vc68.vdp",
+   "size": 143057,
+   "sha256": "3c7b7a47f346e98bb31ae0f873262f4d075e38def358092a99b50137dc854511"
+  }
+ }
+}
