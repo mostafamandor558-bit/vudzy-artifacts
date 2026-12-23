@@ -1,31 +1,37 @@
 {
  "app": "boost",
- "vc": 117,
- "name": "Vudzy Boost 2.7.5",
- "tag": "boost-vc117",
- "apk": "VudzyBoost-2.7.5-vc117-signed.apk",
+ "vc": 118,
+ "name": "Vudzy Boost 2.7.6",
+ "tag": "boost-vc118",
+ "apk": "VudzyBoost-2.7.6-vc118-signed.apk",
  "size": 1748216,
- "sha256": "603a8e924c684e96f218362f2eab0ef8038d5160d3a469b247fe0fa12a0b420e",
- "versionName": "2.7.5",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc117/VudzyBoost-2.7.5-vc117-signed.apk",
- "md5": "ec8a5b304f552ecce7fdbcbfce4b388b",
- "patch": "VudzyBoost-2.7.5-from-vc115.vdp",
- "patchFrom": 115,
- "patchSize": 1173489,
- "patchSha256": "79dced67621a45b4eba2d05f55c0fcfbafa24603110c5f6cc937204fa402a75c",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc117/VudzyBoost-2.7.5-from-vc115.vdp",
+ "sha256": "0905116efccb3c178f6ccf56c50750fd32d57da3b96587c0d00027f715463d1d",
+ "versionName": "2.7.6",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc118/VudzyBoost-2.7.6-vc118-signed.apk",
+ "md5": "62b136ae34d30cad42206b194727b8c3",
+ "patch": "VudzyBoost-2.7.6-from-vc117.vdp",
+ "patchFrom": 117,
+ "patchSize": 1180720,
+ "patchSha256": "8065475d825fbc6e258984066cf8702e5103929d8266e66574849fa4d3150763",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc118/VudzyBoost-2.7.6-from-vc117.vdp",
  "patches": {
   "103": {
-   "name": "VudzyBoost-2.7.5-from-vc103.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc117/VudzyBoost-2.7.5-from-vc103.vdp",
-   "size": 1179493,
-   "sha256": "16d7c9bf6b872ac60e64f3ef5733f873660035e8f79394c62cf9904c50e098c4"
+   "name": "VudzyBoost-2.7.6-from-vc103.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc118/VudzyBoost-2.7.6-from-vc103.vdp",
+   "size": 1180680,
+   "sha256": "469519bc94eb8719e99802ea6327bfc3ed020d947c27335e43b0db3ddbd44e95"
   },
   "115": {
-   "name": "VudzyBoost-2.7.5-from-vc115.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc117/VudzyBoost-2.7.5-from-vc115.vdp",
-   "size": 1173489,
-   "sha256": "79dced67621a45b4eba2d05f55c0fcfbafa24603110c5f6cc937204fa402a75c"
+   "name": "VudzyBoost-2.7.6-from-vc115.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc118/VudzyBoost-2.7.6-from-vc115.vdp",
+   "size": 1180737,
+   "sha256": "fdf5cc8f85466c499fbdca6e191835012f8dc31afa8d707148825f8be5f7cbaa"
+  },
+  "117": {
+   "name": "VudzyBoost-2.7.6-from-vc117.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc118/VudzyBoost-2.7.6-from-vc117.vdp",
+   "size": 1180720,
+   "sha256": "8065475d825fbc6e258984066cf8702e5103929d8266e66574849fa4d3150763"
   }
  },
  "notes": [
@@ -34,6 +40,6 @@
   "الشريط بيقولك لما الشبكة تبقى بتقطع: ده مش اللعبة",
   "المكالمات بتوصل أثناء الماتش والرسايل بتسكت",
   "إيقاف التطبيقات بقى أسرع",
-  "عربي وإنجليزي بمفتاح واحد"
+  "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى"
  ]
 }
