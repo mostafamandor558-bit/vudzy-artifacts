@@ -1,39 +1,37 @@
 {
  "app": "player",
- "vc": 271,
- "name": "Vudzy Player 1.27.10",
- "tag": "player-vc271",
- "apk": "VudzyPlayer-1.27.10-vc271-signed.apk",
- "size": 20114173,
- "sha256": "7dc0650d0bc3091b4a49c782a536ad2965fe4587dbf95588ad2480c8b64b0cc4",
- "versionName": "1.27.10",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc271/VudzyPlayer-1.27.10-vc271-signed.apk",
- "md5": "43597b5edc4f60c2c4b0f6da77c0c041",
- "patch": "VudzyPlayer-1.27.10-from-vc270.vdp",
- "patchFrom": 270,
- "patchSize": 5853287,
- "patchSha256": "a2f594f05d710f7e6a35f724620b9c52833a17c5674ce6d7a6bab1684b6ecc4b",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc271/VudzyPlayer-1.27.10-from-vc270.vdp",
+ "vc": 277,
+ "name": "Vudzy Player 1.27.16",
+ "tag": "player-vc277",
+ "apk": "VudzyPlayer-1.27.16-vc277-signed.apk",
+ "size": 20122757,
+ "sha256": "41cacbc4f4dcb1a83c0aba5db94ace64ab5c0d4a7df0f0561a79a3bd63d55924",
+ "versionName": "1.27.16",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc277/VudzyPlayer-1.27.16-vc277-signed.apk",
+ "md5": "70e6e16cf37cb2aa1ff5c6958702d0a8",
+ "patch": "VudzyPlayer-1.27.16-from-vc271.vdp",
+ "patchFrom": 271,
+ "patchSize": 3415899,
+ "patchSha256": "e73985f77e84cc489066ec1d34ca648ae99bfe659f4b3100104e23e4ed7c689d",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc277/VudzyPlayer-1.27.16-from-vc271.vdp",
  "patches": {
   "269": {
-   "name": "VudzyPlayer-1.27.10-from-vc269.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc271/VudzyPlayer-1.27.10-from-vc269.vdp",
-   "size": 5809401,
-   "sha256": "66dc0707e689779ad7c0ce4b48578a043afb0a3731f4ef19d04463edfd2fb9ec"
+   "name": "VudzyPlayer-1.27.16-from-vc269.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc277/VudzyPlayer-1.27.16-from-vc269.vdp",
+   "size": 3418140,
+   "sha256": "ce6880c7c13531804052e575d4776d2ee5712a8816fc5cf8a6880619382d5d76"
   },
   "270": {
-   "name": "VudzyPlayer-1.27.10-from-vc270.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc271/VudzyPlayer-1.27.10-from-vc270.vdp",
-   "size": 5853287,
-   "sha256": "a2f594f05d710f7e6a35f724620b9c52833a17c5674ce6d7a6bab1684b6ecc4b"
+   "name": "VudzyPlayer-1.27.16-from-vc270.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc277/VudzyPlayer-1.27.16-from-vc270.vdp",
+   "size": 3417921,
+   "sha256": "f1a28e037fd9ceb3fc343d2a7d60ca0f8226a7a6af96c412fb4d44290592172a"
+  },
+  "271": {
+   "name": "VudzyPlayer-1.27.16-from-vc271.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc277/VudzyPlayer-1.27.16-from-vc271.vdp",
+   "size": 3415899,
+   "sha256": "e73985f77e84cc489066ec1d34ca648ae99bfe659f4b3100104e23e4ed7c689d"
   }
- },
- "notes": [
-  "شريط الأدوات بقى يبدأ مقفول بستة أزرار وسهم، ويفتح ويقفل ويفتكر اختياره",
-  "لما تفتحه بتظهر أسماء الأدوات والشريط بيتسحب من غير ما يصغر الأزرار",
-  "الصف السفلي اتظبط حسب صور MX وشلت كتابة A-B منه ونقلت وظيفتها للشريط",
-  "الزرّين في اليمين للملاءمة والتدوير لأن البلاير بيفتح ملء الشاشة أصلًا",
-  "مافيش Shuffle في تشغيل ملف واحد من غير قايمة تشغيل",
-  "باقي التطبيق زي ما هو"
- ]
+ }
 }
