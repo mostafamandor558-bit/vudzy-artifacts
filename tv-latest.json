@@ -17,24 +17,5 @@
   "size": 425667,
   "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-vc86.apk",
   "md5": "4d3ebb7ec6dceb256b1c4247503e9c31",
-  "apkFile": "VudzyTV-1.0.86-vc86.apk",
-  "patch": "VudzyTV-1.0.86-from-vc85.vdp",
-  "patchFrom": 85,
-  "patchSize": 405216,
-  "patchSha256": "e3280c2295fb3bd53556330b6ab5db1346beddd7a4bda22207810cf6e550b677",
-  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-from-vc85.vdp",
-  "patches": {
-    "85": {
-      "name": "VudzyTV-1.0.86-from-vc85.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-from-vc85.vdp",
-      "size": 405216,
-      "sha256": "e3280c2295fb3bd53556330b6ab5db1346beddd7a4bda22207810cf6e550b677"
-    },
-    "84": {
-      "name": "VudzyTV-1.0.86-from-vc84.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-from-vc84.vdp",
-      "size": 405216,
-      "sha256": "e3280c2295fb3bd53556330b6ab5db1346beddd7a4bda22207810cf6e550b677"
-    }
-  }
+  "apkFile": "VudzyTV-1.0.86-vc86.apk"
 }
