@@ -1,22 +1,22 @@
 {
   "app": "boost",
-  "vc": 118,
-  "name": "Vudzy Boost 2.7.6",
-  "tag": "boost-vc118",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc118/VudzyBoost-2.7.6-vc118-signed.apk",
-  "size": 1748216,
-  "sha256": "0905116efccb3c178f6ccf56c50750fd32d57da3b96587c0d00027f715463d1d",
-  "versionName": "2.7.6",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc118/VudzyBoost-2.7.6-vc118-signed.apk",
-  "md5": "62b136ae34d30cad42206b194727b8c3",
+  "vc": 119,
+  "name": "Vudzy Boost 2.7.7",
+  "tag": "boost-vc119",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc119/VudzyBoost-2.7.7-vc119-signed.apk",
+  "size": 1752312,
+  "sha256": "e86f2f164a5a52d50fd1cbd7dce088afe9c95fa1b100644421c037705fb71c55",
+  "versionName": "2.7.7",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc119/VudzyBoost-2.7.7-vc119-signed.apk",
+  "md5": "b8b0b43ef2c16e8400dee33aaf65a187",
   "notes": [
-    "الجديد في التحديث بقى جوه التطبيق: بتشوف التغييرات قبل ما تدوس تحديث",
-    "بروفايل لكل لعبة: الشيلد والتطبيقات المسموحة بيتحفظوا",
-    "الشريط بيقولك لما الشبكة تبقى بتقطع: ده مش اللعبة",
-    "المكالمات بتوصل أثناء الماتش والرسايل بتسكت",
-    "إيقاف التطبيقات بقى أسرع",
-    "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى"
+    "الشيك على التحديث بقى بيقرأ الملف نفسه كل مرة، مش نسخة محفوظة",
+    "التطبيق بقى بيشيك على التحديث في الخلفية ويجيبلك إشعار حتى وهو مقفول",
+    "الكاش اللي كان مخلي التحديث مايوصلش اتشال",
+    "بينج أقل في الألعاب على بيانات الموبايل",
+    "شاشة أنضف وقوايم أسرع",
+    "إصلاحات صغيرة من الجولة اليومية"
   ],
-  "versionCode": 118,
-  "apkFile": "VudzyBoost-2.7.6-vc118-signed.apk"
+  "versionCode": 119,
+  "apkFile": "VudzyBoost-2.7.7-vc119-signed.apk"
 }
