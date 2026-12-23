@@ -1,21 +1,21 @@
 {
-  "versionCode": 86,
-  "versionName": "1.0.86",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-vc86.apk",
-  "sha256": "335aca516408d2632440d7bef8050e45fb3f476e7aca495981ee5b4ce639881d",
+  "versionCode": 87,
+  "versionName": "1.0.87",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc87/vudzy-tv-1.0.87-vc87-63c73ca5.apk",
+  "sha256": "c831a8047fa1933ac945f5a1f1b46a16d1b012da29a35871bdec285eec7d6ce5",
   "notes": [
-    "الإشعارات بقت بتوصل والتطبيق مقفول: التطبيق بيطلب منك تستثنيه من توفير الطاقة مرة واحدة",
-    "في الإعدادات سطر بيقولك التحديث في الخلفية مسموح ولا لأ",
-    "القوايم بقت فيها اللي علّمت عليه بس، وكل حاجة في قايمة واحدة",
-    "لو علّمت على جزء، الحاجة بتنتقل لقايمة شوفتهم",
-    "باقي الشاشات زي ما هي"
+    "مراجعة التحديثات بقت تتسجل كل ٣٠ دقيقة حتى والتطبيق في الخلفية",
+    "بعد إعادة تشغيل الموبايل، التنبيه بيرجع يشتغل تلقائي",
+    "سطر الإعدادات بيعرض حالة التنبيه الفعلية",
+    "التنبيه بيوقظ الجهاز علشان يراجع التحديثات",
+    "باقي التطبيق زي ما هو"
   ],
   "app": "tv",
-  "vc": 86,
-  "name": "Vudzy TV 1.0.86",
-  "tag": "tv-vc86",
+  "vc": 87,
+  "name": "Vudzy TV 1.0.87",
+  "tag": "tv-vc87",
   "size": 425667,
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc86/VudzyTV-1.0.86-vc86.apk",
-  "md5": "4d3ebb7ec6dceb256b1c4247503e9c31",
-  "apkFile": "VudzyTV-1.0.86-vc86.apk"
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc87/vudzy-tv-1.0.87-vc87-63c73ca5.apk",
+  "md5": "9246604097ab4cba9c935d4d20c56477",
+  "apkFile": "vudzy-tv-1.0.87-vc87-63c73ca5.apk"
 }
