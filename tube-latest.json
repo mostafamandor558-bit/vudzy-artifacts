@@ -1,0 +1,35 @@
+{
+  "app": "tube",
+  "vc": 118,
+  "name": "Vudzy Tube 5.12.19",
+  "tag": "tube-vc118",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc118/VudzyTube-5.12.19-vc118-signed.apk",
+  "size": 59475016,
+  "sha256": "f19030763b3fe150f9794a7fd5227471a82d18728c45e6f11afc3c67d3a74c6e",
+  "versionName": "5.12.19",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc118/VudzyTube-5.12.19-vc118-signed.apk",
+  "md5": "f8b3c82d4448dcce3230ad732383f6ac",
+  "patch": "VudzyTube-5.12.19-from-vc110.vdp",
+  "patchFrom": 110,
+  "patchSize": 6942349,
+  "patchSha256": "fe9d067f11ddae638a859a31bd6d8144182d6b86adb4465157f78cb3e6e5f594",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc118/VudzyTube-5.12.19-from-vc110.vdp",
+  "patches": {
+    "110": {
+      "name": "VudzyTube-5.12.19-from-vc110.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc118/VudzyTube-5.12.19-from-vc110.vdp",
+      "size": 6942349,
+      "sha256": "fe9d067f11ddae638a859a31bd6d8144182d6b86adb4465157f78cb3e6e5f594"
+    }
+  },
+  "notes": [
+    "الجديد في التحديث جوه شاشة التحديث، سطر لكل تغيير",
+    "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى",
+    "اللغة عربي وإنجليزي بمفتاح واحد، والاتجاه بيتقلب مع اللغة",
+    "بحث واحد بيبحث في كل المواقع، مش يوتيوب بس",
+    "قائمة المواقع بقت بتتحدث من غير تحديث التطبيق",
+    "أي نص حد يبعته للتطبيق بيتحول لبحث لو مش لينك"
+  ],
+  "versionCode": 118,
+  "apkFile": "VudzyTube-5.12.19-vc118-signed.apk"
+}
