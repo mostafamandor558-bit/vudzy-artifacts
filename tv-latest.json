@@ -1,21 +1,21 @@
 {
-  "versionCode": 84,
-  "versionName": "1.0.84",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc84/VudzyTV-1.0.84-vc84.apk",
-  "sha256": "328acc9c39af399281d0c7cc104473450197bfd94ed1bc81c8b98215e1272488",
+  "versionCode": 85,
+  "versionName": "1.0.85",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc85/VudzyTV-1.0.85-vc85.apk",
+  "sha256": "18244ea46e3bc63b30fcdf0fc82f059247b2da9364617334fdc73c3b6e733400",
   "notes": [
-    "إشعار التحديث بقى شغال فعلاً: التطبيق بيطلب الإذن مرة واحدة وبيجيبلك الإشعار حتى وهو مقفول",
+    "إشعار التحديث بقى شغال فعلاً: التطبيق بيطلب الإذن مرة واحدة، ومش بيسجّل إنه بلّغك غير لما الإشعار يظهر فعلاً",
     "الإعدادات بتقولك الإشعارات مفتوحة ولا مقفولة",
     "لو الإذن كان مقفول التطبيق بيسأل تاني بدل ما يفضل ساكت",
     "كل المصادر شغالة زي 1.0.83",
     "باقي الشاشات زي ما هي"
   ],
   "app": "tv",
-  "vc": 84,
-  "name": "Vudzy TV 1.0.84",
-  "tag": "tv-vc84",
+  "vc": 85,
+  "name": "Vudzy TV 1.0.85",
+  "tag": "tv-vc85",
   "size": 421571,
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc84/VudzyTV-1.0.84-vc84.apk",
-  "md5": "f087e57536a974cd4d6f44de77002e20",
-  "apkFile": "VudzyTV-1.0.84-vc84.apk"
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc85/VudzyTV-1.0.85-vc85.apk",
+  "md5": "a86252bb33ae424b51180a400f6334d6",
+  "apkFile": "VudzyTV-1.0.85-vc85.apk"
 }
