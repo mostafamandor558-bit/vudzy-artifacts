@@ -1,22 +1,21 @@
 {
-  "versionCode": 83,
-  "versionName": "1.0.83",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc83/VudzyTV-1.0.83-vc83.apk",
-  "sha256": "7d89347e6057ce1ddec3e59d7f1173e04a5d7f9df8d244f12cd1873bcaa67e79",
+  "versionCode": 84,
+  "versionName": "1.0.84",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc84/VudzyTV-1.0.84-vc84.apk",
+  "sha256": "328acc9c39af399281d0c7cc104473450197bfd94ed1bc81c8b98215e1272488",
   "notes": [
-    "كل المصادر بقت شغالة جوه التطبيق من غير ما تدخل أي مفتاح",
-    "OMDb وTrakt وfanart وSimkl وTMDB وTVmaze وWikidata كلهم مفتوحين",
-    "البحث الذكي بقى شغال كمان",
-    "إشعار التحديث بقى بييجي بلغة التطبيق",
-    "الرئيسية بصورة الفيلم وتحتها عنوانه",
-    "إصلاحات من الجولة"
+    "إشعار التحديث بقى شغال فعلاً: التطبيق بيطلب الإذن مرة واحدة وبيجيبلك الإشعار حتى وهو مقفول",
+    "الإعدادات بتقولك الإشعارات مفتوحة ولا مقفولة",
+    "لو الإذن كان مقفول التطبيق بيسأل تاني بدل ما يفضل ساكت",
+    "كل المصادر شغالة زي 1.0.83",
+    "باقي الشاشات زي ما هي"
   ],
   "app": "tv",
-  "vc": 83,
-  "name": "Vudzy TV 1.0.83",
-  "tag": "tv-vc83",
+  "vc": 84,
+  "name": "Vudzy TV 1.0.84",
+  "tag": "tv-vc84",
   "size": 421571,
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc83/VudzyTV-1.0.83-vc83.apk",
-  "md5": "4b64edea3aed4fe36c204abc0b07b9b4",
-  "apkFile": "VudzyTV-1.0.83-vc83.apk"
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tv-vc84/VudzyTV-1.0.84-vc84.apk",
+  "md5": "f087e57536a974cd4d6f44de77002e20",
+  "apkFile": "VudzyTV-1.0.84-vc84.apk"
 }
