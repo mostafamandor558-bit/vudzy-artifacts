@@ -1,25 +1,31 @@
 {
  "app": "scores",
- "vc": 78,
- "name": "Vudzy Scores 1.7.54",
- "tag": "scores-vc78",
- "apk": "VudzyScores-1.7.54-vc78-signed-latest.apk",
- "size": 1728053,
- "sha256": "556e7df71736f4c19413f9d2c7275e89d1cf97e3ba915b81f7a0a4b9ae30477c",
- "versionName": "1.7.54",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc78/VudzyScores-1.7.54-vc78-signed-latest.apk",
- "md5": "9b00d0f21e3529d3d6f16a6636a25ca7",
- "patch": "VudzyScores-1.7.54-from-vc76.vdp",
- "patchFrom": 76,
- "patchSize": 1166242,
- "patchSha256": "50896ea0283dce9dc6ef4c69ef377ba456d07173192ca38834d44fb64fe116ec",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc78/VudzyScores-1.7.54-from-vc76.vdp",
+ "vc": 79,
+ "name": "Vudzy Scores 1.7.55",
+ "tag": "scores-vc79",
+ "apk": "VudzyScores-1.7.55-vc79-signed.apk",
+ "size": 1732149,
+ "sha256": "86a973c06b01671cc5607522a4372511cc39de2b0c146c7a2b6f5752ec815895",
+ "versionName": "1.7.55",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-vc79-signed.apk",
+ "md5": "d3c6eb2f2a4bcd24ee6f35e087c6903a",
+ "patch": "VudzyScores-1.7.55-from-vc78.vdp",
+ "patchFrom": 78,
+ "patchSize": 1152612,
+ "patchSha256": "a59dacc515f318b6c4c287b957f77b9a516aedb3efb9d14b84d117323d7eeede",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-from-vc78.vdp",
  "patches": {
   "76": {
-   "name": "VudzyScores-1.7.54-from-vc76.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc78/VudzyScores-1.7.54-from-vc76.vdp",
-   "size": 1166242,
-   "sha256": "50896ea0283dce9dc6ef4c69ef377ba456d07173192ca38834d44fb64fe116ec"
+   "name": "VudzyScores-1.7.55-from-vc76.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-from-vc76.vdp",
+   "size": 1170545,
+   "sha256": "c5e5d6d7507734706b29bcfd5f55a66e6fbf31d4a015efe92b990b3ae40b900e"
+  },
+  "78": {
+   "name": "VudzyScores-1.7.55-from-vc78.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc79/VudzyScores-1.7.55-from-vc78.vdp",
+   "size": 1152612,
+   "sha256": "a59dacc515f318b6c4c287b957f77b9a516aedb3efb9d14b84d117323d7eeede"
   }
  }
 }
