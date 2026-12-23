@@ -9,37 +9,6 @@
  "versionName": "1.7.57",
  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc81/Scores-1.7.57-vc81-signed.apk",
  "md5": "a3b9b6b525ad330163732cef3eb78905",
- "patch": "Scores-1.7.57-from-vc80.vdp",
- "patchFrom": 80,
- "patchSize": 1153869,
- "patchSha256": "85a7ef9285418924cf52450b502ee108dac9739745abeb678bee49ddc4ee0d8a",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc81/Scores-1.7.57-from-vc80.vdp",
- "patches": {
-  "76": {
-   "name": "Scores-1.7.57-from-vc76.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc81/Scores-1.7.57-from-vc76.vdp",
-   "size": 1169205,
-   "sha256": "9004045539b217c0797ceffd694988bb4dd5844e39b32f7c357ecdc4ef4d21f7"
-  },
-  "78": {
-   "name": "Scores-1.7.57-from-vc78.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc81/Scores-1.7.57-from-vc78.vdp",
-   "size": 1153267,
-   "sha256": "1cd6048ed0ae6f3809ea3ddfef38d78ce961a0661363a8035bca70a2ac0e7fd3"
-  },
-  "79": {
-   "name": "Scores-1.7.57-from-vc79.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc81/Scores-1.7.57-from-vc79.vdp",
-   "size": 1153868,
-   "sha256": "79d19349578a8ea61efc05a8f91a88b08ad7119d10e1d1bb5289e45fbe2205d0"
-  },
-  "80": {
-   "name": "Scores-1.7.57-from-vc80.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc81/Scores-1.7.57-from-vc80.vdp",
-   "size": 1153869,
-   "sha256": "85a7ef9285418924cf52450b502ee108dac9739745abeb678bee49ddc4ee0d8a"
-  }
- },
  "notes": [
   "شاشة تحديث واحدة: كارت جوه الإعدادات، وزرار تحديث بيفتح شيت تحميل بشريط تقدم وسرعة وإلغاء",
   "الجديد في التحديث ظاهر جوه التطبيق، سطر لكل تغيير، من غير أقواس ولا رموز",
