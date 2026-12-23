@@ -1,49 +1,63 @@
 {
  "app": "player",
- "vc": 263,
- "name": "Vudzy Player 1.27.2",
- "tag": "player-vc263",
- "apk": "Player-1.27.2-vc263-signed.apk",
+ "vc": 265,
+ "name": "Vudzy Player 1.27.4",
+ "tag": "player-vc265",
+ "apk": "Player-1.27.4-vc265-signed.apk",
  "size": 16243186,
- "sha256": "8d0122f978aee4ad644fc37183bff5e6b999b5a7e368ff80d23d3eaf0063d056",
- "versionName": "1.27.2",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc263/Player-1.27.2-vc263-signed.apk",
- "md5": "f774a732b38b5c9c32639878c3cc9a87",
- "patch": "Player-1.27.2-from-vc262.vdp",
- "patchFrom": 262,
- "patchSize": 3297200,
- "patchSha256": "a92330520ad39179cad4eb10c2cdc5075923475d0772c58df2f75c1fd0b6702d",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc263/Player-1.27.2-from-vc262.vdp",
+ "sha256": "3b8dbb5f3b7e8ce3d5c97fcf45eff3fccd8cf4dd03cb3baff8a220c055a6cf3d",
+ "versionName": "1.27.4",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-signed.apk",
+ "md5": "5f77269f9f06fc321c123def5c67529d",
+ "patch": "Player-1.27.4-vc265-from-vc263.vdp",
+ "patchFrom": 263,
+ "patchSize": 5877211,
+ "patchSha256": "b0e6a1c890f0a77fab6c91a0ac293fb731f0c21f3a349f7f1d13e6cef4fa7a22",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-from-vc263.vdp",
  "patches": {
   "255": {
-   "name": "Player-1.27.2-from-vc255.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc263/Player-1.27.2-from-vc255.vdp",
-   "size": 5233715,
-   "sha256": "09cbb2e3f22c97e9f7190cef80a4ed3f843a08b085864fffcef13faaff52fbdb"
+   "name": "Player-1.27.4-vc265-from-vc255.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-from-vc255.vdp",
+   "size": 8494377,
+   "sha256": "cda9ec3dcec20b99422166c06fe38f19d268122ee66710fda9403c4706577d35"
   },
   "259": {
-   "name": "Player-1.27.2-from-vc259.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc263/Player-1.27.2-from-vc259.vdp",
-   "size": 5233715,
-   "sha256": "44c01add413255c67ea69ee5375dc1c2f1e0239905198db49a569e4a158880bd"
+   "name": "Player-1.27.4-vc265-from-vc259.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-from-vc259.vdp",
+   "size": 8494377,
+   "sha256": "fbbd5cdb97616ff9d91398c640be7419fc1551bb580c3a6e8df612889a3ed6b6"
   },
   "260": {
-   "name": "Player-1.27.2-from-vc260.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc263/Player-1.27.2-from-vc260.vdp",
-   "size": 5210807,
-   "sha256": "624506106f76c0f9d600003c52507e25e562a6d91c1e9b9517c9e97069e5e45c"
+   "name": "Player-1.27.4-vc265-from-vc260.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-from-vc260.vdp",
+   "size": 5558767,
+   "sha256": "d134bb3e3aa082c15c187331908852079c9fef4f3556a427da69a3769587e238"
   },
   "261": {
-   "name": "Player-1.27.2-from-vc261.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc263/Player-1.27.2-from-vc261.vdp",
-   "size": 3295397,
-   "sha256": "5ddb292d0128866dff4be0de6e1a3fcb35a477b9472d5a48b7481e2fb371c4a5"
+   "name": "Player-1.27.4-vc265-from-vc261.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-from-vc261.vdp",
+   "size": 4824874,
+   "sha256": "a814594badef9932ddae4574a8e081a0e960ce83194a8ba8a321edca1a78e451"
   },
   "262": {
-   "name": "Player-1.27.2-from-vc262.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc263/Player-1.27.2-from-vc262.vdp",
-   "size": 3297200,
-   "sha256": "a92330520ad39179cad4eb10c2cdc5075923475d0772c58df2f75c1fd0b6702d"
+   "name": "Player-1.27.4-vc265-from-vc262.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-from-vc262.vdp",
+   "size": 5877803,
+   "sha256": "767d0fb918805d5b8cc2e58b9fa181ca1edc96ee1818a393701e3f3dc00be5fb"
+  },
+  "263": {
+   "name": "Player-1.27.4-vc265-from-vc263.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc265/Player-1.27.4-vc265-from-vc263.vdp",
+   "size": 5877211,
+   "sha256": "b0e6a1c890f0a77fab6c91a0ac293fb731f0c21f3a349f7f1d13e6cef4fa7a22"
   }
- }
+ },
+ "notes": [
+  "الجديد في التحديث ظاهر جوه التطبيق قبل ما تحدّث، بحد أقصى 6 سطور",
+  "تحسين مستوى الصوت للأفلام الهادية: +3 / +6 / +9 / +12 dB",
+  "تأخير الصوت بخطوة 0.05 ثانية، ومحفوظ لكل مسار صوت على حدة",
+  "اللغة بقت في أول الإعدادات وفي حسابي، والعربي والإنجليزي كاملين",
+  "زرار التحديث اتشال من رأس حسابي والإعدادات، والصف بيقول تحديث متاح",
+  "الأرقام والتواريخ في الواجهة الإنجليزية بقت لاتينية"
+ ]
 }
