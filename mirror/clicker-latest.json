@@ -1,13 +1,25 @@
 {
-  "app": "clicker",
-  "vc": 70,
-  "name": "Vudzy Clicker 1.1.58",
-  "tag": "clicker-vc70",
-  "apk": "VudzyClicker-1.1.58-vc70-signed.apk",
-  "size": 222279,
-  "sha256": "199dd2b519e2f2433fd288d614fb9519d7d7616594ac03c90d97a7c3849ed7a6",
-  "versionName": "1.1.58",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc70/VudzyClicker-1.1.58-vc70-signed.apk",
-  "md5": "407170053b32594e57eb79df61bafea8",
-  "notes": "- أقل فاصل بقى ١ مللي بدل ٢٠، وتحذير بيظهر لو الفاصل أقل من ٤٠ مللي لأن ده اللي بيبطّل الموبايل\n- حد النقاط في الخطوة الواحدة بقى ١٠٠ بدل ٢٠، والرقم مكتوب في الشاشة\n- «زر الإغلاق في القائمة» بقى إعداد حقيقي بيشغّله ويقفله\n- لما التسجيل يعدّي على شاشة بنك أو باسورد بيقول كل مرة بدل ما يسكت بعد أول مرة\n- شكل الشريط: أيقونة صغيرة زي ما هي، أو شريط رفيع على حرف الشاشة، تختار من الإعدادات\n- التحميل والتحديث بيكمّلوا من مكانهم لو النت قطع"
+ "app": "clicker",
+ "vc": 71,
+ "name": "Vudzy Clicker 1.1.59",
+ "tag": "clicker-vc71",
+ "apk": "VudzyClicker-1.1.59-vc71-signed-latest.apk",
+ "size": 222279,
+ "sha256": "228e3a13dc937c35003aed556ab5a6a712a5fb8e1492429de92424719abd0030",
+ "versionName": "1.1.59",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc71/VudzyClicker-1.1.59-vc71-signed-latest.apk",
+ "md5": "bfb88e2a209d29c460fb020bead57d94",
+ "patch": "VudzyClicker-1.1.59-from-vc70.vdp",
+ "patchFrom": 70,
+ "patchSize": 97798,
+ "patchSha256": "2023b49ab4d0242936c8919eeb7e1132177dbab4d8cb49a65b18cb0066ec538e",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc71/VudzyClicker-1.1.59-from-vc70.vdp",
+ "patches": {
+  "70": {
+   "name": "VudzyClicker-1.1.59-from-vc70.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc71/VudzyClicker-1.1.59-from-vc70.vdp",
+   "size": 97798,
+   "sha256": "2023b49ab4d0242936c8919eeb7e1132177dbab4d8cb49a65b18cb0066ec538e"
+  }
+ }
 }
