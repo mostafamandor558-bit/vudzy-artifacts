@@ -1,18 +1,17 @@
 {
- "app": "clicker",
- "vc": 84,
- "name": "Vudzy Clicker 1.1.72",
- "tag": "clicker-vc84",
- "apk": "VudzyClicker-1.1.72-vc84-signed.apk",
- "size": 230471,
- "sha256": "a250fbfd1606460a67c3702c348e2868edc20123c6ae749baa1cfe68ea55be3b",
- "versionName": "1.1.72",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc84/VudzyClicker-1.1.72-vc84-signed.apk",
- "md5": "e61cf245aa5443931f81cced90843cac",
- "notes": [
-  "الإشعارات بقت بتوصل والتطبيق مقفول",
-  "في الإعدادات سطر بيقولك التحديث في الخلفية مسموح ولا لأ",
-  "الإشعار بيظهر مرة واحدة لكل نسخة",
-  "باقي التطبيق زي ما هو"
- ]
+  "app": "clicker",
+  "vc": 89,
+  "name": "Vudzy Clicker 1.1.77",
+  "tag": "clicker-vc89",
+  "apk": "VudzyClicker-1.1.77-vc89-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/clicker-vc89/VudzyClicker-1.1.77-vc89-signed.apk",
+  "size": 226375,
+  "sha256": "744de1d41e524d03932c33ca4dc2baa44108d5559220c47f4e145c93a7dd0783",
+  "versionName": "1.1.77",
+  "md5": "dcbcaf84a2dce6b5ba2d459587ce3417",
+  "notes": [
+    "التحديث بينزل أسرع وبيكمّل من مكانه لو النت قطع",
+    "الصفحات بشكل جديد: خطوط رفيعة والذهبي أهدى والأرقام أوضح",
+    "فحص التحديث بقى يقول مفيش نت لما تكون مفيش، ومش عارف لما ما يعرفش"
+  ]
 }
