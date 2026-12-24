@@ -1,19 +1,17 @@
 {
- "app": "boost",
- "vc": 120,
- "name": "Vudzy Boost 2.7.8",
- "tag": "boost-vc120",
- "apk": "VudzyBoost-2.7.8-vc120-signed.apk",
- "size": 1752312,
- "sha256": "3b82f024261af14a37d45b9e53a229a76c0f18548a212376cf411c8c8472f8ec",
- "versionName": "2.7.8",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc120/VudzyBoost-2.7.8-vc120-signed.apk",
- "md5": "81c315953180fb93eb800a1157e2293f",
- "notes": [
-  "الإشعارات بقت بتوصل والتطبيق مقفول: التطبيق بيطلب منك تستثنيه من توفير الطاقة مرة واحدة",
-  "في الإعدادات سطر بيقولك التحديث في الخلفية مسموح ولا لأ",
-  "الشيك على التحديث بقى بيقرأ الملف نفسه كل مرة، مش نسخة محفوظة",
-  "بينج أقل في الألعاب على بيانات الموبايل",
-  "باقي التطبيق زي ما هو"
- ]
+  "app": "boost",
+  "vc": 123,
+  "name": "Vudzy Boost 2.8.0",
+  "tag": "boost-vc123",
+  "apk": "VudzyBoost-vc123-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc123/VudzyBoost-vc123-signed.apk",
+  "size": 1760504,
+  "sha256": "22610579209551383cc297e5c8425b82ebdf712da829e5752713ef52999f916b",
+  "versionName": "2.8.0",
+  "md5": "d6311bff43b1d3d5c358bdcd47225d7c",
+  "notes": [
+    "الشكل بقى أسود وذهبي، وتحت شريط فيه الرئيسية والتطبيقات",
+    "الشاشة بقت تبدأ بالجواب: اللعبة بره النفق ولا لأ، والأرقام كلها ورا تفاصيل",
+    "لو التحميل وقف، التحديث بيكمّل من مكانه بدل ما يبدأ من الأول"
+  ]
 }
