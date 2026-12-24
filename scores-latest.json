@@ -1,22 +1,19 @@
 {
   "app": "scores",
-  "vc": 82,
-  "name": "Vudzy Scores 1.7.58",
-  "tag": "scores-vc82",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc82/VudzyScores-1.7.58-vc82-signed.apk",
-  "size": 1732149,
-  "sha256": "2e85e5ea2b0517daa2abdee9356ab1ea62d6f31d07047022fe410b69a2940112",
-  "versionName": "1.7.58",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc82/VudzyScores-1.7.58-vc82-signed.apk",
-  "md5": "760bda693c422ee336e1bf47c12d7056",
+  "vc": 89,
+  "versionCode": 89,
+  "name": "Vudzy Scores 1.7.65",
+  "tag": "scores-vc89",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc89/VudzyScores-vc89-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc89/VudzyScores-vc89-signed.apk",
+  "apkFile": "VudzyScores-vc89-signed.apk",
+  "size": 1740397,
+  "sha256": "dc53e13aed7f1992aafa0abbe735514261d965a2f1a58d96754a988116b848c1",
+  "versionName": "1.7.65",
+  "md5": "b4f05502d463f196b5bee12d4d476da0",
   "notes": [
-    "شاشة تحديث واحدة: كارت جوه الإعدادات، وزرار «تحديث» بيفتح شيت تحميل بشريط تقدم وسرعة وإلغاء.",
-    "«الجديد في التحديث» ظاهر جوه التطبيق، سطر لكل تغيير، من غير أقواس ولا رموز.",
-    "التطبيق بقى بيشوف التحديث الجديد على طول، من غير ما تستنى.",
-    "مباريات الدوري المصري بقت تتحول «مباشر» أول ما تبدأ، ومش بتفضل واقفة على وقت الانطلاق.",
-    "اللغة الإنجليزية: زرار في الإعدادات بيحوّل كل الشاشات.",
-    "الفلتر ما بقاش بيفضّي القائمة، وكارت التحديث ما بيغطيش أي صف."
-  ],
-  "versionCode": 82,
-  "apkFile": "VudzyScores-1.7.58-vc82-signed.apk"
+    "آخر صف في أي قايمة بقى بيتقري كامل",
+    "التحميل لو قطع بيكمّل من مكانه",
+    "رسالة فشل التحديث بقت عربي واضح"
+  ]
 }
