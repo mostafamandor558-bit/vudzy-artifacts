@@ -1,86 +1,17 @@
 {
- "app": "browser",
- "vc": 57,
- "name": "Vudzy Browser 1.0.56",
- "tag": "browser-vc57",
- "apk": "VudzyBrowser-1.0.56-vc57-signed.apk",
- "size": 77010839,
- "sha256": "d5f4cbbb1ef319b8c22b967cfc9b53d3ed085bec325f94126594cd8b2e015384",
- "versionName": "1.0.56",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-vc57-signed.apk",
- "md5": "bb05863a0d77ceea23ff650b09dd01cf",
- "patch": "VudzyBrowser-1.0.56-from-vc56.vdp",
- "patchFrom": 56,
- "patchSize": 4629174,
- "patchSha256": "d9affe486b3b8566cba448f7930766cc44a5b1a44cdff563530a50c29fba00d7",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc56.vdp",
- "patches": {
-  "34": {
-   "name": "VudzyBrowser-1.0.56-from-vc34.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc34.vdp",
-   "size": 4265295,
-   "sha256": "0c72d2247a6407aa7affbb25e5df2ae6f6cbb1c9b4bce1741eb3194ea3d075e2"
-  },
-  "35": {
-   "name": "VudzyBrowser-1.0.56-from-vc35.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc35.vdp",
-   "size": 3856115,
-   "sha256": "c48573fbe7f042fb8e5adc2321ea371d6bb86b505e3ba209662086812df5aa62"
-  },
-  "36": {
-   "name": "VudzyBrowser-1.0.56-from-vc36.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc36.vdp",
-   "size": 3856115,
-   "sha256": "c48573fbe7f042fb8e5adc2321ea371d6bb86b505e3ba209662086812df5aa62"
-  },
-  "37": {
-   "name": "VudzyBrowser-1.0.56-from-vc37.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc37.vdp",
-   "size": 3856115,
-   "sha256": "c48573fbe7f042fb8e5adc2321ea371d6bb86b505e3ba209662086812df5aa62"
-  },
-  "38": {
-   "name": "VudzyBrowser-1.0.56-from-vc38.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc38.vdp",
-   "size": 3856115,
-   "sha256": "c48573fbe7f042fb8e5adc2321ea371d6bb86b505e3ba209662086812df5aa62"
-  },
-  "39": {
-   "name": "VudzyBrowser-1.0.56-from-vc39.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc39.vdp",
-   "size": 3856115,
-   "sha256": "c48573fbe7f042fb8e5adc2321ea371d6bb86b505e3ba209662086812df5aa62"
-  },
-  "43": {
-   "name": "VudzyBrowser-1.0.56-from-vc43.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc43.vdp",
-   "size": 4632793,
-   "sha256": "ab20c84eb244ffa8488e70622c9d774f7db5dcc97f9fccea7cbb4275750d62b5"
-  },
-  "46": {
-   "name": "VudzyBrowser-1.0.56-from-vc46.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc46.vdp",
-   "size": 4632793,
-   "sha256": "8b3efc9cc0c68383b27c6614bfcc1303e408a5ca44ec6d1d210598a7195a2767"
-  },
-  "51": {
-   "name": "VudzyBrowser-1.0.56-from-vc51.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc51.vdp",
-   "size": 3872827,
-   "sha256": "dd400b25342e15ce55e131181456ae6392bb8e304f3a74f43d5b13516cb51432"
-  },
-  "56": {
-   "name": "VudzyBrowser-1.0.56-from-vc56.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc57/VudzyBrowser-1.0.56-from-vc56.vdp",
-   "size": 4629174,
-   "sha256": "d9affe486b3b8566cba448f7930766cc44a5b1a44cdff563530a50c29fba00d7"
-  }
- },
- "notes": [
-  "الإشعارات بقت بتوصل والتطبيق مقفول",
-  "في الإعدادات سطر بيقولك التحديث في الخلفية مسموح ولا لأ",
-  "حظر الإعلانات زي ما هو",
-  "إصلاحات في التحميل",
-  "باقي التطبيق زي ما هو"
- ]
+  "app": "browser",
+  "vc": 59,
+  "name": "Vudzy Browser 1.0.58",
+  "tag": "browser-vc59",
+  "apk": "VudzyBrowser-1.0.58-vc59-signed.apk",
+  "size": 77045930,
+  "sha256": "09cc441b7eb3a59cac74d3c23535010fa32f904cb71ee4f505d1eb3e909229cd",
+  "versionName": "1.0.58",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc59/VudzyBrowser-1.0.58-vc59-signed.apk",
+  "md5": "__MD5__",
+  "notes": [
+    "التحميل اللي بيقطع بيكمّل من مكانه بدل ما يبدأ من الأول",
+    "تحديث التطبيق بقى بيتحقق من الملف قبل ما يثبّته",
+    "مفيش نص إنجليزي على الشاشة، ورسالة النت بقت تقول الحقيقة: مفيش نت أو مش عارف"
+  ]
 }
