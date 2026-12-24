@@ -1,21 +1,19 @@
 {
   "app": "tube",
-  "vc": 119,
-  "name": "Vudzy Tube 5.12.20",
-  "tag": "tube-vc119",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc119/VudzyTube-5.12.20-vc119-signed.apk",
-  "size": 59475016,
-  "sha256": "0aa6fafed8ea4ae42d165671cdabdcfa255ec24e0c2e687f71ba0f9dbbb6c042",
-  "versionName": "5.12.20",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc119/VudzyTube-5.12.20-vc119-signed.apk",
-  "md5": "a63d6b5fbf508d103d3e7ba7188ee8b8",
+  "vc": 121,
+  "name": "Vudzy Tube 5.12.22",
+  "tag": "tube-vc121",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc121/VudzyTube-5.12.22-vc121-arm64-signed.apk",
+  "size": 59503826,
+  "sha256": "8f3d32cc96e5ef9b713fd8ecaab978573653b7a3165fe1dbb56980f9a70670c8",
+  "versionName": "5.12.22",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc121/VudzyTube-5.12.22-vc121-arm64-signed.apk",
+  "md5": "ba4dd3f8301f2137e98ddc90a0cd9425",
   "notes": [
-    "الإشعارات بقت بتوصل والتطبيق مقفول: التطبيق بيطلب منك تستثنيه من توفير الطاقة مرة واحدة",
-    "في الإعدادات سطر بيقولك التحديث في الخلفية مسموح ولا لأ",
-    "سرعة فتح المقاطع اتحسنت",
-    "إصلاحات في التحميل",
-    "باقي التطبيق زي ما هو"
+    "الملف اللي نزّل خلص بقى بيفتح جوه التوب نفسه، مش لازم تدوّر عليه بره",
+    "شاشة الإعدادات بقى ليها طريق واضح، والأزرار اللي من غير كلام بقى ليها اسم",
+    "محرك التحميل بقى بيقول إصداره، وتعرف إذا كان فيه أحدث"
   ],
-  "versionCode": 119,
-  "apkFile": "VudzyTube-5.12.20-vc119-signed.apk"
+  "versionCode": 121,
+  "apkFile": "VudzyTube-5.12.22-vc121-arm64-signed.apk"
 }
