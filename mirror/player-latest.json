@@ -1,13 +1,26 @@
 {
  "app": "player",
- "vc": 288,
- "name": "Player 1.27.27 (vc288)",
- "tag": "player-vc288",
- "apk": "VudzyPlayer-1.27.27-vc288-arm64-signed.apk",
+ "vc": 291,
+ "name": "Player 1.27.30 (vc291)",
+ "tag": "player-vc291",
+ "apk": "Player-1.27.30-vc291-arm64.apk",
  "size": 15191033,
- "sha256": "8de117983edc90e7bf377d766d1c6796908fd58b6528d6cc2dc4e8431e6c064f",
- "versionName": "1.27.27",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc288/VudzyPlayer-1.27.27-vc288-arm64-signed.apk",
- "md5": "b95482362e52e35ad2032e203c5d1b4b",
- "notes": "المكتبة بقت بنفس شكل مكس: صف أدوات، شريط سفلي بأربع خانات، وقائمة مجلدات بالاسم وعدد الفيديوهات\nشاشة موسيقى بخمس تابات\nدراور المزيد بـ١١ أداة بترتيب مكس\nالواجهة كلها إنجليزي، بما فيها التواريخ والأحجام\nالفيديوهات اللي بتحط في المجلدات بقت تظهر من غير ما تقفل التطبيق وتفتحه\nأول فتح هيسألك عن أذون: الموسيقى، الصور والفيديو، الإشعارات، والتشغيل في الخلفية — مرة واحدة بس"
+ "sha256": "ee8a907e3800fcb031279bf14e0a028ed7c4fbd6afb7b89ec97fade788d2caae",
+ "versionName": "1.27.30",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc291/Player-1.27.30-vc291-arm64.apk",
+ "md5": "4f6bcc43f63c0d4616bbcfe253083255",
+ "patch": "Player-1.27.30-from-vc288.vdp",
+ "patchFrom": 288,
+ "patchSize": 6820996,
+ "patchSha256": "987d6a1b9f61fc7625584c628a3189736312f747f76e676eb1da8b19404368d1",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc291/Player-1.27.30-from-vc288.vdp",
+ "patches": {
+  "288": {
+   "name": "Player-1.27.30-from-vc288.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc291/Player-1.27.30-from-vc288.vdp",
+   "size": 6820996,
+   "sha256": "987d6a1b9f61fc7625584c628a3189736312f747f76e676eb1da8b19404368d1"
+  }
+ },
+ "notes": "أداة القص بقت شغالة: بتقولك قبل ما تقص إن القص بيبدأ من أقرب keyframe، وبتوريك بعد الحفظ اسم الملف وطوله وبعدين يبدأ من فين، ومعاها زرار تشغيل\nالمدة والحجم في المكتبة بقوا من الملف نفسه مش من فهرس النظام\nالأحجام بتظهر بالكيلو للملفات الصغيرة"
 }
