@@ -1,25 +1,25 @@
 {
  "app": "player",
- "vc": 292,
- "name": "Player 1.27.31 (vc292)",
- "tag": "player-vc292",
- "apk": "Player-1.27.31-vc292-arm64.apk",
- "size": 15166457,
- "sha256": "f59a9ae4bc08024f199990a619a50fcbf43f7d73c4223d483f72e27348516451",
- "versionName": "1.27.31",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc292/Player-1.27.31-vc292-arm64.apk",
- "md5": "316a6788132527ee328b0e5dabc7b16f",
- "patch": "Player-1.27.31-from-vc291.vdp",
- "patchFrom": 291,
- "patchSize": 5901509,
- "patchSha256": "8f104adf5bb6cc5f0a430cdf216816de8a1acb0380e902a4a47c5e4b1e8d6b79",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc292/Player-1.27.31-from-vc291.vdp",
+ "vc": 293,
+ "name": "Player 1.27.16 (vc293)",
+ "tag": "player-vc293",
+ "apk": "Player-1.27.16-vc293-universal.apk",
+ "size": 20263652,
+ "sha256": "49f3450350c7839f8e44e42318b4dfd750af8709d7ed345f60edcb7f8555da65",
+ "versionName": "1.27.16",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc293/Player-1.27.16-vc293-universal.apk",
+ "md5": "98c4ec4710e389001a656318a721dac8",
+ "patch": "Player-1.27.16-from-vc292.vdp",
+ "patchFrom": 292,
+ "patchSize": 11429774,
+ "patchSha256": "606f9839c011dea949265ae030c2891b6d390b088dabc151e93cc5cae36d01d9",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc293/Player-1.27.16-from-vc292.vdp",
  "patches": {
-  "291": {
-   "name": "Player-1.27.31-from-vc291.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc292/Player-1.27.31-from-vc291.vdp",
-   "size": 5901509,
-   "sha256": "8f104adf5bb6cc5f0a430cdf216816de8a1acb0380e902a4a47c5e4b1e8d6b79"
+  "292": {
+   "name": "Player-1.27.16-from-vc292.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc293/Player-1.27.16-from-vc292.vdp",
+   "size": 11429774,
+   "sha256": "606f9839c011dea949265ae030c2891b6d390b088dabc151e93cc5cae36d01d9"
   }
  }
 }
