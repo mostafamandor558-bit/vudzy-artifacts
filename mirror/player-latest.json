@@ -1,17 +1,20 @@
 {
   "app": "player",
-  "vc": 282,
-  "name": "Vudzy Player 1.27.21",
-  "tag": "player-vc282",
-  "apk": "VudzyPlayer-1.27.21-vc282-signed.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc282/VudzyPlayer-1.27.21-vc282-signed.apk",
+  "vc": 283,
+  "name": "Vudzy Player 1.27.22",
+  "tag": "player-vc283",
+  "apk": "VudzyPlayer-1.27.22-vc283-arm64-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc283/VudzyPlayer-1.27.22-vc283-arm64-signed.apk",
   "size": 15166457,
-  "sha256": "bb0f6331f2644910db5315c90a4fcde8027c6e251efef47cde1982b721a37636",
-  "versionName": "1.27.21",
-  "md5": "0595ed3aa79a3f858e589aa8724b6afa",
+  "sha256": "3ff620f2634897d8fc2cc4375e51684b5d3ed6501595b9b7e0d1f5a981c30c39",
+  "versionName": "1.27.22",
+  "md5": "ffc9a8a907050009b9931644c8bb217d",
   "notes": [
-    "شكل جديد للقوايم: من غير كروت، تلات تبويبات تحت (الفيديوهات، المجلدات، بحث)، والمزيد بقى درج بيتزحلق من الجنب",
-    "رسائل الخطأ بقت عربي واضح بدل نص إنجليزي",
-    "التحديث بيكمّل من مكانه لما النت يتقطع"
+    "الوقت والمدة مع بعض زي مكس، وزرار التبديل اتشال.",
+    "الشريط السفلي بقى المكتبة / الموسيقى / المزيد، والمجلدات جوه المكتبة.",
+    "سطر «امنح الصلاحية» بقى يظهر بس لما الصلاحية ناقصة فعلًا.",
+    "صفوف المجلدات اتصلحت في العرض العربي، والعدد بقى مرة واحدة.",
+    "مستطيل الترجمة الأبيض في المشغل اتصلح.",
+    "صف النقل زي مكس: قفل، ±١٠ ثواني، تشغيل، تكرار، PiP، والشاشة الكاملة على زرار الدوران."
   ]
 }
