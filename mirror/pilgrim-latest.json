@@ -1,26 +1,32 @@
 {
  "app": "pilgrim",
- "vc": 46,
- "name": "Al-Nour Mutamers 2.24",
- "tag": "pilgrim-vc46",
- "apk": "alnour-mutamers-v2.24-vc46-arm64.apk",
- "size": 17428581,
- "sha256": "7d0ad20f3f9d52c638506f4d63643b822f2fdbb57e22f93e2381731c4d0a1881",
- "versionName": "2.24",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc46/alnour-mutamers-v2.24-vc46-arm64.apk",
- "md5": "e0acba22d4052781d430e8411681aa13",
- "patch": "alnour-mutamers-v2.24-from-vc39.vdp",
- "patchFrom": 39,
- "patchSize": 6469460,
- "patchSha256": "4a447d1a093ccb1bf0f1f5e0f6322450bbbc8ccae22e00a2b49b8d94caf2fce4",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc46/alnour-mutamers-v2.24-from-vc39.vdp",
+ "vc": 85,
+ "name": "Al-Nour Mutamers 2.60",
+ "tag": "pilgrim-vc85",
+ "apk": "alnour-mutamers-v2.60-vc85-arm64.2.apk",
+ "size": 17476966,
+ "sha256": "fc12b421db59a91ddac11bcb267567d10200088a0d3badac4f0a796c983ba197",
+ "versionName": "2.60",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-vc85-arm64.2.apk",
+ "md5": "995eaf7d96d206787cf02bee6ca86bff",
+ "patch": "alnour-mutamers-v2.60-from-vc46.vdp",
+ "patchFrom": 46,
+ "patchSize": 4957421,
+ "patchSha256": "5fd6aee06807cb23a9a965f9565aca0eb7200f8fbaa4d4e0902028ccff36ba28",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-from-vc46.vdp",
  "patches": {
   "39": {
-   "name": "alnour-mutamers-v2.24-from-vc39.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc46/alnour-mutamers-v2.24-from-vc39.vdp",
-   "size": 6469460,
-   "sha256": "4a447d1a093ccb1bf0f1f5e0f6322450bbbc8ccae22e00a2b49b8d94caf2fce4"
+   "name": "alnour-mutamers-v2.60-from-vc39.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-from-vc39.vdp",
+   "size": 6566005,
+   "sha256": "fceff6410ed041b3212ce77ddbd629445709f6d66a7d3f6c95be9efa89dbb08f"
+  },
+  "46": {
+   "name": "alnour-mutamers-v2.60-from-vc46.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-from-vc46.vdp",
+   "size": 4957421,
+   "sha256": "5fd6aee06807cb23a9a965f9565aca0eb7200f8fbaa4d4e0902028ccff36ba28"
   }
  },
- "notes": "- قاعدة البيانات والصور بقت مشفّرة على الموبايل بمفتاح في الـKeyStore، والترحيل بيحافظ على البيانات ولو فشل بيرجع القديمة ويقول\n- حذف المعتمر بيمسح رسائله المعلّقة كمان\n- استيراد قايمة من إكسل أو CSV مع معاينة قبل الإضافة\n- فلتر: متأخرين، مستحق خلال ٣ أيام، جواز محتاج تجديد، أوراق ناقصة، عليهم متبقي\n- تنبيه يومي ٩ الصبح بالأقساط والجوازات\n- نسخة تلقائية كل ٢٤ ساعة بآخر ٣ نسخ واستعادة\n- سجل تغييرات، وقفل تلقائي بعد خمول\n- التحميل والتحديث بيكمّلوا من مكانهم\n- بعد التحديث، افتح «حالة الحماية» واضغط «افحص التشفير دلوقتي» لمراجعة حالة التشفير لكل عنصر."
+ "notes": "- تم توحيد عدّ الأوراق الموجودة بين قائمة المعتمرين ورأس ملف المعتمر، وعرض الملف الموجود فعليًا.\n- تنبيه التشفير والاسترجاع: قاعدة البيانات والصور على الجهاز مشفّرة بمفتاح في Android Keystore. النسخ الاحتياطية الآلية تحتفظ بآخر ٣ نسخ ويمكن استعادتها. بعد التحديث افتح «حالة الحماية» واضغط «افحص التشفير دلوقتي»."
 }
