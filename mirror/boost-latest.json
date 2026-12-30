@@ -1,28 +1,25 @@
 {
- "app": "boost",
- "vc": 124,
- "name": "Vudzy Boost 2.8.1",
- "tag": "boost-vc124",
- "apk": "VudzyBoost-2.8.1-vc124-signed.apk",
- "size": 1764600,
- "sha256": "89c2978705f98b6fa05166b404026ab2d189be61362087f06ea1154d0e1c6041",
- "versionName": "2.8.1",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc124/VudzyBoost-2.8.1-vc124-signed.apk",
- "md5": "113f50c21cb54a3971f9a4423023cbe4",
- "patch": "VudzyBoost-2.8.1-from-vc123.vdp",
- "patchFrom": 123,
- "patchSize": 1195382,
- "patchSha256": "3e8b9897e9c71e8f1375fa27df3da7ec027550c7d9c933456078051685663891",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc124/VudzyBoost-2.8.1-from-vc123.vdp",
- "patches": {
-  "123": {
-   "name": "VudzyBoost-2.8.1-from-vc123.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc124/VudzyBoost-2.8.1-from-vc123.vdp",
-   "size": 1195382,
-   "sha256": "3e8b9897e9c71e8f1375fa27df3da7ec027550c7d9c933456078051685663891"
+  "app": "boost",
+  "vc": 127,
+  "name": "Vudzy Boost 2.9.2",
+  "tag": "boost-vc127",
+  "apk": "VudzyBoost-2.9.2-vc127-signed.apk",
+  "size": 1768696,
+  "sha256": "2fc853397df90e98e42f7828c62cd4b42bb81cd38823bd9febfe26fbe7f01f26",
+  "versionName": "2.9.2",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc127/VudzyBoost-2.9.2-vc127-signed.apk",
+  "md5": "ce7bc2535af072cf14134df9f468f08c",
+  "patch": "VudzyBoost-2.9.2-vc127-from-vc124.vdp",
+  "patchFrom": 124,
+  "patchSize": 1195064,
+  "patchSha256": "d605bf49d761605bbe9e23dadcd8a5707bfa320b03f4a0b03d6d9bc575084eba",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc127/VudzyBoost-2.9.2-vc127-from-vc124.vdp",
+  "patches": {
+    "124": {
+      "name": "VudzyBoost-2.9.2-vc127-from-vc124.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc127/VudzyBoost-2.9.2-vc127-from-vc124.vdp",
+      "size": 1195064,
+      "sha256": "d605bf49d761605bbe9e23dadcd8a5707bfa320b03f4a0b03d6d9bc575084eba"
+    }
   }
- },
- "notes": [
-  "إصلاحات جولة الفحص + إيقاف التطبيقات من جوه التطبيق نفسه."
- ]
 }
