@@ -1,17 +1,25 @@
 {
   "app": "scores",
-  "vc": 89,
-  "name": "Vudzy Scores 1.7.65",
-  "tag": "scores-vc89",
-  "apk": "VudzyScores-vc89-signed.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc89/VudzyScores-vc89-signed.apk",
-  "size": 1740397,
-  "sha256": "dc53e13aed7f1992aafa0abbe735514261d965a2f1a58d96754a988116b848c1",
-  "versionName": "1.7.65",
-  "md5": "b4f05502d463f196b5bee12d4d476da0",
-  "notes": [
-    "آخر صف في أي قايمة بقى بيتقري كامل",
-    "التحميل لو قطع بيكمّل من مكانه",
-    "رسالة فشل التحديث بقت عربي واضح"
-  ]
+  "vc": 93,
+  "name": "Vudzy Scores 1.8.3",
+  "tag": "scores-vc93",
+  "apk": "VudzyScores-vc93-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc93/VudzyScores-vc93-signed.apk",
+  "size": 298113,
+  "sha256": "372a9458ce8e0bcbc558044db4d5c164df7affde20b401e26bd0fc697e2ac0d6",
+  "versionName": "1.8.3",
+  "md5": "468b1e8f705e1816df6ed6ddeccbad68",
+  "patch": "VudzyScores-vc93-signed-from-vc89.vdp",
+  "patchFrom": 89,
+  "patchSize": 248866,
+  "patchSha256": "33d1f31437b8893292a25a3f869b0fd6e01f1bdd90944044fc0a60c8b9ec53d5",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc93/VudzyScores-vc93-signed-from-vc89.vdp",
+  "patches": {
+    "89": {
+      "name": "VudzyScores-vc93-signed-from-vc89.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc93/VudzyScores-vc93-signed-from-vc89.vdp",
+      "size": 248866,
+      "sha256": "33d1f31437b8893292a25a3f869b0fd6e01f1bdd90944044fc0a60c8b9ec53d5"
+    }
+  }
 }
