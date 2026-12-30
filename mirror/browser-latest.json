@@ -1,17 +1,32 @@
 {
   "app": "browser",
-  "vc": 59,
-  "name": "Vudzy Browser 1.0.58",
-  "tag": "browser-vc59",
-  "apk": "VudzyBrowser-1.0.58-vc59-signed.apk",
+  "name": "Vudzy Browser 1.0.59",
+  "vc": 60,
+  "versionName": "1.0.59",
+  "tag": "browser-vc60",
+  "apk": "VudzyBrowser-1.0.59-vc60-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc60/VudzyBrowser-1.0.59-vc60-signed.apk",
   "size": 77045930,
-  "sha256": "ea467cc928797cd9f2096cbf4a61289f99ceea4d88741927155fa40239378215",
-  "versionName": "1.0.58",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc59/VudzyBrowser-1.0.58-vc59-signed.apk",
-  "md5": "4c2f2664bd087b186a6cf6bdae91ccf4",
-  "notes": [
-    "التحميل اللي بيقطع بيكمّل من مكانه بدل ما يبدأ من الأول",
-    "تحديث التطبيق بقى بيتحقق من الملف قبل ما يثبّته",
-    "مفيش نص إنجليزي على الشاشة، ورسالة النت بقت تقول الحقيقة: مفيش نت أو مش عارف"
-  ]
+  "sha256": "6a389c6acb788b40dba60aad8cb1b1d66a9dae927e78b71fe760987eec604ab0",
+  "md5": "a2370fbac94665d8a87cd007be117692",
+  "notes": "تحديث ١.٠.٥٩: التحميل بيكمّل بعد القطع بدل ما يبدأ من الصفر، ومفتاح الاستكمال بقى على بصمة الملف مش على لينك التحميل اللي بيتغيّر. سرعة التحميل بتوصل لأقصى اللي الخط بيحمله باتصالات متعددة. إشعار تحديث حقيقي بيظهر والتطبيق مقفول، مرة واحدة لكل نسخة، وبيتشال لما تحدّث، والضغط عليه بيفتح شاشة التحديث جوه التطبيق. مفيش نص إنجليزي من رسالة خطأ على الشاشة، والتطبيق بيقول «مش عارف» بدل ما يخمّن السبب. تصميم موحّد: شريط بثلاث خانات، صفوف بقواعد رفيعة، وماركر ذهبي للتحميلات.",
+  "patch": "VudzyBrowser-1.0.59-from-vc59.vdp",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc60/VudzyBrowser-1.0.59-from-vc59.vdp",
+  "patchFrom": 59,
+  "patchSize": 2783477,
+  "patchSha256": "6fb452b65242372955479ca5360d43697be812091e6ced2a3aca71c9bb69213e",
+  "patches": {
+    "59": {
+      "name": "VudzyBrowser-1.0.59-from-vc59.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc60/VudzyBrowser-1.0.59-from-vc59.vdp",
+      "size": 2783477,
+      "sha256": "6fb452b65242372955479ca5360d43697be812091e6ced2a3aca71c9bb69213e"
+    },
+    "57": {
+      "name": "VudzyBrowser-1.0.59-from-vc57.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc60/VudzyBrowser-1.0.59-from-vc57.vdp",
+      "size": 2783392,
+      "sha256": "2236cf16ffb9d93e75699f307594bc80a7655138ba6b0d658bf46f4e8513d69c"
+    }
+  }
 }
