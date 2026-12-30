@@ -3,6 +3,7 @@ name: browser-vc60-release
 # Assembles the Browser vc60 apk from the parts committed under browser-vc60/, checks the exact size and
 # sha256 the publisher gave, and only then puts it on the browser-vc60 release as one asset whose name is
 # exactly VudzyBrowser-1.0.59-vc60-signed.apk (the app builds its download link from that name).
+# If the release is still a draft, it is published, because a draft's asset has no public download link.
 on:
   workflow_dispatch:
 
@@ -37,19 +38,24 @@ jobs:
           fi
           echo "the assembled apk matches the expected size and sha256"
 
-      - name: Put it on the browser-vc60 release
+      - name: Put it on the browser-vc60 release and publish it
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           APK=/tmp/VudzyBrowser-1.0.59-vc60-signed.apk
           if gh release view browser-vc60 >/dev/null 2>&1; then
-            echo "the browser-vc60 release already exists; adding to it"
+            echo "the browser-vc60 release already exists (draft or published); using it"
           else
             gh release create browser-vc60 --title "Vudzy Browser 1.0.59 (vc60)" \
               --notes "Signed Vudzy Browser 1.0.59, versionCode 60. Package app.vd.browser."
           fi
           gh release upload browser-vc60 "$APK" --clobber
+          echo "--- publishing, so the asset has a public download link ---"
+          gh release edit browser-vc60 --draft=false
           echo "--- what the server now holds for browser-vc60 ---"
           gh api "repos/${{ github.repository }}/releases/tags/browser-vc60" \
-            --jq '.tag_name, (.assets[] | "asset: \(.name) | \(.size) bytes | digest=\(.digest // "none")")'
+            --jq '"tag: \(.tag_name)\ndraft: \(.draft)\nasset: \(.assets[].name)\nsize: \(.assets[].size)\ndigest: \(.assets[].digest // "none")"'
+          echo "--- the public download link ---"
+          gh api "repos/${{ github.repository }}/releases/tags/browser-vc60" \
+            --jq '.assets[] | .browser_download_url'
