@@ -1,19 +1,30 @@
 {
-  "app": "boost",
-  "vc": 123,
-  "versionCode": 123,
-  "name": "Vudzy Boost 2.8.0",
-  "tag": "boost-vc123",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc123/VudzyBoost-vc123-signed.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc123/VudzyBoost-vc123-signed.apk",
-  "apkFile": "VudzyBoost-vc123-signed.apk",
-  "size": 1760504,
-  "sha256": "22610579209551383cc297e5c8425b82ebdf712da829e5752713ef52999f916b",
-  "versionName": "2.8.0",
-  "md5": "d6311bff43b1d3d5c358bdcd47225d7c",
-  "notes": [
-    "الشكل بقى أسود وذهبي، وتحت شريط فيه الرئيسية والتطبيقات",
-    "الشاشة بقت تبدأ بالجواب: اللعبة بره النفق ولا لأ، والأرقام كلها ورا تفاصيل",
-    "لو التحميل وقف، التحديث بيكمّل من مكانه بدل ما يبدأ من الأول"
-  ]
+ "app": "boost",
+ "vc": 124,
+ "versionCode": 124,
+ "name": "Vudzy Boost 2.8.1",
+ "tag": "boost-vc124",
+ "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc124/VudzyBoost-2.8.1-vc124-signed.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc124/VudzyBoost-2.8.1-vc124-signed.apk",
+ "apkFile": "VudzyBoost-2.8.1-vc124-signed.apk",
+ "size": 1764600,
+ "sha256": "89c2978705f98b6fa05166b404026ab2d189be61362087f06ea1154d0e1c6041",
+ "versionName": "2.8.1",
+ "md5": "113f50c21cb54a3971f9a4423023cbe4",
+ "patch": "VudzyBoost-2.8.1-from-vc123.vdp",
+ "patchFrom": 123,
+ "patchSize": 1195382,
+ "patchSha256": "3e8b9897e9c71e8f1375fa27df3da7ec027550c7d9c933456078051685663891",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc124/VudzyBoost-2.8.1-from-vc123.vdp",
+ "patches": {
+  "123": {
+   "name": "VudzyBoost-2.8.1-from-vc123.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc124/VudzyBoost-2.8.1-from-vc123.vdp",
+   "size": 1195382,
+   "sha256": "3e8b9897e9c71e8f1375fa27df3da7ec027550c7d9c933456078051685663891"
+  }
+ },
+ "notes": [
+  "إصلاحات جولة الفحص + إيقاف التطبيقات من جوه التطبيق نفسه."
+ ]
 }
