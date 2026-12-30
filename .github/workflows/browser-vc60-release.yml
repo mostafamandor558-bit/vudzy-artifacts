@@ -1,0 +1,55 @@
+name: browser-vc60-release
+
+# Assembles the Browser vc60 apk from the parts committed under browser-vc60/, checks the exact size and
+# sha256 the publisher gave, and only then puts it on the browser-vc60 release as one asset whose name is
+# exactly VudzyBrowser-1.0.59-vc60-signed.apk (the app builds its download link from that name).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble the parts and check them
+        run: |
+          set -euo pipefail
+          ls -l browser-vc60
+          APK=/tmp/VudzyBrowser-1.0.59-vc60-signed.apk
+          cat browser-vc60/br60.part00 browser-vc60/br60.part01 browser-vc60/br60.part02 \
+              browser-vc60/br60.part03 browser-vc60/br60.part04 > "$APK"
+          size=$(stat -c %s "$APK")
+          sha=$(sha256sum "$APK" | cut -d' ' -f1)
+          echo "assembled: $size bytes"
+          echo "sha256:    $sha"
+          if [ "$size" != "77045930" ]; then
+            echo "::error::the assembled apk is $size bytes, expected 77045930"
+            exit 1
+          fi
+          if [ "$sha" != "6a389c6acb788b40dba60aad8cb1b1d66a9dae927e78b71fe760987eec604ab0" ]; then
+            echo "::error::the assembled apk has sha256 $sha, expected 6a389c6acb788b40dba60aad8cb1b1d66a9dae927e78b71fe760987eec604ab0"
+            exit 1
+          fi
+          echo "the assembled apk matches the expected size and sha256"
+
+      - name: Put it on the browser-vc60 release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          APK=/tmp/VudzyBrowser-1.0.59-vc60-signed.apk
+          if gh release view browser-vc60 >/dev/null 2>&1; then
+            echo "the browser-vc60 release already exists; adding to it"
+          else
+            gh release create browser-vc60 --title "Vudzy Browser 1.0.59 (vc60)" \
+              --notes "Signed Vudzy Browser 1.0.59, versionCode 60. Package app.vd.browser."
+          fi
+          gh release upload browser-vc60 "$APK" --clobber
+          echo "--- what the server now holds for browser-vc60 ---"
+          gh api "repos/${{ github.repository }}/releases/tags/browser-vc60" \
+            --jq '.tag_name, (.assets[] | "asset: \(.name) | \(.size) bytes | digest=\(.digest // "none")")'
