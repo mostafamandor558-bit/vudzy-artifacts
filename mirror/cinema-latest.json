@@ -1,10 +1,25 @@
 {
-  "vc": 4,
-  "versionName": "1.0.3",
-  "tag": "cinema-vc4",
-  "apk": "vudzy-cinema-1.0.3-vc4.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc4/vudzy-cinema-1.0.3-vc4.apk",
-  "size": 12720424,
-  "sha256": "b4abce0e6d6afcd7a6ac48c8611e76a7bddae8d0736e67c71067a3becd7a0f6b",
-  "md5": "83010368b70521d288ccb7c2ec0e6655"
+  "vc": 5,
+  "versionName": "1.0.4",
+  "tag": "cinema-vc5",
+  "apk": "VudzyCinema-1.0.4-vc5.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc5/VudzyCinema-1.0.4-vc5.apk",
+  "size": 12724520,
+  "sha256": "42d38a0dfa5fdc7f57e25386ecd23356bbfc128ec3a0f25757e5a15dad39d171",
+  "md5": "f0fee01bb45e3723f8827ba850417279",
+  "name": "Vudzy Cinema 1.0.4",
+  "patch": "cinema-from-vc4.vdp",
+  "patchFrom": 4,
+  "patchSize": 3086756,
+  "patchSha256": "ae255bbf2dada46aefcb2db82ddc341a34fa9f46a4dc14e518acc0375e4b44a4",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc5/cinema-from-vc4.vdp",
+  "patches": {
+    "4": {
+      "name": "cinema-from-vc4.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc5/cinema-from-vc4.vdp",
+      "size": 3086756,
+      "sha256": "ae255bbf2dada46aefcb2db82ddc341a34fa9f46a4dc14e518acc0375e4b44a4"
+    }
+  },
+  "notes": "١) سطر «تحديث التطبيق» في الإعدادات ظاهر دايمًا: «عندك آخر إصدار» / «فيه تحديث» بشارة «جديد» / «مش قادر يتحقق» بدل ما يسكت.\n٢) إشعار أول ما يلاقي تحديث، من غير ما يفتح التطبيق.\n٣) الفحص عند الفتح بيفرّق بين «مفيش تحديث» و«فشل»، والفشل بيتبلّغ في السطر بدل ما يتخزن كأنه آخر إصدار."
 }
