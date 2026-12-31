@@ -1,35 +1,33 @@
 {
   "app": "scores",
-  "vc": 95,
-  "versionCode": 95,
-  "name": "Vudzy Scores 1.8.5",
-  "tag": "scores-vc95",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc95/VudzyScores-1.8.5-vc95-signed.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc95/VudzyScores-1.8.5-vc95-signed.apk",
-  "apkFile": "VudzyScores-1.8.5-vc95-signed.apk",
+  "vc": 96,
+  "name": "Vudzy Scores 1.8.6",
+  "tag": "scores-vc96",
+  "apk": "VudzyScores-1.8.6-vc96-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc96/VudzyScores-1.8.6-vc96-signed.apk",
   "size": 302209,
-  "sha256": "66a560b9d68b133ddefbf9f8a886681ec0417f5bf5cefdc6b290a0e6b6d85d23",
-  "versionName": "1.8.5",
-  "md5": "101aa7f62822283927f5a194ce18ad61",
-  "patch": "VudzyScores-vc95-signed-from-vc94.vdp",
-  "patchFrom": 94,
-  "patchSize": 171170,
-  "patchSha256": "d145c64ab8a8de2856f33e44f7f9530b5c5ee5f86c4e755833196a35ed9e362d",
-  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc95/VudzyScores-vc95-signed-from-vc94.vdp",
+  "sha256": "ce704b321cda176c5f6b7e53c33bcf00607eea8aa23089f0af9619c3da5be523",
+  "versionName": "1.8.6",
+  "md5": "38316d5a393cb10f672cc0fa489973b4",
+  "patch": "VudzyScores-vc96-signed-from-vc95.vdp",
+  "patchFrom": 95,
+  "patchSize": 171739,
+  "patchSha256": "cf4ac1e771ab7830dd3849fafecd29702217040d80bc266999c5571b7ae804d5",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc96/VudzyScores-vc96-signed-from-vc95.vdp",
   "patches": {
-    "94": {
-      "name": "VudzyScores-vc95-signed-from-vc94.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc95/VudzyScores-vc95-signed-from-vc94.vdp",
-      "size": 171170,
-      "sha256": "d145c64ab8a8de2856f33e44f7f9530b5c5ee5f86c4e755833196a35ed9e362d"
+    "95": {
+      "name": "VudzyScores-vc96-signed-from-vc95.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc96/VudzyScores-vc96-signed-from-vc95.vdp",
+      "size": 171739,
+      "sha256": "cf4ac1e771ab7830dd3849fafecd29702217040d80bc266999c5571b7ae804d5"
     }
   },
   "notes": [
-    "فحص التحديث بيقارن المانيفست الأصلي ونسخة المرآة وبيختار الإصدار الأعلى.",
-    "الطلبات بتستخدم معاملًا لكسر الكاش، ولو فشل الطلب بالمعامل بيحاول مرة تانية من غيره."
+    "الودجت بقى بيتحدث مع كل تحقق، وكل ٣ دقايق تقريبا طول ما فيه ماتش بتتابعه شغال.",
+    "إشعار التحديث بقى أسرع: التطبيق بيتحقق من الإصدار الجديد كل نص ساعة حتى وهو مقفول."
   ],
   "notesEn": [
-    "Update checks compare the root and mirror manifests and select the higher version.",
-    "Requests use a cache-busting parameter and retry without it if the parameterized request fails."
+    "The home-screen widget refreshes on every check, and about every 3 minutes while a match you follow is live.",
+    "Update notices arrive sooner: the app checks for a new release every 30 minutes even when closed."
   ]
 }
