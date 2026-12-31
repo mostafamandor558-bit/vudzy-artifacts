@@ -24,9 +24,9 @@ on:
         required: false
         default: 'true'
       target:
-        description: 'the commit the draft release points at'
+        description: 'optional commit for the draft release; empty = the head of main at the moment the release is created'
         required: false
-        default: '6186d257c7e275031854eaa73df97b76a9309d39'
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -78,7 +78,12 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo "-- the release $TAG is already there"
           else
-            echo "-- creating $TAG as a draft on $TARGET"
+            if [ -z "${TARGET:-}" ]; then
+              TARGET=$(gh api "repos/${GITHUB_REPOSITORY}/commits/main" -q .sha)
+              echo "-- no target was given, so the draft points at the head of main: $TARGET"
+            else
+              echo "-- creating $TAG as a draft on the target that was given: $TARGET"
+            fi
             gh release create "$TAG" --draft --target "$TARGET" --title "$TAG" --notes ""
           fi
           gh release upload "$TAG" "/tmp/asset.bin#${NAME}" --clobber
