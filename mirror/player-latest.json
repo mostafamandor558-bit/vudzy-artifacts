@@ -1,37 +1,43 @@
 {
- "app": "player",
- "vc": 297,
- "name": "Player 1.27.25 (vc297)",
- "tag": "player-vc297",
- "apk": "VudzyPlayer-1.27.25-vc297-signed.apk",
- "size": 29794045,
- "sha256": "3381909083dcb876695193b744cbaf3e71e7bd1ca6ddbabef971cfa99eede9fe",
- "versionName": "1.27.25",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc297/VudzyPlayer-1.27.25-vc297-signed.apk",
- "md5": "c93f78d287ab80fffbcb0b15c724c5fe",
- "notes": [
-  "ديكودر فيديو برمجي: الأفلام اللي الجهاز كان بيرفضها (AVI وXviD وMPEG-2 وHEVC القديم) بقت تفتح، والمُفكِّك البرمجي بيشتغل بس بعد ما مُفكِّك الجهاز يفشل مرتين — أي فيلم بيفتح النهاردة مش بيتغير مساره",
-  "التحديث بقى بيكسر الكاش: الطلب بيقول للسيرفر متجيبش نسخة محفوظة، فمبقاش يستنى ساعات عشان يشوف إصدار جديد",
-  "بيقرا المانيفست من مكانين وياخد الأحدث: الأصل والـmirror، والأعلى رقم نسخة هو اللي يمشي — مش هيقول «عندك آخر نسخة» وهو مش أحدث",
-  "كل فيلم بيفتكر المُفكِّك اللي اشتغل عليه، والأرقام في الواجهة العربية بقت عربية (١٠ ثواني، ٤ أرقام، ٠.٢٥ سرعة)"
- ],
- "notesEn": [
-  "Software video decoding: files the device refused (AVI, XviD, MPEG-2, older HEVC) now play; the software decoder runs only after the platform decoder fails twice, so nothing that plays today changes path",
-  "Update checks break the CDN cache: no-cache headers and a cache-busting parameter, so a new release is seen immediately instead of hours later",
-  "Both manifests are read and the higher version wins: the root file and the mirror, so \"you are up to date\" is never said from a stale copy",
-  "Per-video decoder memory, and Arabic-Indic digits in the Arabic UI (١٠ ثواني، ٤ أرقام، ٠.٢٥)"
- ],
- "patch": "Player-1.27.25-from-vc293.vdp",
- "patchFrom": 293,
- "patchSize": 14494522,
- "patchSha256": "c9e79abb2de2beb455244e4e7c81320b2b6382c3081e04e5b9fb51077f26befb",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc297/Player-1.27.25-from-vc293.vdp",
- "patches": {
-  "293": {
-   "name": "Player-1.27.25-from-vc293.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc297/Player-1.27.25-from-vc293.vdp",
-   "size": 14494522,
-   "sha256": "c9e79abb2de2beb455244e4e7c81320b2b6382c3081e04e5b9fb51077f26befb"
+  "app": "player",
+  "vc": 297,
+  "name": "Player 1.27.25 (vc297)",
+  "tag": "player-vc297",
+  "apk": "VudzyPlayer-1.27.25-vc297-signed.apk",
+  "size": 29794045,
+  "sha256": "3381909083dcb876695193b744cbaf3e71e7bd1ca6ddbabef971cfa99eede9fe",
+  "versionName": "1.27.25",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc297/VudzyPlayer-1.27.25-vc297-signed.apk",
+  "md5": "c93f78d287ab80fffbcb0b15c724c5fe",
+  "notes": [
+    "ديكودر فيديو برمجي: الأفلام اللي الجهاز كان بيرفضها (AVI وXviD وMPEG-2 وHEVC القديم) بقت تفتح، والمُفكِّك البرمجي بيشتغل بس بعد ما مُفكِّك الجهاز يفشل مرتين — أي فيلم بيفتح النهاردة مش بيتغير مساره",
+    "التحديث بقى بيكسر الكاش: الطلب بيقول للسيرفر متجيبش نسخة محفوظة، فمبقاش يستنى ساعات عشان يشوف إصدار جديد",
+    "بيقرا المانيفست من مكانين وياخد الأحدث: الأصل والـmirror، والأعلى رقم نسخة هو اللي يمشي — مش هيقول «عندك آخر نسخة» وهو مش أحدث",
+    "كل فيلم بيفتكر المُفكِّك اللي اشتغل عليه، والأرقام في الواجهة العربية بقت عربية (١٠ ثواني، ٤ أرقام، ٠.٢٥ سرعة)"
+  ],
+  "notesEn": [
+    "Software video decoding: files the device refused (AVI, XviD, MPEG-2, older HEVC) now play; the software decoder runs only after the platform decoder fails twice, so nothing that plays today changes path",
+    "Update checks break the CDN cache: no-cache headers and a cache-busting parameter, so a new release is seen immediately instead of hours later",
+    "Both manifests are read and the higher version wins: the root file and the mirror, so \"you are up to date\" is never said from a stale copy",
+    "Per-video decoder memory, and Arabic-Indic digits in the Arabic UI (١٠ ثواني، ٤ أرقام، ٠.٢٥)"
+  ],
+  "patch": "Player-1.27.25-from-vc293.vdp",
+  "patchFrom": 293,
+  "patchSize": 14494522,
+  "patchSha256": "c9e79abb2de2beb455244e4e7c81320b2b6382c3081e04e5b9fb51077f26befb",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc297/Player-1.27.25-from-vc293.vdp",
+  "patches": {
+    "293": {
+      "name": "Player-1.27.25-from-vc293.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/player-vc297/Player-1.27.25-from-vc293.vdp",
+      "size": 14494522,
+      "sha256": "c9e79abb2de2beb455244e4e7c81320b2b6382c3081e04e5b9fb51077f26befb",
+      "abi": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "base_sha256": "49f3450350c7839f8e44e42318b4dfd750af8709d7ed345f60edcb7f8555da65",
+      "target_sha256": "3381909083dcb876695193b744cbaf3e71e7bd1ca6ddbabef971cfa99eede9fe"
+    }
   }
- }
 }
