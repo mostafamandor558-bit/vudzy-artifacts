@@ -1,25 +1,31 @@
 {
   "app": "browser",
-  "name": "Vudzy Browser 1.0.65",
-  "vc": 66,
-  "versionName": "1.0.65",
-  "tag": "browser-vc66",
-  "apk": "VudzyBrowser-1.0.65-vc66.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc66/VudzyBrowser-1.0.65-vc66.apk",
+  "name": "Vudzy Browser 1.0.66",
+  "vc": 67,
+  "versionName": "1.0.66",
+  "tag": "browser-vc67",
+  "apk": "VudzyBrowser-1.0.66-vc67.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc67/VudzyBrowser-1.0.66-vc67.apk",
   "size": 77027223,
-  "sha256": "dbf31f7feecfb4fca8b72fbe986cf19bc8a6e43cea25201c489e7be49d325847",
-  "notes": "تحديث ١.٠.٦٥: التطبيق بيقرا مانيفست التحديث من المسارين وياخد الأعلى، والتحديث ما بيرجعش لورا. طلب المانيفست بيكسر الكاش فمش هيشوف نسخة قديمة. التقاط رابط التحميل من الصفحة بضغطة، وقائمة «نزّل الكل». الألوان بقت توكنز معرّفة بدل ٧٦ لون مكتوب بالإيد. قايمة الحجب: مدمجة في التطبيق ومش بتتحدّث من الشبكة لحد ما الملف ينشر.",
-  "patch": "VudzyBrowser-1.0.65-from-vc60.vdp",
-  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc66/VudzyBrowser-1.0.65-from-vc60.vdp",
-  "patchFrom": 60,
-  "patchSize": 2749794,
-  "patchSha256": "70720153560cb54388bb884115da6a16ea23ca9472390ad2e3dac030e49f5a62",
+  "sha256": "d776706f069c85f43a3c619929cb90caa3cc6ba03e8ed012c8c10051e8d35163",
+  "notes": "تحديث ١.٠.٦٦: علامة «جديد» على صف التحديث لما يبقى فيه نسخة أحدث، والإشعار بيوصل في نفس لحظة ما الفحص يلاقيها. التطبيق بيقرا مانيفست التحديث من المسارين وياخد الأعلى، وطلب المانيفست بيكسر الكاش فمش هيشوف نسخة قديمة. سرعة التحميل بتفضل على أعلى عدد اتصالات وصله الخط. التقاط رابط التحميل من الصفحة بضغطة.",
+  "patch": "VudzyBrowser-1.0.66-from-vc66.vdp",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc67/VudzyBrowser-1.0.66-from-vc66.vdp",
+  "patchFrom": 66,
+  "patchSize": 2750294,
+  "patchSha256": "a1dac333abb280e35a8f3f96683b845617195f742dc60eb74a49093cf9683a98",
   "patches": {
+    "66": {
+      "name": "VudzyBrowser-1.0.66-from-vc66.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc67/VudzyBrowser-1.0.66-from-vc66.vdp",
+      "size": 2750294,
+      "sha256": "a1dac333abb280e35a8f3f96683b845617195f742dc60eb74a49093cf9683a98"
+    },
     "60": {
-      "name": "VudzyBrowser-1.0.65-from-vc60.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc66/VudzyBrowser-1.0.65-from-vc60.vdp",
-      "size": 2749794,
-      "sha256": "70720153560cb54388bb884115da6a16ea23ca9472390ad2e3dac030e49f5a62"
+      "name": "VudzyBrowser-1.0.66-from-vc60.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc67/VudzyBrowser-1.0.66-from-vc60.vdp",
+      "size": 2750330,
+      "sha256": "9f788e296cbd2885ed06686512564db8803c44cae53cbbc999a1bcd1698d113a"
     }
   }
 }
