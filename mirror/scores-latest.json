@@ -1,25 +1,35 @@
 {
-  "app": "scores",
-  "vc": 93,
-  "name": "Vudzy Scores 1.8.3",
-  "tag": "scores-vc93",
-  "apk": "VudzyScores-vc93-signed.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc93/VudzyScores-vc93-signed.apk",
-  "size": 298113,
-  "sha256": "372a9458ce8e0bcbc558044db4d5c164df7affde20b401e26bd0fc697e2ac0d6",
-  "versionName": "1.8.3",
-  "md5": "468b1e8f705e1816df6ed6ddeccbad68",
-  "patch": "VudzyScores-vc93-signed-from-vc89.vdp",
-  "patchFrom": 89,
-  "patchSize": 248866,
-  "patchSha256": "33d1f31437b8893292a25a3f869b0fd6e01f1bdd90944044fc0a60c8b9ec53d5",
-  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc93/VudzyScores-vc93-signed-from-vc89.vdp",
-  "patches": {
-    "89": {
-      "name": "VudzyScores-vc93-signed-from-vc89.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc93/VudzyScores-vc93-signed-from-vc89.vdp",
-      "size": 248866,
-      "sha256": "33d1f31437b8893292a25a3f869b0fd6e01f1bdd90944044fc0a60c8b9ec53d5"
-    }
+ "app": "scores",
+ "vc": 94,
+ "name": "Vudzy Scores 1.8.4",
+ "tag": "scores-vc94",
+ "apk": "VudzyScores-1.8.4-vc94-signed-fixed.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc94/VudzyScores-1.8.4-vc94-signed-fixed.apk",
+ "size": 298113,
+ "sha256": "f40d0ec49ba82a69e8f34ea6cecaea1bbd9d292d21cac0967246bd3d289658d6",
+ "versionName": "1.8.4",
+ "md5": "3858fd5aa64d6e4421dea4baa8d0e05e",
+ "patch": "VudzyScores-vc94-fixed-signed-from-vc93.vdp",
+ "patchFrom": 93,
+ "patchSize": 248361,
+ "patchSha256": "c6e49a7d20fd9684f1ca85dea37acba7eadf9cf9eb2b28a6f2321853c09242fc",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc94/VudzyScores-vc94-fixed-signed-from-vc93.vdp",
+ "patches": {
+  "93": {
+   "name": "VudzyScores-vc94-fixed-signed-from-vc93.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc94/VudzyScores-vc94-fixed-signed-from-vc93.vdp",
+   "size": 248361,
+   "sha256": "c6e49a7d20fd9684f1ca85dea37acba7eadf9cf9eb2b28a6f2321853c09242fc"
   }
+ },
+ "notes": [
+  "الماتشات المباشرة بقت بتتحدث كل ٣ ثواني فعلًا — قبل كده كانت بتتأخر دقيقة كاملة من غير ما تحس.",
+  "صفحة الماتش بتتحدّث لوحدها وهي مفتوحة — النتيجة والأحداث بتتحرك قدامك في الماتش المباشر من غير ما تخرج وتدخل تاني.",
+  "الرقم اللي على الشاشة بقى هو الحقيقي — «اللايف بيتحدث كل ٣ ث» بقى مطابق للفاصل الفعلي، مفيش رقم بيوعد بحاجة مش بتحصل."
+ ],
+ "notesEn": [
+  "Live matches now actually refresh every 3 seconds - before, they lagged a full minute without you noticing.",
+  "The match page updates by itself while it is open - score and events move in front of you during a live match, with no need to back out and come in again.",
+  "The number on screen is now the real one - \"live updates every 3s\" matches the actual interval, so nothing promises something that is not happening."
+ ]
 }
