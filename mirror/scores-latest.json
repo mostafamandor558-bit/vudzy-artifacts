@@ -1,35 +1,33 @@
 {
- "app": "scores",
- "vc": 94,
- "name": "Vudzy Scores 1.8.4",
- "tag": "scores-vc94",
- "apk": "VudzyScores-1.8.4-vc94-signed-fixed.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc94/VudzyScores-1.8.4-vc94-signed-fixed.apk",
- "size": 298113,
- "sha256": "f40d0ec49ba82a69e8f34ea6cecaea1bbd9d292d21cac0967246bd3d289658d6",
- "versionName": "1.8.4",
- "md5": "3858fd5aa64d6e4421dea4baa8d0e05e",
- "patch": "VudzyScores-vc94-fixed-signed-from-vc93.vdp",
- "patchFrom": 93,
- "patchSize": 248361,
- "patchSha256": "c6e49a7d20fd9684f1ca85dea37acba7eadf9cf9eb2b28a6f2321853c09242fc",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc94/VudzyScores-vc94-fixed-signed-from-vc93.vdp",
- "patches": {
-  "93": {
-   "name": "VudzyScores-vc94-fixed-signed-from-vc93.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc94/VudzyScores-vc94-fixed-signed-from-vc93.vdp",
-   "size": 248361,
-   "sha256": "c6e49a7d20fd9684f1ca85dea37acba7eadf9cf9eb2b28a6f2321853c09242fc"
-  }
- },
- "notes": [
-  "الماتشات المباشرة بقت بتتحدث كل ٣ ثواني فعلًا — قبل كده كانت بتتأخر دقيقة كاملة من غير ما تحس.",
-  "صفحة الماتش بتتحدّث لوحدها وهي مفتوحة — النتيجة والأحداث بتتحرك قدامك في الماتش المباشر من غير ما تخرج وتدخل تاني.",
-  "الرقم اللي على الشاشة بقى هو الحقيقي — «اللايف بيتحدث كل ٣ ث» بقى مطابق للفاصل الفعلي، مفيش رقم بيوعد بحاجة مش بتحصل."
- ],
- "notesEn": [
-  "Live matches now actually refresh every 3 seconds - before, they lagged a full minute without you noticing.",
-  "The match page updates by itself while it is open - score and events move in front of you during a live match, with no need to back out and come in again.",
-  "The number on screen is now the real one - \"live updates every 3s\" matches the actual interval, so nothing promises something that is not happening."
- ]
+  "app": "scores",
+  "vc": 95,
+  "name": "Vudzy Scores 1.8.5",
+  "tag": "scores-vc95",
+  "apk": "VudzyScores-1.8.5-vc95-signed.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc95/VudzyScores-1.8.5-vc95-signed.apk",
+  "size": 302209,
+  "sha256": "66a560b9d68b133ddefbf9f8a886681ec0417f5bf5cefdc6b290a0e6b6d85d23",
+  "versionName": "1.8.5",
+  "md5": "101aa7f62822283927f5a194ce18ad61",
+  "patch": "VudzyScores-vc95-signed-from-vc94.vdp",
+  "patchFrom": 94,
+  "patchSize": 171170,
+  "patchSha256": "d145c64ab8a8de2856f33e44f7f9530b5c5ee5f86c4e755833196a35ed9e362d",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc95/VudzyScores-vc95-signed-from-vc94.vdp",
+  "patches": {
+    "94": {
+      "name": "VudzyScores-vc95-signed-from-vc94.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc95/VudzyScores-vc95-signed-from-vc94.vdp",
+      "size": 171170,
+      "sha256": "d145c64ab8a8de2856f33e44f7f9530b5c5ee5f86c4e755833196a35ed9e362d"
+    }
+  },
+  "notes": [
+    "فحص التحديث بيقارن المانيفست الأصلي ونسخة المرآة وبيختار الإصدار الأعلى.",
+    "الطلبات بتستخدم معاملًا لكسر الكاش، ولو فشل الطلب بالمعامل بيحاول مرة تانية من غيره."
+  ],
+  "notesEn": [
+    "Update checks compare the root and mirror manifests and select the higher version.",
+    "Requests use a cache-busting parameter and retry without it if the parameterized request fails."
+  ]
 }
