@@ -19,7 +19,10 @@
       "name": "VudzyScores-vc96-signed-from-vc95.vdp",
       "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/scores-vc96/VudzyScores-vc96-signed-from-vc95.vdp",
       "size": 171739,
-      "sha256": "cf4ac1e771ab7830dd3849fafecd29702217040d80bc266999c5571b7ae804d5"
+      "sha256": "cf4ac1e771ab7830dd3849fafecd29702217040d80bc266999c5571b7ae804d5",
+      "abi": [],
+      "base_sha256": "66a560b9d68b133ddefbf9f8a886681ec0417f5bf5cefdc6b290a0e6b6d85d23",
+      "target_sha256": "ce704b321cda176c5f6b7e53c33bcf00607eea8aa23089f0af9619c3da5be523"
     }
   },
   "notes": [
