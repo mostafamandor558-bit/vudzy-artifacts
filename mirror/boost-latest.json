@@ -19,7 +19,10 @@
       "name": "VudzyBoost-2.9.2-vc127-from-vc124.vdp",
       "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/boost-vc127/VudzyBoost-2.9.2-vc127-from-vc124.vdp",
       "size": 1195064,
-      "sha256": "d605bf49d761605bbe9e23dadcd8a5707bfa320b03f4a0b03d6d9bc575084eba"
+      "sha256": "d605bf49d761605bbe9e23dadcd8a5707bfa320b03f4a0b03d6d9bc575084eba",
+      "abi": [],
+      "base_sha256": "89c2978705f98b6fa05166b404026ab2d189be61362087f06ea1154d0e1c6041",
+      "target_sha256": "2fc853397df90e98e42f7828c62cd4b42bb81cd38823bd9febfe26fbe7f01f26"
     }
   }
 }
