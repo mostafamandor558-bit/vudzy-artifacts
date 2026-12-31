@@ -19,13 +19,25 @@
       "name": "VudzyBrowser-1.0.66-from-vc66.vdp",
       "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc67/VudzyBrowser-1.0.66-from-vc66.vdp",
       "size": 2750294,
-      "sha256": "a1dac333abb280e35a8f3f96683b845617195f742dc60eb74a49093cf9683a98"
+      "sha256": "a1dac333abb280e35a8f3f96683b845617195f742dc60eb74a49093cf9683a98",
+      "abi": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "base_sha256": "dbf31f7feecfb4fca8b72fbe986cf19bc8a6e43cea25201c489e7be49d325847",
+      "target_sha256": "d776706f069c85f43a3c619929cb90caa3cc6ba03e8ed012c8c10051e8d35163"
     },
     "60": {
       "name": "VudzyBrowser-1.0.66-from-vc60.vdp",
       "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc67/VudzyBrowser-1.0.66-from-vc60.vdp",
       "size": 2750330,
-      "sha256": "9f788e296cbd2885ed06686512564db8803c44cae53cbbc999a1bcd1698d113a"
+      "sha256": "9f788e296cbd2885ed06686512564db8803c44cae53cbbc999a1bcd1698d113a",
+      "abi": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "base_sha256": "6a389c6acb788b40dba60aad8cb1b1d66a9dae927e78b71fe760987eec604ab0",
+      "target_sha256": "d776706f069c85f43a3c619929cb90caa3cc6ba03e8ed012c8c10051e8d35163"
     }
   },
   "versionCode": 67,
