@@ -1,0 +1,88 @@
+name: release-asset
+# Uploads one release asset to THIS public artifacts repo. The payload lives in the
+# private vudzy-updates repo, so it is fetched with VUDZY_RW_TOKEN (read only) and the
+# upload uses this repo's own GITHUB_TOKEN. Assets only: never publishes (draft only),
+# never writes mirror/, never edits a repo file.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'release tag, e.g. player-vc296'
+        required: true
+      asset_path:
+        description: 'one path or several space separated paths inside the private repo, e.g. "ci/t125s.part0 ci/t125s.part1 ci/t125s.part2"'
+        required: true
+      asset_name:
+        description: 'the asset name on the release, e.g. VudzyPlayer-1.27.24-vc296.apk'
+        required: true
+      expect_sha:
+        description: 'optional: the sha256 the joined file must have before anything is uploaded'
+        required: false
+        default: ''
+      draft_only:
+        description: 'always true: a missing release is created as a draft'
+        required: false
+        default: 'true'
+      target:
+        description: 'the commit the draft release points at'
+        required: false
+        default: '6186d257c7e275031854eaa73df97b76a9309d39'
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: fetch the pieces from the private repo and join them
+        env:
+          T: ${{ secrets.VUDZY_RW_TOKEN }}
+          PATHS: ${{ inputs.asset_path }}
+        run: |
+          set -euo pipefail
+          if [ -z "${T:-}" ]; then echo '::error::VUDZY_RW_TOKEN is not set in this repo'; exit 1; fi
+          i=0
+          : > /tmp/asset.bin
+          for p in $PATHS; do
+            i=$((i+1))
+            echo "-- fetching $p"
+            curl -fsSL --proto '=https' -H "Authorization: token ${T}" \
+              -H 'Accept: application/vnd.github.raw' -o "/tmp/part.$i" \
+              "https://api.github.com/repos/mostafamandor558-bit/vudzy-updates/contents/${p}?ref=main"
+            echo "   /tmp/part.$i: $(stat -c %s /tmp/part.$i) bytes"
+            cat "/tmp/part.$i" >> /tmp/asset.bin
+          done
+          echo "-- /tmp/asset.bin: $(stat -c %s /tmp/asset.bin) bytes"
+          echo "-- sha256=$(sha256sum /tmp/asset.bin | cut -d' ' -f1)"
+
+      - name: the fingerprint gate, before anything is uploaded
+        env:
+          EXPECT: ${{ inputs.expect_sha }}
+        run: |
+          set -euo pipefail
+          SHA=$(sha256sum /tmp/asset.bin | cut -d' ' -f1)
+          if [ -n "${EXPECT:-}" ] && [ "$SHA" != "$EXPECT" ]; then
+            echo "::error::the joined file is $SHA, not $EXPECT; nothing was uploaded"
+            exit 1
+          fi
+          echo "-- the fingerprint gate passed"
+
+      - name: create the draft release when it is missing, then upload the asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          NAME: ${{ inputs.asset_name }}
+          TARGET: ${{ inputs.target }}
+        run: |
+          set -euo pipefail
+          echo "-- the repo this token writes to: $GITHUB_REPOSITORY"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "-- the release $TAG is already there"
+          else
+            echo "-- creating $TAG as a draft on $TARGET"
+            gh release create "$TAG" --draft --target "$TARGET" --title "$TAG" --notes ""
+          fi
+          gh release upload "$TAG" "/tmp/asset.bin#${NAME}" --clobber
+          echo "-- the release now says:"
+          gh release view "$TAG" --json tagName,isDraft,url -q '"tag=" + .tagName + " draft=" + (.isDraft|tostring) + " " + .url'
+          echo "-- assets:"
+          gh release view "$TAG" --json assets -q '.assets[] | [.name, .size, .url] | @tsv'
