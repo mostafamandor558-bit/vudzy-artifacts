@@ -1,32 +1,26 @@
 {
  "app": "pilgrim",
- "vc": 85,
- "name": "Al-Nour Mutamers 2.60",
- "tag": "pilgrim-vc85",
- "apk": "alnour-mutamers-v2.60-vc85-arm64.2.apk",
- "size": 17476966,
- "sha256": "fc12b421db59a91ddac11bcb267567d10200088a0d3badac4f0a796c983ba197",
- "versionName": "2.60",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-vc85-arm64.2.apk",
- "md5": "995eaf7d96d206787cf02bee6ca86bff",
- "patch": "alnour-mutamers-v2.60-from-vc46.vdp",
- "patchFrom": 46,
- "patchSize": 4957421,
- "patchSha256": "5fd6aee06807cb23a9a965f9565aca0eb7200f8fbaa4d4e0902028ccff36ba28",
- "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-from-vc46.vdp",
+ "vc": 89,
+ "versionName": "2.64",
+ "name": "Al-Nour Mutamers 2.64",
+ "tag": "pilgrim-vc89",
+ "apk": "alnour-mutamers-v2.64-vc89-arm64.apk",
+ "size": 17914250,
+ "sha256": "08224e2d9cb7a556b227e06b4754aa4cee6458855e651b42b3178e6e9a1974cf",
+ "md5": "728098d905c95a8ed2a503922962b42a",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc89/alnour-mutamers-v2.64-vc89-arm64.apk",
+ "patch": "alnour-mutamers-v2.64-from-vc85.vdp",
+ "patchFrom": 85,
+ "patchSize": 4901511,
+ "patchSha256": "9d804bfb1b453dc3d878fa334322196eda92407207e478d6507e7ff02335f3ae",
+ "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc89/alnour-mutamers-v2.64-from-vc85.vdp",
  "patches": {
-  "39": {
-   "name": "alnour-mutamers-v2.60-from-vc39.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-from-vc39.vdp",
-   "size": 6566005,
-   "sha256": "fceff6410ed041b3212ce77ddbd629445709f6d66a7d3f6c95be9efa89dbb08f"
-  },
-  "46": {
-   "name": "alnour-mutamers-v2.60-from-vc46.vdp",
-   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc85/alnour-mutamers-v2.60-from-vc46.vdp",
-   "size": 4957421,
-   "sha256": "5fd6aee06807cb23a9a965f9565aca0eb7200f8fbaa4d4e0902028ccff36ba28"
+  "85": {
+   "name": "alnour-mutamers-v2.64-from-vc85.vdp",
+   "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/pilgrim-vc89/alnour-mutamers-v2.64-from-vc85.vdp",
+   "size": 4901511,
+   "sha256": "9d804bfb1b453dc3d878fa334322196eda92407207e478d6507e7ff02335f3ae"
   }
  },
- "notes": "- تم توحيد عدّ الأوراق الموجودة بين قائمة المعتمرين ورأس ملف المعتمر، وعرض الملف الموجود فعليًا.\n- تنبيه التشفير والاسترجاع: قاعدة البيانات والصور على الجهاز مشفّرة بمفتاح في Android Keystore. النسخ الاحتياطية الآلية تحتفظ بآخر ٣ نسخ ويمكن استعادتها. بعد التحديث افتح «حالة الحماية» واضغط «افحص التشفير دلوقتي»."
+ "notes": "تحديث التطبيق بيقرا المانيفست من مسارين (الجذر وmirror) وبالاسمين (pilgrim-latest.json و pilgrim-manifest.json) وبياخد الأعلى في رقم النسخة، مع كسر كاش كامل. خريطة الحضور: كل تسجيل حضور بوقته ومكانه وبيتفتح على الخريطة. تصوير مباشر بالكاميرا لملفات الرحلة."
 }
