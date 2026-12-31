@@ -1,19 +1,28 @@
 {
   "app": "browser",
-  "vc": 59,
-  "name": "Vudzy Browser 1.0.58",
-  "tag": "browser-vc59",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc59/VudzyBrowser-1.0.58-vc59-signed.apk",
-  "size": 77045930,
-  "sha256": "ea467cc928797cd9f2096cbf4a61289f99ceea4d88741927155fa40239378215",
-  "versionName": "1.0.58",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc59/VudzyBrowser-1.0.58-vc59-signed.apk",
-  "md5": "4c2f2664bd087b186a6cf6bdae91ccf4",
-  "notes": [
-    "التحميل اللي بيقطع بيكمّل من مكانه بدل ما يبدأ من الأول",
-    "تحديث التطبيق بقى بيتحقق من الملف قبل ما يثبّته",
-    "مفيش نص إنجليزي على الشاشة، ورسالة النت بقت تقول الحقيقة: مفيش نت أو مش عارف"
-  ],
-  "versionCode": 59,
-  "apkFile": "VudzyBrowser-1.0.58-vc59-signed.apk"
+  "name": "Vudzy Browser 1.0.65",
+  "vc": 66,
+  "versionName": "1.0.65",
+  "tag": "browser-vc66",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc66/VudzyBrowser-1.0.65-vc66.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc66/VudzyBrowser-1.0.65-vc66.apk",
+  "size": 77027223,
+  "sha256": "dbf31f7feecfb4fca8b72fbe986cf19bc8a6e43cea25201c489e7be49d325847",
+  "notes": "تحديث ١.٠.٦٥: التطبيق بيقرا مانيفست التحديث من المسارين وياخد الأعلى، والتحديث ما بيرجعش لورا. طلب المانيفست بيكسر الكاش فمش هيشوف نسخة قديمة. التقاط رابط التحميل من الصفحة بضغطة، وقائمة «نزّل الكل». الألوان بقت توكنز معرّفة بدل ٧٦ لون مكتوب بالإيد. قايمة الحجب: مدمجة في التطبيق ومش بتتحدّث من الشبكة لحد ما الملف ينشر.",
+  "patch": "VudzyBrowser-1.0.65-from-vc60.vdp",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc66/VudzyBrowser-1.0.65-from-vc60.vdp",
+  "patchFrom": 60,
+  "patchSize": 2749794,
+  "patchSha256": "70720153560cb54388bb884115da6a16ea23ca9472390ad2e3dac030e49f5a62",
+  "patches": {
+    "60": {
+      "name": "VudzyBrowser-1.0.65-from-vc60.vdp",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/browser-vc66/VudzyBrowser-1.0.65-from-vc60.vdp",
+      "size": 2749794,
+      "sha256": "70720153560cb54388bb884115da6a16ea23ca9472390ad2e3dac030e49f5a62"
+    }
+  },
+  "versionCode": 66,
+  "apkFile": "VudzyBrowser-1.0.65-vc66.apk",
+  "md5": "0a12f47663d79d93fb33fa57ca1d8ea1"
 }
