@@ -15,7 +15,10 @@
         "name": "cinema-from-vc5-vc7.vdp",
         "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc7/cinema-from-vc5-vc7.vdp",
         "size": 2985842,
-        "sha256": "7a1826068aaa40a31f913f031f85785429bcde32d0f67530a94600d9eb6fb8d8"
+        "sha256": "7a1826068aaa40a31f913f031f85785429bcde32d0f67530a94600d9eb6fb8d8",
+        "abi": [],
+        "base_sha256": "42d38a0dfa5fdc7f57e25386ecd23356bbfc128ec3a0f25757e5a15dad39d171",
+        "target_sha256": "e41a0d677a6fbf52eb9708ce2649b4dbfe47e113e7cd445db75afbd41a447471"
       }
     }
   }
