@@ -33,5 +33,7 @@
       "base_sha256": "89c2978705f98b6fa05166b404026ab2d189be61362087f06ea1154d0e1c6041",
       "target_sha256": "db9e759cb74be97b1c5caf4a0f667b83ef14eca3f623ce065ce0457b4fbd523e"
     }
-  }
+  },
+  "notes": "• إصلاح السطر المكرر في شيت التحديث.\n• التحديث بيعيد تسليح نفسه بعد إعادة تشغيل الموبايل.",
+  "notesEn": "• Fixed the duplicated line in the update sheet.\n• Update checks re-arm after the phone reboots."
 }
