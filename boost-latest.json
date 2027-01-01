@@ -35,5 +35,7 @@
     }
   },
   "versionCode": 131,
-  "apkFile": "VudzyBoost-2.9.6-vc131-signed.apk"
+  "apkFile": "VudzyBoost-2.9.6-vc131-signed.apk",
+  "notes": "• إصلاح السطر المكرر في شيت التحديث.\n• التحديث بيعيد تسليح نفسه بعد إعادة تشغيل الموبايل.",
+  "notesEn": "• Fixed the duplicated line in the update sheet.\n• Update checks re-arm after the phone reboots."
 }
