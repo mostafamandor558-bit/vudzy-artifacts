@@ -1,0 +1,31 @@
+name: Validate artifact manifests
+on:
+  push:
+    paths:
+      - '*-latest.json'
+      - 'mirror/*-latest.json'
+      - 'validate_artifact_manifests.py'
+      - '.github/workflows/manifest-guard.yml'
+      - '.github/workflows/release-asset-artifacts.yml'
+  pull_request:
+    paths:
+      - '*-latest.json'
+      - 'mirror/*-latest.json'
+      - 'validate_artifact_manifests.py'
+      - '.github/workflows/manifest-guard.yml'
+      - '.github/workflows/release-asset-artifacts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate every current root and mirror manifest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python validate_artifact_manifests.py
