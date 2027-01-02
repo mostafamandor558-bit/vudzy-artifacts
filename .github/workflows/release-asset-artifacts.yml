@@ -14,21 +14,57 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: assemble and verify
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate current published manifests before any release upload
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python validate_artifact_manifests.py
+      - name: Assemble and verify asset
+        env:
+          TAG: ${{ inputs.tag }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+          PARTS: ${{ inputs.parts }}
+          EXPECTED_SIZE: ${{ inputs.expected_size }}
+          EXPECTED_SHA256: ${{ inputs.expected_sha256 }}
         run: |
           set -euo pipefail
+          [[ "$TAG" =~ ^[a-z0-9-]+-vc[0-9]+$ ]] || { echo "invalid release tag"; exit 1; }
+          [[ "$ASSET_NAME" != */* && "$ASSET_NAME" != *..* ]] || { echo "invalid asset name"; exit 1; }
+          [[ "$EXPECTED_SIZE" =~ ^[0-9]+$ ]] || { echo "invalid expected size"; exit 1; }
+          [[ "$EXPECTED_SHA256" =~ ^[0-9a-f]{64}$ ]] || { echo "invalid expected SHA-256"; exit 1; }
           : > /tmp/asset
-          IFS=',' read -ra P <<< "${{ inputs.parts }}"
-          for p in "${P[@]}"; do cat "$p" >> /tmp/asset; done
-          SIZE=$(stat -c%s /tmp/asset); SHA=$(sha256sum /tmp/asset | cut -d' ' -f1)
+          IFS=',' read -ra P <<< "$PARTS"
+          ((${#P[@]} > 0)) || { echo "no asset parts"; exit 1; }
+          if ((${#P[@]} == 1)) && [[ "${P[0]}" == *.xz && "$ASSET_NAME" == *.apk ]]; then
+            [[ "${P[0]}" == ci/* && "${P[0]}" != *..* ]] || { echo "asset parts must be in ci/"; exit 1; }
+            [[ -f "${P[0]}" ]] || { echo "missing asset part: ${P[0]}"; exit 1; }
+            xz -dc -- "${P[0]}" > /tmp/asset
+          else
+            for p in "${P[@]}"; do
+              [[ "$p" == ci/* && "$p" != *..* ]] || { echo "asset parts must be in ci/"; exit 1; }
+              [[ -f "$p" ]] || { echo "missing asset part: $p"; exit 1; }
+              cat -- "$p" >> /tmp/asset
+            done
+          fi
+          SIZE=$(stat -c%s /tmp/asset)
+          SHA=$(sha256sum /tmp/asset | cut -d' ' -f1)
           echo "size=$SIZE sha=$SHA"
-          test "$SIZE" = "${{ inputs.expected_size }}" || { echo "SIZE MISMATCH"; exit 1; }
-          test "$SHA" = "${{ inputs.expected_sha256 }}" || { echo "SHA MISMATCH"; exit 1; }
-          mkdir -p out && cp /tmp/asset "out/${{ inputs.asset_name }}"
-      - name: create release and upload
+          test "$SIZE" = "$EXPECTED_SIZE" || { echo "SIZE MISMATCH"; exit 1; }
+          test "$SHA" = "$EXPECTED_SHA256" || { echo "SHA MISMATCH"; exit 1; }
+          mkdir -p out
+          cp /tmp/asset "out/$ASSET_NAME"
+      - name: Reject non-arm64 APKs
+        if: endsWith(inputs.asset_name, '.apk') || endsWith(inputs.asset_name, '.APK')
+        env:
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: python validate_artifact_manifests.py --candidate-apk "out/$ASSET_NAME"
+      - name: Create release and upload
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
         run: |
           set -euo pipefail
-          gh release view "${{ inputs.tag }}" >/dev/null 2>&1 || gh release create "${{ inputs.tag }}" --target main --title "${{ inputs.tag }}" --notes "${{ inputs.tag }}"
-          gh release upload "${{ inputs.tag }}" out/* --clobber
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target main --title "$TAG" --notes "$TAG"
+          gh release upload "$TAG" out/* --clobber
