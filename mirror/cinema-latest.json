@@ -10,59 +10,20 @@
   "notes": "- شاشة التقييمات بقت بتفرّق بين التقييمات المتاحة، وإن المصدر مالوش تقييم للعنوان، وفشل الجلب مع زرار حاول تاني\n- آخر تحديث بقى وقت حقيقي بدل «لسه»\n- عدد الأصوات بفواصل الآلاف\n- البحث بيبدأ بالعنوان الأشهر ويتجاهل أداة التعريف، فبحث matrix يبدأ بـThe Matrix 1999\n- زرار التقييمات في صفحة العنوان بيعرض التقييم نفسه",
   "notesEn": "- The ratings screen now tells three states apart: real scores, no data at the source, or a failed fetch with a Try again button\n- \"Last updated\" is a real timestamp instead of \"not yet\"\n- Vote counts use thousands separators\n- Search leads with the best known title and ignores articles, so \"matrix\" starts with The Matrix (1999)\n- The Ratings button on the title page shows the score itself",
   "patches": {
-    "patchFrom": {
-      "5": {
-        "name": "cinema-from-vc5-vc7.vdp",
-        "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc7/cinema-from-vc5-vc7.vdp",
-        "size": 2985842,
-        "sha256": "7a1826068aaa40a31f913f031f85785429bcde32d0f67530a94600d9eb6fb8d8",
-        "abi": [],
-        "base_sha256": "42d38a0dfa5fdc7f57e25386ecd23356bbfc128ec3a0f25757e5a15dad39d171",
-        "target_sha256": "e41a0d677a6fbf52eb9708ce2649b4dbfe47e113e7cd445db75afbd41a447471"
-      },
-      "7": {
-        "name": "cinema-vc8-from-vc7.vdp",
-        "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc8/cinema-vc8-from-vc7.vdp",
-        "size": 3922340,
-        "sha256": "c7f3772aec7613595676ab3fc1a8a813a0de18bb165356bf34eae0003435bc14",
-        "base": {
-          "vc": 7,
-          "sha256": "e41a0d677a6fbf52eb9708ce2649b4dbfe47e113e7cd445db75afbd41a447471"
-        },
-        "target": {
-          "vc": 8,
-          "sha256": "28efbdc9077c0267e2d7361f5a8364fd9785258001cc92f0cae4ef1245387e70"
-        },
-        "abi": [],
-        "base_sha256": "e41a0d677a6fbf52eb9708ce2649b4dbfe47e113e7cd445db75afbd41a447471",
-        "target_sha256": "28efbdc9077c0267e2d7361f5a8364fd9785258001cc92f0cae4ef1245387e70"
-      }
-    },
-    "5": {
-      "name": "cinema-from-vc5-vc7.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc7/cinema-from-vc5-vc7.vdp",
-      "size": 2985842,
-      "sha256": "7a1826068aaa40a31f913f031f85785429bcde32d0f67530a94600d9eb6fb8d8",
-      "abi": [],
-      "base_sha256": "42d38a0dfa5fdc7f57e25386ecd23356bbfc128ec3a0f25757e5a15dad39d171",
-      "target_sha256": "e41a0d677a6fbf52eb9708ce2649b4dbfe47e113e7cd445db75afbd41a447471"
-    },
     "7": {
       "name": "cinema-vc8-from-vc7.vdp",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc8/cinema-vc8-from-vc7.vdp",
       "size": 3922340,
       "sha256": "c7f3772aec7613595676ab3fc1a8a813a0de18bb165356bf34eae0003435bc14",
-      "base": {
-        "vc": 7,
-        "sha256": "e41a0d677a6fbf52eb9708ce2649b4dbfe47e113e7cd445db75afbd41a447471"
-      },
-      "target": {
-        "vc": 8,
-        "sha256": "28efbdc9077c0267e2d7361f5a8364fd9785258001cc92f0cae4ef1245387e70"
-      },
       "abi": [],
       "base_sha256": "e41a0d677a6fbf52eb9708ce2649b4dbfe47e113e7cd445db75afbd41a447471",
-      "target_sha256": "28efbdc9077c0267e2d7361f5a8364fd9785258001cc92f0cae4ef1245387e70"
+      "target_sha256": "28efbdc9077c0267e2d7361f5a8364fd9785258001cc92f0cae4ef1245387e70",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc8/cinema-vc8-from-vc7.vdp"
     }
-  }
+  },
+  "app": "cinema",
+  "name": "Vudzy Cinema 1.0.7",
+  "patchFrom": 7,
+  "patchSize": 3922340,
+  "patchSha256": "c7f3772aec7613595676ab3fc1a8a813a0de18bb165356bf34eae0003435bc14",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/cinema-vc8/cinema-vc8-from-vc7.vdp"
 }
