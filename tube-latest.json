@@ -1,44 +1,55 @@
 {
   "app": "tube",
-  "vc": 129,
-  "name": "Vudzy Tube 6.0.7",
-  "versionName": "6.0.7",
-  "tag": "tube-vc129",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc129/VudzyTube-6.0.7-vc129-arm64-signed.apk",
+  "vc": 130,
+  "name": "Vudzy Tube 6.0.8",
+  "versionName": "6.0.8",
+  "tag": "tube-vc130",
+  "apk": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc130/VudzyTube-6.0.8-vc130-arm64-signed.apk",
   "size": 59512018,
-  "sha256": "6309cfcf1d3fe829aba40c73e3190609b12c80cd4cc43dbef771c56cdafe5e16",
-  "md5": "20c49e0a1a1eefc362fe72e761100b0d",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc129/VudzyTube-6.0.7-vc129-arm64-signed.apk",
-  "notes": "• نزّل صور ومستندات من أي صفحة، مش فيديو بس: اختار النوع الأول (فيديو / صور / مستندات)، وشوف عدد كل نوع، ونزّل واحد أو الكل.\n• أهداف اللمس كلها 48dp: شريط المتصفح والعدادات والشيبس والاقتراحات.\n• إصلاح كراش «استقبال من الكمبيوتر».\n• الأرقام بتتنسّق حسب اللغة (٠١٢٣ عربي / 0123 إنجليزي) من غير ما التطبيق يغيّر لغة الجهاز.\n• قوائم منع الإعلانات والمواقع بقت من المدمج (الروابط القديمة كانت ٤٠٤).\n• على أندرويد ٧–٩ التطبيق بيطلب إذن التخزين وقت التحميل، ولو اترفض بيحفظ في مجلد التطبيق بدل ما يفشل.\n• التحديث بقى بيكسر الكاش ويقرا نسخة المانيفست من المسارين (mirror والجذر) وياخد الأحدث.\n• الملف اللي خلص بقى بيتفتح بلمسة على الصف نفسه، وفي زرار «افتح» واضح — مش أيقونة صغيرة تدوّر عليها.\n• الصف اللي بيستنى المحرك بيرجع الطابور لوحده أول ما المحرك يشتغل، بدل ما يفشل ويقف.\n• التحديث بيتحقق إن ملف الباتش بتاع جهازك بالظبط (المعمارية + نسخة الأساس + الناتج)؛ لو أي حاجة مش مطابقة بينزّل النسخة الكاملة.\n• لو النت قطع وقت التحديث، التطبيق بيحاول تاني ٣ مرات ويكمّل من اللي نزل، ولو فشل بيقولك «التنزيل وقف» ويديك زرار «تحديث تاني» — مش بيسيبك من غير رسالة.",
-  "notesEn": "• Download images and documents from any page, not just video: pick the type first (video / images / documents), see the count of each, and download one or all.\n• Every touch target is 48dp: browser bar, counters, chips and suggestions.\n• Fixed the crash in \"Receive from PC\".\n• Numbers follow the language (٠١٢٣ Arabic / 0123 English) without changing the phone's own locale.\n• The ad-block and site lists come from the bundled data (the old URLs returned 404).\n• On Android 7–9 the app asks for the storage permission at download time, and saves into its own folder if it is denied instead of failing.\n• Updates now bust the cache and read the manifest from both paths (mirror and root), taking the newest.\n• A finished file opens with one tap on its row, and there is a clear Open button instead of a small icon to hunt for.\n• A row waiting for the engine goes back in the queue by itself once the engine is up, instead of failing and stopping.\n• The update checks that a patch file belongs to your phone (architecture, base build, result); anything that does not match downloads the full APK instead.\n• If the connection drops during an update, the app retries three times and carries on from what already arrived; if it still fails it says the download stopped and gives you a Try again button instead of going silent.",
+  "sha256": "1a8bed70f1bb4633d0526951c2a163539ae1e3115a7df7c23cb1d1118b6d3004",
+  "md5": "347f6ea0d2a8f4fa882de959b9fa421e",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc130/VudzyTube-6.0.8-vc130-arm64-signed.apk",
+  "notes": "• نزّل صور ومستندات من أي صفحة، مش فيديو بس: اختار النوع الأول (فيديو / صور / مستندات)، وشوف عدد كل نوع، ونزّل واحد أو الكل.\n• أهداف اللمس كلها 48dp: شريط المتصفح والعدادات والشيبس والاقتراحات.\n• إصلاح كراش «استقبال من الكمبيوتر».\n• الأرقام بتتنسّق حسب اللغة (٠١٢٣ عربي / 0123 إنجليزي) من غير ما التطبيق يغيّر لغة الجهاز.\n• قوائم منع الإعلانات والمواقع بقت من المدمج (الروابط القديمة كانت ٤٠٤).\n• على أندرويد ٧–٩ التطبيق بيطلب إذن التخزين وقت التحميل، ولو اترفض بيحفظ في مجلد التطبيق بدل ما يفشل.\n• التحديث بقى بيكسر الكاش ويقرا نسخة المانيفست من المسارين (mirror والجذر) وياخد الأحدث.\n• الملف اللي خلص بقى بيتفتح بلمسة على الصف نفسه، وفي زرار «افتح» واضح — مش أيقونة صغيرة تدوّر عليها.\n• الصف اللي بيستنى المحرك بيرجع الطابور لوحده أول ما المحرك يشتغل، بدل ما يفشل ويقف.\n• التحديث بيتحقق إن ملف الباتش بتاع جهازك بالظبط (المعمارية + نسخة الأساس + الناتج)؛ لو أي حاجة مش مطابقة بينزّل النسخة الكاملة.\n• لو النت قطع وقت التحديث، التطبيق بيحاول تاني ٣ مرات ويكمّل من اللي نزل، ولو فشل بيقولك «التنزيل وقف» ويديك زرار «تحديث تاني» — مش بيسيبك من غير رسالة.\n• زرار المشغل العائم مبقى بيظهر غير على الأجهزة اللي بتدعمه فعلاً، ولو مش قادر يفتح بيقول السبب بدل «مش متاح».",
+  "notesEn": "• Download images and documents from any page, not just video: pick the type first (video / images / documents), see the count of each, and download one or all.\n• Every touch target is 48dp: browser bar, counters, chips and suggestions.\n• Fixed the crash in \"Receive from PC\".\n• Numbers follow the language (٠١٢٣ Arabic / 0123 English) without changing the phone's own locale.\n• The ad-block and site lists come from the bundled data (the old URLs returned 404).\n• On Android 7–9 the app asks for the storage permission at download time, and saves into its own folder if it is denied instead of failing.\n• Updates now bust the cache and read the manifest from both paths (mirror and root), taking the newest.\n• A finished file opens with one tap on its row, and there is a clear Open button instead of a small icon to hunt for.\n• A row waiting for the engine goes back in the queue by itself once the engine is up, instead of failing and stopping.\n• The update checks that a patch file belongs to your phone (architecture, base build, result); anything that does not match downloads the full APK instead.\n• If the connection drops during an update, the app retries three times and carries on from what already arrived; if it still fails it says the download stopped and gives you a Try again button instead of going silent.\n• The floating-player button now appears only on phones that actually support it, and if it cannot open it says why instead of “not available”.",
   "patches": {
-    "126": {
-      "name": "tube-vc128-from-vc126.vdp",
-      "size": 3506056,
-      "sha256": "1abef8a4683c5cee2be4b0efe479d98de2180380a5ecc02d7a9430b307e3d0cb",
+    "129": {
+      "name": "tube-vc130-from-vc129.vdp",
+      "size": 3455969,
+      "sha256": "fd45d4b1100b2b6fc23d9ba323f5eb29e40c77c2898e76aaf82ce00e0db46e23",
       "abi": [
         "arm64-v8a"
       ],
-      "base_sha256": "a35b8fa01625aacc2fc33971174cb780854b74db94a1cd1a2da3aaf79bf0483c",
-      "target_sha256": "824570c89f979c20a70755365dc6455da3b01c341e3be872295d854fa1ba8162",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc128/tube-vc128-from-vc126.vdp"
+      "base_sha256": "6309cfcf1d3fe829aba40c73e3190609b12c80cd4cc43dbef771c56cdafe5e16",
+      "target_sha256": "1a8bed70f1bb4633d0526951c2a163539ae1e3115a7df7c23cb1d1118b6d3004",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc130/tube-vc130-from-vc129.vdp"
     },
     "128": {
-      "name": "tube-vc129-from-vc128.vdp",
-      "size": 3664257,
-      "sha256": "69e3f0ef1b9b53d75683f122486eb33f0608459a45829f02498db9601c7e7ac9",
+      "name": "tube-vc130-from-vc128.vdp",
+      "size": 3660784,
+      "sha256": "6178dbde79ffac7d34a53c1cf6ddb43d76b29a6acb771a89571c98bc4dd227c1",
       "abi": [
         "arm64-v8a"
       ],
       "base_sha256": "824570c89f979c20a70755365dc6455da3b01c341e3be872295d854fa1ba8162",
-      "target_sha256": "6309cfcf1d3fe829aba40c73e3190609b12c80cd4cc43dbef771c56cdafe5e16",
-      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc129/tube-vc129-from-vc128.vdp"
+      "target_sha256": "1a8bed70f1bb4633d0526951c2a163539ae1e3115a7df7c23cb1d1118b6d3004",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc130/tube-vc130-from-vc128.vdp"
+    },
+    "126": {
+      "name": "tube-vc130-from-vc126.vdp",
+      "size": 3665180,
+      "sha256": "39d2f1c55766011b23db3b1e277b54688e68c17aae2bfb2010141f674b62ae8f",
+      "abi": [
+        "arm64-v8a"
+      ],
+      "base_sha256": "a35b8fa01625aacc2fc33971174cb780854b74db94a1cd1a2da3aaf79bf0483c",
+      "target_sha256": "1a8bed70f1bb4633d0526951c2a163539ae1e3115a7df7c23cb1d1118b6d3004",
+      "url": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc130/tube-vc130-from-vc126.vdp"
     }
   },
-  "apkFile": "VudzyTube-6.0.7-vc129-arm64-signed.apk",
-  "versionCode": 129,
-  "patchFrom": 128,
-  "patchSize": 3664257,
-  "patchSha256": "69e3f0ef1b9b53d75683f122486eb33f0608459a45829f02498db9601c7e7ac9",
-  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc129/tube-vc129-from-vc128.vdp"
+  "apkFile": "VudzyTube-6.0.8-vc130-arm64-signed.apk",
+  "versionCode": 130,
+  "patchFrom": 129,
+  "patchSize": 3455969,
+  "patchSha256": "fd45d4b1100b2b6fc23d9ba323f5eb29e40c77c2898e76aaf82ce00e0db46e23",
+  "patchUrl": "https://github.com/mostafamandor558-bit/vudzy-artifacts/releases/download/tube-vc130/tube-vc130-from-vc129.vdp"
 }
